@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "g2/page-intro.html" . }}
+<div id="searchbox" class="searchbox" data-no-results="{{ i18n "g2_search_no_results" }}" data-error="{{ i18n "g2_search_error" }}">
+  <label for="searchInput">{{ i18n "g2_search_prompt" }}</label>
+  <input id="searchInput" disabled type="search" autocomplete="off" maxlength="64">
+  <p id="searchStatus" role="status"></p>
+  <ul id="searchResults" class="searchResults" aria-label="{{ .Title }}"></ul>
+</div>
+{{ with site.GetPage "/posts" }}
+<p class="search-alternative"><a href="{{ .RelPermalink }}">{{ i18n "g2_search_fallback" }}</a></p>
+{{ end }}
+{{ end }}

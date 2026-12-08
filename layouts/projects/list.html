@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="wide-page">
+  {{ partial "g2/page-intro.html" . }}
+  {{ partial "g2/project-list.html" .RegularPages.ByWeight }}
+  {{ with site.GetPage "/ecosystem" }}
+  <div class="project-related">
+    <h2>{{ .Title }}</h2>
+    <p>{{ .Description }}</p>
+    <a class="action-link" href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">↗</span></a>
+  </div>
+  {{ end }}
+</div>
+{{ end }}

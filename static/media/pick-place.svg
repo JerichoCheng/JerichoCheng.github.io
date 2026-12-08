@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270">
+  <defs>
+    <pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#b0d2d8" stroke-opacity=".15"/>
+    </pattern>
+    <pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse">
+      <rect width="120" height="120" fill="url(#minor)"/>
+      <path d="M120 0H0v120" fill="none" stroke="#b0d2d8" stroke-opacity=".24"/>
+    </pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path fill="none" stroke="#a7dce0" d="m1 1 4 2-4 2"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="558" height="268" rx="3" fill="url(#major)" stroke="#7ca5af" stroke-opacity=".55"/>
+  <path d="M34 233h489m-370-15v15m-46 7h91" fill="none" stroke="#7ca5af" stroke-width="1.2"/>
+  <path d="M60 215v-34m0 34h33" stroke="#a7dce0" fill="none"/>
+  <circle cx="60" cy="215" r="3" fill="#a7dce0"/>
+  <path d="M104 227h97l-8-16h-81z" fill="#245260" stroke="#a7c4cb" stroke-width="1.4"/>
+  <path d="M152 210v-44l55-91 86 28 21 34-8 22" fill="none" stroke="#87b1bc" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M152 210v-44l55-91 86 28 21 34-8 22" fill="none" stroke="#193b48" stroke-width="23" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M152 210v-44l55-91 86 28 21 34-8 22" fill="none" stroke="#c8e0e3" stroke-width="1" stroke-dasharray="4 5"/>
+  <g stroke="#d4e7e8" fill="#285b6a" stroke-width="2">
+    <circle cx="152" cy="166" r="17"/><circle cx="207" cy="75" r="20"/><circle cx="293" cy="103" r="14"/><circle cx="314" cy="137" r="13"/>
+  </g>
+  <g fill="#cbe3e5">
+    <circle cx="152" cy="166" r="4"/><circle cx="207" cy="75" r="5"/><circle cx="293" cy="103" r="4"/><circle cx="314" cy="137" r="3"/>
+  </g>
+  <path d="m290 166 29 10m-26-9-6 16 5 6m24-14-5 16-7 2" stroke="#c5e2e7" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M310 204c4-111 142-112 150-1" stroke="#a7dce0" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <path d="m296 219 15-8 15 8-15 8zm0 0v10l15 7 15-7v-10m-15 8v9" fill="#2c6b77" stroke="#c1e5e8" stroke-width="1.2"/>
+  <path d="M423 229h77l-13 8h-77zm-13 8v6h77l13-6v-8m-13 8v6" fill="#1d4a58" stroke="#9ec3cc" stroke-width="1.2"/>
+  <path d="M29 42V27h15m487 15V27h-15M29 247v-9m502 9v-9" fill="none" stroke="#b8d2d8" stroke-opacity=".72"/>
+</svg>

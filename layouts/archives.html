@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{ partial "g2/page-intro.html" . }}
+{{ $writing := site.GetPage "/posts" }}
+{{ partial "g2/writing-tools.html" $writing }}
+{{ $posts := $writing.RegularPages.ByPublishDate.Reverse }}
+{{ if not $posts }}
+  {{ $posts = (hugo.Sites.Default.GetPage "/posts").RegularPages.ByPublishDate.Reverse }}
+  {{ if $posts }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
+{{ end }}
+{{ range $posts.GroupByPublishDate "2006" }}
+{{ $year := .Key }}
+<section class="archive-year" aria-labelledby="{{ .Key }}">
+  <h2 class="archive-year-header" id="{{ .Key }}">{{ .Key }}</h2>
+  {{ range .Pages.GroupByDate "January" }}
+  <h3 id="{{ $year }}-{{ .Key }}">{{ .Key }}</h3>
+  <ul class="archive-entries">
+    {{ range .Pages }}
+    <li>
+      <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "2006-01-02" }}</time>
+      <a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</section>
+{{ end }}
+{{ end }}

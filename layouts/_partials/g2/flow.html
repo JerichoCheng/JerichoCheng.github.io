@@ -1,0 +1,25 @@
+{{ $flow := index hugo.Data.ecosystem .lang }}
+{{ $compact := .compact }}
+{{ $ecosystem := site.GetPage "/ecosystem" }}
+<figure class="flow-sheet{{ if $compact }} flow-compact{{ end }}">
+  <figcaption>{{ $flow.heading }}</figcaption>
+  {{ range $flow.lanes }}
+  <div class="flow-lane">
+    <p class="field-label">{{ .name }}</p>
+    <ol>
+      {{ range $i, $node := .nodes }}
+      <li>
+        {{ if $i }}<span class="flow-arrow" aria-hidden="true"></span>{{ end }}
+        {{ if $compact }}
+          <span>{{ .name }}</span>
+        {{ else }}
+          <a href="{{ $ecosystem.RelPermalink }}#{{ .id }}">{{ .name }}</a>
+          <span class="muted">{{ .detail }}</span>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+  {{ end }}
+  <p class="flow-key">{{ $flow.caption }}</p>
+</figure>

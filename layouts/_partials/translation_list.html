@@ -1,0 +1,7 @@
+{{ if .IsTranslated }}
+<ul class="i18n_list">
+  {{ range .Translations }}
+    <li><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}" lang="{{ .Language.Locale }}">{{ .Language.Label }}</a></li>
+  {{ end }}
+</ul>
+{{ end }}

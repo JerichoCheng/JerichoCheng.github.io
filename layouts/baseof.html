@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ .Language.Locale }}" dir="{{ .Language.Direction | default "ltr" }}" data-theme="auto">
+<head>
+  {{ partial "head.html" . }}
+</head>
+<body id="top" class="{{ if .IsHome }}g2-home{{ end }}">
+  {{ partial "g2/header.html" . }}
+  <main id="main-content" class="{{ if .IsHome }}g2-container{{ else }}main{{ end }}" tabindex="-1">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "g2/footer.html" . }}
+</body>
+</html>

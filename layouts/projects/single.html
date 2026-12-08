@@ -1,0 +1,35 @@
+{{ define "main" }}
+{{ if not .Draft }}{{ partial "g2/check-project.html" . }}{{ end }}
+<article class="case-page">
+  {{ with site.GetPage "/projects" }}<a class="back-link" href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+  {{ partial "g2/page-intro.html" . }}
+  <dl class="case-facts">
+    <div><dt>{{ i18n "g2_status" }}</dt><dd>{{ i18n (printf "g2_%s" .Params.status) }}</dd></div>
+    <div><dt>{{ i18n "g2_role" }}</dt><dd>{{ .Params.role }}</dd></div>
+    <div><dt>{{ i18n "g2_period" }}</dt><dd>{{ .Params.period }}</dd></div>
+    <div><dt>{{ i18n "g2_verified" }}</dt><dd><time datetime="{{ .Params.last_verified }}">{{ .Params.last_verified }}</time></dd></div>
+  </dl>
+  {{ if eq .Params.figure "pick-place" }}
+  {{ partial "g2/pick-place.html" (dict "text" (index hugo.Data.home .Language.Lang)) }}
+  {{ end }}
+  <div class="post-content case-prose">{{ .Content }}</div>
+  <section class="case-evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">{{ i18n "g2_evidence" }}</h2>
+    <ul>
+      {{ range .Params.public_evidence }}
+      <li>
+        {{ partial "g2/evidence-link.html" (dict "entry" .) }}
+        <p>{{ .scope }}</p>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ with .Params.related }}
+  <nav class="case-related" aria-label="{{ i18n "g2_projects" }}">
+    {{ range . }}
+    {{ with site.GetPage . }}<a class="action-link" href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">↗</span></a>{{ end }}
+    {{ end }}
+  </nav>
+  {{ end }}
+</article>
+{{ end }}

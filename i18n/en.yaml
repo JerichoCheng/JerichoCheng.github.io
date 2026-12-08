@@ -1,0 +1,39 @@
+g2_skip: Skip to content
+g2_nav: Main navigation
+g2_menu: Menu
+g2_footer: Footer links
+g2_theme: Color theme
+g2_system: System
+g2_light: Light
+g2_dark: Dark
+g2_top: Top
+g2_cv: CV & contact
+g2_copy_failed: Select code to copy
+g2_projects: Selected work
+g2_all_projects: All projects
+g2_evidence: Evidence
+g2_role: Contribution
+g2_status: Status
+g2_period: Period
+g2_verified: Evidence checked
+g2_simulation: Simulation
+g2_offline: Offline replay
+g2_simulation-validated: Simulation validated
+g2_offline-validated: Offline replay validated
+g2_in-development: In development
+g2_planned: Planned
+g2_hardware-validated: Hardware validation
+g2_hardware: Hardware
+g2_archived: Archived
+g2_updated: Project milestone
+g2_writing: Technical writing
+g2_simulation_case: Read the simulation case
+g2_tags: Topics
+g2_writing_tools: Writing tools
+g2_writing_fallback: Original in Chinese · English abstract included
+g2_search_prompt: Search projects, topics and articles
+g2_search_fallback: You can also browse the writing index.
+g2_not_found: Page not found
+g2_not_found_text: The address may have changed. Browse projects or use site search.
+g2_search_no_results: No matching results.
+g2_search_error: Search is unavailable. Try browsing the writing index.

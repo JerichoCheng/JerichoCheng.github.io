@@ -1,0 +1,7 @@
+{{ $href := .entry.url }}
+{{ with .entry.page }}
+  {{ $page := hugo.Sites.Default.GetPage . }}
+  {{ if not $page }}{{ errorf "Evidence page %q was not found" . }}{{ end }}
+  {{ $href = $page.RelPermalink }}
+{{ end }}
+<a{{ with .class }} class="{{ . }}"{{ end }} href="{{ $href }}"{{ with .entry.lang }} hreflang="{{ . }}"{{ end }}>{{ .entry.title }} <span aria-hidden="true">↗</span></a>

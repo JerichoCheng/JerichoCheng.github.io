@@ -1,0 +1,16 @@
+<figure class="drawing-sheet">
+  <div class="drawing-title">
+    <strong>{{ .text.figure }}</strong>
+    <span class="drawing-index">ROS 2 / MoveIt 2</span>
+  </div>
+  <img src="{{ "media/pick-place.svg" | relURL }}" width="560" height="270" alt="{{ .text.figure_alt }}" decoding="async">
+  <ol class="drawing-steps">
+    {{ range .text.figure_steps }}<li>{{ . }}</li>{{ end }}
+  </ol>
+  <figcaption>
+    {{ .text.figure_caption }}
+    {{ if .link }}
+      {{ with site.GetPage "/projects/ros2-pick-place" }}<a href="{{ .RelPermalink }}">{{ i18n "g2_simulation_case" }} <span aria-hidden="true">↗</span></a>{{ end }}
+    {{ end }}
+  </figcaption>
+</figure>
