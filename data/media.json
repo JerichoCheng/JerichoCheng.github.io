@@ -1,0 +1,33 @@
+{
+  "armpi-first-grasp": {
+    "media_id": "armpi-first-grasp",
+    "kind": "photograph",
+    "path": "/media/projects/armpi/first-grasp.webp",
+    "width": 840,
+    "height": 1120,
+    "bytes": 85908,
+    "source_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/evidence/phase2/onsite_20261118/first_grasp/operator_grasp_20261118.jpg",
+    "rights": "Kewei (Jericho) Cheng · MIT",
+    "license_url": "/media/projects/armpi/LICENSE.txt",
+    "permission_status": "PUBLIC_LIMITED",
+    "approved_scope": "Historical ArmPi photograph only; no PiPER or quantitative task claim.",
+    "date": "2026-11-18",
+    "mode": "hardware-execution",
+    "claim_ids": [
+      "G21-MEDIA-01"
+    ],
+    "original_sha256": "54668f32594d167d1b937569592e91fd521242d73e411ef96cc93710a7c76523",
+    "derived_sha256": "3e45b33ec45d8c3a3b0edc10371897beaa0789201b721bb49b54acf1de6c0180",
+    "processing": "EXIF orientation applied, resized, WebP compressed, metadata stripped; no scene edits.",
+    "en": {
+      "alt": "ArmPi mobile arm gripping a wooden block on its chassis.",
+      "caption": "ArmPi first-grasp record, 18 November 2026. Historical hardware photograph; this is a different platform from PiPER X.",
+      "source_label": "Original photograph"
+    },
+    "zh": {
+      "alt": "ArmPi 移动机械臂在底盘上夹持木块。",
+      "caption": "ArmPi 首次抓取记录，2026 年 11 月 18 日。历史实机照片，平台与 PiPER X 不同。",
+      "source_label": "原始照片"
+    }
+  }
+}

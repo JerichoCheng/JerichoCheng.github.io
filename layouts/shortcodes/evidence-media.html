@@ -1,0 +1,9 @@
+{{ $id := .Get 0 }}
+{{ $m := index hugo.Data.media $id }}
+{{ if not $m }}{{ errorf "Unknown approved media %q" $id }}{{ end }}
+{{ $text := index $m .Page.Language.Lang }}
+{{ if not $text }}{{ errorf "Media %s missing locale %s" $id .Page.Language.Lang }}{{ end }}
+<figure class="evidence-media" data-media-id="{{ $id }}">
+<img src="{{ $m.path | relURL }}" width="{{ $m.width }}" height="{{ $m.height }}" loading="lazy" decoding="async" alt="{{ $text.alt }}">
+<figcaption>{{ $text.caption }} <a href="{{ $m.source_url }}">{{ $text.source_label }}</a> · <a href="{{ $m.license_url | relURL }}">MIT</a></figcaption>
+</figure>

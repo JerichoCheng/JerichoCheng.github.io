@@ -1,0 +1,43 @@
+---
+title: Datasets & learning evidence
+description: PiPER X recording lineage, quality checks and the scope of offline policy training.
+layout: dossier
+locale: en
+dataset_ids: [piper-reference]
+claim_ids: [G21-DATA-01, G21-DATA-02, G21-DATA-03, G21-DATA-04, G21-DATA-05, G21-LEARN-01, G21-LEARN-02, G21-KIC-01]
+---
+
+One recording family supports a detailed audit of frames, state mappings and an offline training run. The public material is **metadata only**; raw episodes and model checkpoints are not publicly downloadable here.
+
+## PiPER X reference recording {#piper-reference}
+
+{{< dataset-facts "piper-reference" >}}
+
+## Versions and quality control {#lineage}
+
+- **Reference:** 51 episodes, 26,127 raw frames.
+- **Native derivative:** the same 51 episodes, 25,541 retained frames. These are two representations of one recording, not 102 independent episodes.
+- **Removed:** 586 frames — 492 with duplicate states and 94 with unique states. Retained state sequences match across all 51 episodes; five unique-state drops occur during gripper motion.
+- **Timing:** the derivative compresses the recorded timeline by 19.53 seconds in total. State-sequence agreement alone does not preserve temporal sampling.
+
+The image check inspected one native top-camera frame per episode. Independent sensor synchronization, object/task labels, per-frame image quality and physical calibration remain outside that check. [Pinned full-dataset audit](https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md).
+
+## Embodiment and transfer scope {#embodiment}
+
+The kinematic audit separates historical reconstruction and synthetic solver checks from an independent physical reference. Joint units, signs, zero offsets, gripper mapping, physical arm identity and coordinate frames must agree before a policy result can transfer. The three other historical 14-D datasets are separate families: their physical left/right identity, inter-arm extrinsics and dual-arm handover semantics remain unverified. They are not the 51-episode reference above. [Kinematic consistency record](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/KIC-G1.2-REPORT.md).
+
+The recording's coarse task label describes merchandise or table tidying. It supplies no confirmed target-domain tray-seating or reagent-handling evaluation. The [PiPER X tray case]({{< relref "/projects/piper-x-manipulation" >}}) is a separate supervised hardware record.
+
+## What the learning record establishes {#learning}
+
+**Recorded offline work.** SmolVLA training used 50 episodes / 25,153 frames for training and one episode / 388 frames for holdout. The report records 8,000 microbatches, 1,000 optimizer updates with accumulation 8, and a seed-0 reproducibility rerun. A one-episode holdout does not establish broad generalization. [Pinned training and audit record](https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-formal-train/README.md).
+
+**Evaluation gap.** A later unit audit refuses the legacy mixed-unit M2 v2 suite at runtime. Its aggregate combines arm angles and gripper distance; this page therefore quotes no aggregate error or passing threshold. A fresh, unit-separated holdout evaluation is needed before interpreting policy quality. [Unit-audit decision](https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/README.md).
+
+No controlled comparison establishes a learning advantage or closed-loop hardware task success. The proposed pure VLA, visual-servo and Hybrid VLA comparison is described in [Research]({{< relref "/research#perception-guided-grasping" >}}).
+
+## Reuse and citation {#license}
+
+Use the pinned audit report to cite this metadata snapshot, verified 8 December 2026. Raw-data licensing, redistribution and model hosting require separate owner approval. There is no download button because no approved public package was verified.
+
+[Explore the research questions]({{< relref "/research" >}}) · [System context]({{< relref "/ecosystem" >}})

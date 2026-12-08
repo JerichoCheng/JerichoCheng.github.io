@@ -1,0 +1,90 @@
+piper-x-manipulation:
+  en:
+    heading: Targets and task observations — schematic
+    caption: Two linked records, not a closed-loop controller or an experiment image.
+    lanes:
+    - name: Target mapping
+      scope: The target is supplied for the supervised session.
+      nodes:
+      - name: Cell target
+        detail: Operator pose
+      - name: Inverse transform
+        detail: Stored T_cell_base
+      - name: Base-frame plan
+        detail: System motion
+    - name: Outcome records
+      scope: Motion completion and physical seating are evaluated separately.
+      nodes:
+      - name: Motion request
+        detail: Accepted command
+      - name: Bus result
+        detail: Reported outcome
+      - name: Task observation
+        detail: Seated or failed
+  zh:
+    heading: 目标与任务观察——逻辑示意
+    caption: 两条关联记录，不是闭环控制器或实验图像。
+    lanes:
+    - name: 目标映射
+      scope: 目标由监督会话提供。
+      nodes:
+      - name: Cell 目标
+        detail: 操作者位姿
+      - name: 逆变换
+        detail: Stored T_cell_base
+      - name: Base 坐标规划
+        detail: System 运动
+    - name: 结果记录
+      scope: 分别判断运动完成与物理落座。
+      nodes:
+      - name: 运动请求
+        detail: 被接受的指令
+      - name: 总线结果
+        detail: 返回结果
+      - name: 任务观察
+        detail: 落座或失败
+studio:
+  en:
+    heading: Console paths — schematic
+    caption: Communication and file-reading paths, not a product screenshot.
+    lanes:
+    - name: Operator intent
+      scope: System retains execution authority; the current replay shape is refused.
+      nodes:
+      - name: Studio workspace
+        detail: State + intent
+      - name: System gateway
+        detail: Lease + checks
+      - name: Bridge / read-back
+        detail: System-owned
+    - name: Offline diagnostics
+      scope: Selected file stays local; no gateway or physical calibration is implied.
+      nodes:
+      - name: Diagnostic JSON
+        detail: Local file
+      - name: Schema + scope
+        detail: Report checks
+      - name: KIC viewer
+        detail: Evidence + blockers
+  zh:
+    heading: 操作台链路——逻辑示意
+    caption: 通信与文件阅读链路，不是产品截图。
+    lanes:
+    - name: 操作意图
+      scope: System 保持执行权限；当前回放结构被拒绝。
+      nodes:
+      - name: Studio 工作区
+        detail: 状态与意图
+      - name: System 网关
+        detail: 租约与检查
+      - name: 桥接与读回
+        detail: System 负责
+    - name: 离线诊断
+      scope: 所选文件在本地处理，不代表网关连接或物理标定。
+      nodes:
+      - name: 诊断 JSON
+        detail: 本地文件
+      - name: 结构与范围
+        detail: 报告检查
+      - name: KIC 查看器
+        detail: 资料与 blocker

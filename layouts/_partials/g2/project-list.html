@@ -3,7 +3,7 @@
   <article class="project-row">
     <div>
       <p class="validation-label">{{ range $i, $mode := .Params.validation_modes }}{{ if $i }} · {{ end }}{{ i18n (printf "g2_%s" $mode) }}{{ end }}</p>
-      <h3><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></h3>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></h2>
       <p>{{ .Params.problem | default .Params.summary }}</p>
       <p class="project-method">{{ .Params.approach }}</p>
     </div>

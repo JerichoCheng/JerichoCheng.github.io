@@ -1,0 +1,6 @@
+{{ $id := .Get 0 }}
+{{ $flows := index hugo.Data.case_flows $id }}
+{{ if not $flows }}{{ errorf "Unknown case flow %q" $id }}{{ end }}
+{{ $flow := index $flows .Page.Language.Lang }}
+{{ if not $flow }}{{ errorf "Case flow %q needs language %s" $id .Page.Language.Lang }}{{ end }}
+{{ partial "g2/flow.html" (dict "lang" .Page.Language.Lang "flow" $flow) }}

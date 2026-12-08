@@ -1,0 +1,120 @@
+---
+id: studio
+title: JCHENG Studio operator console
+description: Device workspaces, operator sessions and local diagnostic evidence.
+summary: A device-first console with System-mediated intent and offline diagnostics.
+status: in-development
+validation_modes:
+- offline
+- hardware
+evidence_modes:
+- implementation
+- hardware-execution
+role: Console hardening and local diagnostics contributions
+featured: false
+weight: 6
+period: November–December 2026
+last_verified: '2026-12-08'
+locale: en
+problem: Keep device state, operator actions and diagnostic context coherent.
+approach: Device-first workspaces, recorded sessions and System-gated intent.
+result: Workspace/session tooling and local diagnostics, with one historical supervised
+  step.
+evidence_level: real-robot execution
+claim_ids:
+- G21-STU-01
+- G21-STU-02
+- G21-STU-03
+- G21-STU-04
+- G21-STU-05
+- G21-STU-06
+- G21-STU-07
+- G21-STU-08
+public_evidence:
+- title: Console source and status
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
+  kind: source
+  pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
+  scope: Current workspace, diagnostic, connection and replay scope.
+- title: Operator sessions
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/SESSIONS.md
+  kind: method
+  pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
+  scope: Action/result provenance and local record handling.
+- title: Historical supervised step
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261201_piper_m4/README.md
+  kind: hardware-record
+  pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
+  scope: One joint step in one supervised session, not task evaluation.
+- title: Replay admission decision
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/operations/ST-23-CONTRACT-DECISION.md
+  kind: limitation
+  pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
+  scope: Current production command shape is refused by the pinned schema.
+- title: Console hardening changes
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/pull/53
+  kind: implementation
+  pinned_ref: 217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c
+  scope: Schema-before-lease and corresponding implementation/tests.
+- title: Local KIC diagnostics changes
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/pull/54
+  kind: implementation
+  pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
+  scope: Local file viewer, PiPER integration, tests and documentation.
+limitations:
+- Current trajectory schema mismatch
+- Historical single-joint session
+- AR5 workspace planned
+related:
+- /ecosystem
+- /projects/piper-x-manipulation
+- /research
+---
+## Overview {#overview}
+JCHENG Studio brings device workspaces, operator sessions and diagnostic evidence into one console. It sends intent through the System gateway, while System owns execution. The latest addition reads KIC (kinematic-consistency) diagnostic files locally, without a configured gateway.
+
+## Problem and motivation {#problem}
+Operators need to distinguish requested motion, measured state and the context of a recorded session. A device switch or replay should not leave an old command or stale diagnostic looking current. Studio organizes those concerns around a device workspace rather than a collection of unrelated tools.
+
+## System and method {#method}
+- **Device workspaces:** a catalog and picker select the active workspace and its state/diagnostic context. An AR5 surface remains planned.
+- **Operator sessions:** action requests and responses are stored with software, contract and calibration provenance, then sealed for later inspection.
+- **Gateway intent:** browser/backend requests pass through System, its lease and command checks, then the hardware bridge and independent read-back.
+- **Offline diagnostics:** a selected KIC JSON file is parsed and checked locally. Its reference/model scope and blockers remain visible; the viewer requires physical calibration to remain `NO`.
+
+{{< case-flow "studio" >}}
+
+The local-file branch does not require a device connection. A session log records what the console requested and received; it is distinct from the System record of executed motion.
+
+## My contribution {#contribution}
+I submitted the console-hardening and local KIC-viewer changes. The work includes replay schema checks before lease writes, PiPER page integration, report replacement behavior, tests, styles and workspace documentation. The source diffs identify these contributions separately from the console's wider history.
+
+## Evidence and results {#results}
+{{< evidence-table "Evidence table 1" >}}
+
+| Capability or record | Evidence mode | Observed scope |
+| --- | --- | --- |
+| Device workspaces and session provenance | Implementation and mock checks | Active-device context, requested/measured values and sealed operator records |
+| Historical PiPER step, 1 Dec 2026 | Supervised hardware execution | One joint1 step, +0.03 rad over 3.0 s, bus-confirmed COMPLETED; one session |
+| Current trajectory replay admission | Implementation and offline checks | Invalid production command shape is refused before lease writes |
+| Local KIC viewer, 8 Dec 2026 | Implementation and browser mock checks | Selected diagnostic JSON without gateway; scope/blockers preserved; no physical calibration claim |
+
+{{< /evidence-table >}}
+
+The historical step used the software and contract versions identified in its report. It is not evidence that today's trajectory builder passes its schema, or that a manipulation task succeeds.
+
+## Failure cases and limitations {#limitations}
+{{< evidence-table "Evidence table 2" >}}
+
+| Observed issue | Handling and remaining work |
+| --- | --- |
+| Older one-click replay descriptions no longer match the current command shape | The current pinned schema refuses trajectory replay; ST-23 records unresolved reconciliation choices |
+| A replacement diagnostic could be mistaken for the previous report | The local viewer clears prior report state before accepting a new file |
+| Legacy motion endpoints could imply a parallel execution path | They were retired with permanent 410 responses; internal mock operations stay explicitly simulated |
+
+{{< /evidence-table >}}
+
+No current production replay path is claimed. The historical step did not test stop latency, gripper behavior, task success or repeated operation. A public source tag exists, but no approved binary download or real UI screenshot is offered here.
+
+## Next steps {#next-steps}
+Resolve the command-shape decision against the canonical schema, then rerun the complete adapter/mock path before separately authorized hardware evaluation. Extend diagnostic examples only with approved, sanitized files and explicit model/physical scope.

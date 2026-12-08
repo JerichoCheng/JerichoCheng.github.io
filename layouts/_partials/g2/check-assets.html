@@ -1,0 +1,20 @@
+{{ $claims := partialCached "g2/claim-index.html" . }}
+{{ range $id, $m := hugo.Data.media }}
+{{ if not (and (eq $id $m.media_id) (eq $m.permission_status "PUBLIC_LIMITED") $m.source_url $m.rights $m.date $m.mode $m.original_sha256 $m.derived_sha256) }}{{ errorf "Media %s missing provenance/permission" $id }}{{ end }}
+{{ if not (and $m.width $m.height (fileExists (printf "static%s" $m.path)) (fileExists (printf "static%s" $m.license_url))) }}{{ errorf "Media %s missing asset/dimensions/license" $id }}{{ end }}
+{{ range slice "en" "zh" }}{{ $t := index $m . }}{{ if not (and $t.alt $t.caption $t.source_label) }}{{ errorf "Media %s needs locale %s alt/caption" $id . }}{{ end }}{{ end }}
+{{ partial "g2/check-approved-claims.html" (dict "owner" (printf "Media %s" $id) "ids" $m.claim_ids) }}
+{{ end }}
+{{ range $id, $d := hugo.Data.datasets }}
+{{ if not (and (eq $id $d.id) $d.verified_at $d.source_url (eq $d.permission_status "METADATA_ONLY") (eq $d.download_status "not-publicly-downloadable")) }}{{ errorf "Dataset %s needs verified metadata permission" $id }}{{ end }}
+{{ range slice "en" "zh" }}{{ $t := index $d . }}{{ if not (and $t.title $t.facts) }}{{ errorf "Dataset %s missing locale %s" $id . }}{{ end }}{{ end }}
+{{ range $d.versions }}{{ if not (and .id .episodes .frames) }}{{ errorf "Dataset %s incomplete version" $id }}{{ end }}{{ end }}
+{{ partial "g2/check-approved-claims.html" (dict "owner" (printf "Dataset %s" $id) "ids" $d.claim_ids) }}
+{{ end }}
+{{ $ids := slice }}
+{{ range hugo.Data.milestones.items }}
+{{ partial "g2/check-approved-claims.html" (dict "owner" (printf "Milestone %s" .id) "ids" .claim_ids) }}
+{{ if in $ids .id }}{{ errorf "Duplicate milestone %s" .id }}{{ end }}{{ $ids = $ids | append .id }}
+{{ if not (and .id .date .type .status .pinned_ref .source_url .en.title .en.scope .zh.title .zh.scope) }}{{ errorf "Incomplete milestone %s" .id }}{{ end }}
+{{ if not (findRE "^\\d{4}-\\d{2}-\\d{2}$" .date) }}{{ errorf "Milestone %s invalid date" .id }}{{ end }}
+{{ end }}
