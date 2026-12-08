@@ -74,6 +74,9 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     assert.ok(await portrait.isVisible(), route);
     assert.ok(await portrait.getAttribute('alt'), route);
     assert.equal(await page.locator('.home-hero .drawing-sheet').count(), 0, route);
+    assert.equal(await page.locator('.home-section').first().getAttribute('aria-labelledby'), 'flagship-title', route);
+    assert.equal(await page.locator('#selected-work, .home-section .project-row').count(), 0, route);
+    assert.equal(await page.locator('.home-feature .home-writing').count(), 1, route);
   } else {
     assert.equal(await portrait.count(), 0, route);
   }

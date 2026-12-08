@@ -20,12 +20,20 @@
     </div>
   </div>
 </section>
-<section id="selected-work" class="home-section" aria-labelledby="work-title">
-  <div class="section-heading">
-    <h2 id="work-title">{{ i18n "g2_projects" }}</h2>
-    {{ with site.GetPage "/projects" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_all_projects" }}</a>{{ end }}
+<section class="home-section home-feature" aria-labelledby="flagship-title">
+  <div>
+    <h2 id="flagship-title">JCHENG Robotics</h2>
+    <p>{{ $t.flagship_text }}</p>
+    {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }}</a>{{ end }}
   </div>
-  {{ partial "g2/project-list.html" (where (where site.RegularPages "Section" "projects") "Params.featured" true).ByWeight }}
+  <div class="home-writing">
+    <h2>{{ i18n "g2_writing" }}</h2>
+    <p>{{ $t.writing_text }}</p>
+    {{ $post := hugo.Sites.Default.GetPage "/posts/ros2-arm-overview" }}
+    <p><a href="{{ $post.RelPermalink }}" lang="zh-CN" hreflang="zh">{{ $post.Title }}</a></p>
+    {{ if eq .Language.Lang "en" }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
+    <a class="action-link" href="{{ (site.GetPage "/posts").RelPermalink }}">{{ $t.writing_link }}</a>
+  </div>
 </section>
 <section class="home-section" aria-labelledby="questions-title">
   <div class="section-heading"><h2 id="questions-title">{{ $t.research }}</h2></div>
@@ -38,29 +46,11 @@
     {{ end }}
   </div>
 </section>
-<section class="home-section home-current" aria-labelledby="current-title">
-  <div>
-    <h2 id="current-title">{{ $t.current_title }}</h2>
-    <p>{{ $t.current_text }}</p>
-    <a class="action-link" href="{{ (site.GetPage "/research").RelPermalink }}">{{ $t.research_link }}</a>
-  </div>
-  <div>
-    <a class="action-link" href="https://github.com/JerichoCheng">{{ $t.contact }}</a>
-    <p class="muted">{{ i18n "portfolio_current_date" }}</p>
-  </div>
-</section>
-<section class="home-section home-feature" aria-labelledby="flagship-title">
-  <div>
-    <h2 id="flagship-title">JCHENG Robotics</h2>
-    <p>{{ $t.flagship_text }}</p>
-    {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }}</a>{{ end }}
-  </div>
-  <div class="home-writing">
-    <h2>{{ i18n "g2_writing" }}</h2>
-    {{ $post := hugo.Sites.Default.GetPage "/posts/ros2-arm-overview" }}
-    <p><a href="{{ $post.RelPermalink }}" lang="zh-CN" hreflang="zh">{{ $post.Title }}</a></p>
-    {{ if eq .Language.Lang "en" }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
-    <a class="action-link" href="{{ (site.GetPage "/posts").RelPermalink }}">{{ $t.writing_link }}</a>
+<section class="home-section home-contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">{{ $t.contact_title }}</h2>
+  <div class="action-group">
+    <a class="action-link" href="https://github.com/JerichoCheng">GitHub</a>
+    {{ with site.GetPage "/cv" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_cv" }}</a>{{ end }}
   </div>
 </section>
 {{ end }}

@@ -3,9 +3,8 @@ en:
   secondary_name: 程科玮
   secondary_lang: zh-CN
   focus: Robotic manipulation & systems
-  intro: I study how robot manipulation pipelines connect planning, execution and evaluation. My engineering work
-    uses a fixed-pose simulation and a recorded-data replay to examine where failures occur and what a result can
-    support.
+  intro: My focus is robotic manipulation, motion planning and system integration. Here I share JCHENG Robotics
+    and notes from building robot software.
   figure: Pick-and-place in simulation
   figure_alt: Schematic of an articulated arm with a dashed path between a pickup point and a placement point.
   figure_caption: Four-step sequence from the ROS 2 case study. Conceptual drawing.
@@ -15,8 +14,7 @@ en:
   - Close gripper
   - Place
   flagship: A modular robotics system
-  flagship_text: JCHENG Robotics separates operator tools, execution authority and offline evaluation. A versioned
-    freeze record documents what ran together and what each result covers.
+  flagship_text: A robotics software ecosystem connecting operator tools, task execution and recorded-data evaluation.
   flagship_link: Explore the ecosystem
   research: Research questions
   research_text: How can a replay expose regressions, and what evidence is needed to move from fixed poses toward
@@ -24,7 +22,9 @@ en:
   research_link: Read the research agenda
   milestone: Baseline 1 freeze record merged
   writing_link: Browse writing
-  identity: Computer Science undergraduate, University of Western Australia — reported September 2026.
+  writing_text: Notes on robot software, design decisions and debugging.
+  contact_title: Contact
+  identity: Computer Science · University of Western Australia
   current_title: Current research agenda
   current_text: The next questions concern pose-error tolerance and replay sensitivity. The proposed comparisons
     use controlled simulation and recorded inputs, with separate measures for planning and execution.
@@ -44,7 +44,7 @@ zh:
   secondary_name: Jericho Cheng
   secondary_lang: en-US
   focus: 机器人操作与系统
-  intro: 我关注机器人操作中规划、执行与评估如何连接。工程实践通过固定位姿仿真和历史数据回放，追踪故障所在的层级及结果适用的范围。
+  intro: 我关注机器人操作、运动规划与系统工程。在这里记录 JCHENG Robotics 的开发实践，以及机器人软件中的设计取舍与问题求解。
   figure: 仿真抓取与放置
   figure_alt: 关节机械臂示意图，虚线连接抓取位置与放置位置。
   figure_caption: ROS 2 案例中的四步操作顺序。图为原理示意。
@@ -54,14 +54,16 @@ zh:
   - 闭合夹爪
   - 移动至放置位姿
   flagship: 模块化机器人系统
-  flagship_text: JCHENG Robotics 将操作工具、执行权限和离线评估分开。带版本的冻结记录说明哪些模块完成了集成，以及每项结果适用的范围。
+  flagship_text: 围绕机器人操作，连接操作工具、任务执行与历史数据评估的软件生态。
   flagship_link: 查看生态架构
   research: 研究问题
   research_text: 如何用回放发现回归？从固定抓取位姿走向视觉引导抓取时，又需要补充哪些证据？
   research_link: 阅读研究方向
   milestone: Baseline 1 冻结记录已合并
   writing_link: 浏览文章
-  identity: 西澳大学计算机科学本科生，身份见 2026 年 9 月公开复盘。
+  writing_text: 记录机器人软件中的设计取舍、故障排查与开发实践。
+  contact_title: 联系
+  identity: 西澳大学 · 计算机科学
   current_title: 当前研究方向
   current_text: 下一步关注位姿误差容忍度与回放对差异的敏感性。拟使用受控仿真和历史输入进行比较，分别记录规划与执行结果。
   contact: 通过 GitHub 联系
