@@ -3,29 +3,56 @@ en:
   secondary_name: 程科玮
   secondary_lang: zh-CN
   focus: Robotic manipulation & systems
-  intro: I work on motion planning, robot-system interfaces, and ways to verify what a manipulation pipeline actually does. My public projects trace the path from a ROS 2 simulation to recorded-data replay.
+  intro: I study how robot manipulation pipelines connect planning, execution and evaluation. My engineering work
+    uses a fixed-pose simulation and a recorded-data replay to examine where failures occur and what a result can
+    support.
   figure: Pick-and-place in simulation
   figure_alt: Schematic of an articulated arm with a dashed path between a pickup point and a placement point.
   figure_caption: Four-step sequence from the ROS 2 case study. Conceptual drawing.
-  figure_steps: [Open gripper, Pre-grasp, Close gripper, Place]
+  figure_steps:
+  - Open gripper
+  - Pre-grasp
+  - Close gripper
+  - Place
   flagship: A modular robotics system
-  flagship_text: JCHENG Robotics separates operator tools, execution authority and offline evaluation. A versioned freeze record documents what ran together and what each result covers.
+  flagship_text: JCHENG Robotics separates operator tools, execution authority and offline evaluation. A versioned
+    freeze record documents what ran together and what each result covers.
   flagship_link: Explore the ecosystem
   research: Research questions
-  research_text: How can a replay expose regressions, and what evidence is needed to move from fixed poses toward perception-guided grasping?
+  research_text: How can a replay expose regressions, and what evidence is needed to move from fixed poses toward
+    perception-guided grasping?
   research_link: Read the research agenda
   milestone: Baseline 1 freeze record merged
   writing_link: Browse writing
+  identity: Computer Science undergraduate, University of Western Australia — reported September 2026.
+  current_title: Current research agenda
+  current_text: The next questions concern pose-error tolerance and replay sensitivity. The proposed comparisons
+    use controlled simulation and recorded inputs, with separate measures for planning and execution.
+  contact: Contact via GitHub
+  questions:
+  - id: perception-guided-grasping
+    title: When should a grasp use another observation?
+    text: Compare fixed poses with feedback under controlled target perturbations.
+  - id: replay-reproducibility
+    title: What changes can replay detect?
+    text: Check classification preservation and sensitivity to deliberately changed records.
+  - id: execution-boundaries
+    title: What establishes execution completion?
+    text: Keep acceptance, execution and independent read-back observable.
 zh:
   name: 程科玮
   secondary_name: Jericho Cheng
   secondary_lang: en-US
   focus: 机器人操作与系统
-  intro: 我关注运动规划、机器人系统接口，以及如何核验一条操作链路实际完成了什么。公开项目记录了从 ROS 2 仿真到使用历史数据做离线回放的过程。
+  intro: 我关注机器人操作中规划、执行与评估如何连接。工程实践通过固定位姿仿真和历史数据回放，追踪故障所在的层级及结果适用的范围。
   figure: 仿真抓取与放置
   figure_alt: 关节机械臂示意图，虚线连接抓取位置与放置位置。
   figure_caption: ROS 2 案例中的四步操作顺序。图为原理示意。
-  figure_steps: [张开夹爪, 移动至预抓取位姿, 闭合夹爪, 移动至放置位姿]
+  figure_steps:
+  - 张开夹爪
+  - 移动至预抓取位姿
+  - 闭合夹爪
+  - 移动至放置位姿
   flagship: 模块化机器人系统
   flagship_text: JCHENG Robotics 将操作工具、执行权限和离线评估分开。带版本的冻结记录说明哪些模块完成了集成，以及每项结果适用的范围。
   flagship_link: 查看生态架构
@@ -34,3 +61,17 @@ zh:
   research_link: 阅读研究方向
   milestone: Baseline 1 冻结记录已合并
   writing_link: 浏览文章
+  identity: 西澳大学计算机科学本科生，身份见 2026 年 9 月公开复盘。
+  current_title: 当前研究方向
+  current_text: 下一步关注位姿误差容忍度与回放对差异的敏感性。拟使用受控仿真和历史输入进行比较，分别记录规划与执行结果。
+  contact: 通过 GitHub 联系
+  questions:
+  - id: perception-guided-grasping
+    title: 抓取何时需要重新观测？
+    text: 在受控目标扰动下，比较固定位姿与反馈修正。
+  - id: replay-reproducibility
+    title: 回放能检测哪些变化？
+    text: 检查分类保留，以及对刻意改变的记录是否敏感。
+  - id: execution-boundaries
+    title: 什么能证明执行完成？
+    text: 分别观测请求许可、执行与独立读回。

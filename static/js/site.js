@@ -27,3 +27,37 @@ const articleContents = document.querySelector('.post-single > details.toc');
 if (articleContents && window.matchMedia('(min-width: 1024px)').matches) {
   articleContents.open = true;
 }
+
+// Carry reading context only between a paired page selected by the reader.
+const languageLink = document.querySelector('.language-link');
+languageLink?.addEventListener('click', () => {
+  const target = new URL(languageLink.href);
+  if (target.pathname.endsWith('/posts/') && location.pathname.includes('/posts/')) return;
+  if (location.hash) target.hash = location.hash;
+  languageLink.href = target.href;
+  try {
+    const travel = document.documentElement.scrollHeight - innerHeight;
+    sessionStorage.setItem('language-reading-position', JSON.stringify({
+      path: target.pathname,
+      fraction: travel > 0 ? scrollY / travel : 0
+    }));
+  } catch {
+    // Paired page links still work with storage disabled.
+  }
+});
+window.addEventListener('load', () => {
+  try {
+    const saved = sessionStorage.getItem('language-reading-position');
+    if (!saved) return;
+    sessionStorage.removeItem('language-reading-position');
+    const position = JSON.parse(saved);
+    if (position.path !== location.pathname) return;
+    if (location.hash) {
+      const section = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (section) { section.scrollIntoView(); return; }
+    }
+    scrollTo(0, position.fraction * (document.documentElement.scrollHeight - innerHeight));
+  } catch {
+    // Reading starts at the ordinary page destination.
+  }
+}, { once: true });

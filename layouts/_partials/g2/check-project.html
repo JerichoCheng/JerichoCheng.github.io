@@ -1,6 +1,10 @@
 {{ $p := .Params }}
-{{ range slice "id" "status" "validation_modes" "role" "period" "last_verified" "public_evidence" "limitations" "summary" }}
+{{ range slice "id" "status" "validation_modes" "role" "period" "last_verified" "public_evidence" "limitations" "summary" "problem" "approach" "result" "locale" "evidence_level" }}
   {{ if not (index $p .) }}{{ errorf "Project %s needs %s" $.Path . }}{{ end }}
+{{ end }}
+{{ if ne $p.locale .Language.Lang }}{{ errorf "Project %s locale must match its Hugo language" .Path }}{{ end }}
+{{ if not (in (slice "planned" "simulation" "offline replay" "hardware read-only" "real-robot execution") $p.evidence_level) }}
+  {{ errorf "Unknown evidence level %q for %s" $p.evidence_level .Path }}
 {{ end }}
 {{ if not (and .Title .Description (eq $p.id .File.TranslationBaseName) .IsTranslated (isset $p "featured")) }}
   {{ errorf "Project %s needs a shared ID, a translation, a featured flag, and localized title and description" .Path }}

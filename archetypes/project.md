@@ -3,6 +3,11 @@ id: "{{ .Name }}"
 title: "{{ replace .Name "-" " " | title }}"
 description: ""
 summary: ""
+problem: ""
+approach: ""
+result: ""
+evidence_level: planned
+locale: "" # Set to zh or en to match the language suffix.
 draft: true
 status: in-development
 validation_modes: []
@@ -16,10 +21,18 @@ media: []
 limitations: []
 related: []
 ---
-## Problem and setup
+## Overview
 
-## Method and contribution
+## Problem and motivation
 
-## What ran
+## System and method
 
-## Limits
+## My contribution
+
+## Evidence and results
+
+## Failure cases and limitations
+
+## Next steps
+
+<!-- Resources and technical provenance are rendered from public_evidence. -->
