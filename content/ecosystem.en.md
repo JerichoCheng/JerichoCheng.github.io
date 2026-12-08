@@ -9,7 +9,7 @@ layout: ecosystem
 
 ## The engineering question
 
-Can each part of a robotics system evolve while a trial still has a traceable configuration, execution path, and result? JCHENG Robotics separates interface definitions, execution, operator tooling, and evaluation. I authored the [merged Baseline 1 freeze record](https://github.com/JCHENG-Robotics/.github/pull/40), which documents the scope of the offline integration baseline.
+Can each part of a robotics system evolve while a trial still has a traceable configuration, execution path, and result? JCHENG Robotics separates interface definitions, execution, operator tooling, and evaluation. I authored the [PR finalizing the Baseline 1 freeze record](https://github.com/JCHENG-Robotics/.github/pull/40), which documents the scope of the offline integration baseline.
 
 </div>
 <div class="ecosystem-architecture">
@@ -60,3 +60,15 @@ Can each part of a robotics system evolve while a trial still has a traceable co
 Offline integration establishes a recorded combination of modules. Simulation and hardware results apply to the named setup and trial. See the [organization's dated status snapshot](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#current-status) for deployment readiness and platform-specific limits.
 
 [Browse JCHENG Robotics source repositories](https://github.com/JCHENG-Robotics).
+
+## An end-to-end replay
+
+A recorded tray/frame proxy supplies classifications to the scenario → application → skill → replay chain. The benchmark compares the resulting classifications against the input under a fixed suite. Its report records four matching samples from one trial. Invalid input units or schema fields are checked at the harness boundary; the result of this particular rerun is documented in the [replay case]({{< relref "/projects/offline-replay" >}}).
+
+This architecture separates command authority from file-based evaluation. A mismatched contract can restrict execution, as the Studio snapshot records. The available evidence supports those interfaces and this one replay result. A controlled comparison of latency, physical task success or safety improvement remains an open experiment.
+
+## Repository guide
+
+- **Interfaces and execution.** [Contracts](https://github.com/JCHENG-Robotics/jcheng-interfaces) and [System](https://github.com/JCHENG-Robotics/jcheng-system).
+- **Operator tooling.** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio).
+- **Recorded evidence.** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark) and its pinned report in the case above.

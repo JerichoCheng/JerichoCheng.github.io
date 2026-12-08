@@ -65,6 +65,7 @@ languages:
         - {identifier: ecosystem, name: 生态, pageRef: /ecosystem, weight: 30}
         - {identifier: writing, name: 写作, pageRef: /posts, weight: 40}
         - {identifier: about, name: 关于, pageRef: /about, weight: 50}
+        - {identifier: cv, name: 简历, pageRef: /cv, weight: 60}
   en:
     label: English
     locale: en-US
@@ -81,6 +82,7 @@ languages:
         - {identifier: ecosystem, name: Ecosystem, pageRef: /ecosystem, weight: 30}
         - {identifier: writing, name: Writing, pageRef: /posts, weight: 40}
         - {identifier: about, name: About, pageRef: /about, weight: 50}
+        - {identifier: cv, name: CV, pageRef: /cv, weight: 60}
 
 markup:
   highlight:

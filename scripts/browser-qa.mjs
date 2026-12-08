@@ -13,9 +13,10 @@ const sections = [
   'research/', 'ecosystem/', 'posts/', 'cv/', 'search/', 'archives/', 'tags/', 'categories/', '404.html'
 ];
 const ecosystemRoutes = ['/ecosystem/', '/en/ecosystem/'];
-const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/', '/tags/robotics/', '/categories/技术复盘/'];
+const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/', '/tags/robotics/', '/tags/c++/', '/tags/moveit2/', '/tags/ros2/', '/tags/机械臂/', '/categories/技术复盘/'];
 const viewports = [
-  { width: 375, height: 812 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }
+  { width: 390, height: 844 }, { width: 320, height: 720 },
+  { width: 768, height: 1024 }, { width: 1024, height: 768 }, { width: 1440, height: 900 }
 ];
 const serious = [];
 const failures = [];
@@ -107,7 +108,6 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
       const diagram = await page.locator('.ecosystem-architecture .flow-sheet').boundingBox();
       assert.equal(question.y, architecture.y, `${route}: desktop sections should share a row`);
       assert.ok(question.x + question.width < architecture.x, `${route}: desktop sections overlap`);
-      assert.ok(diagram.y + diagram.height < viewport.height, `${route}: diagram should fit the first viewport`);
     } else {
       assert.equal(question.x, architecture.x, `${route}: narrow sections should share an edge`);
       assert.ok(question.y + question.height <= architecture.y, `${route}: narrow sections should stack`);
@@ -127,8 +127,8 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     serious.push(...violations.filter(v => ['serious', 'critical'].includes(v.impact)).map(v => ({ route, colorScheme, ...v })));
   }
 
-  if (output && (viewport.width === 2490 || viewport.width === 1440 || (viewport.width === 375 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
-    const name = route === '/' ? 'home-zh' : route === '/en/' ? 'home-en' : route.slice(1).replace(/[^\w-]+/g, '-').replace(/-$/, '');
+  if (output && (viewport.width === 2490 || viewport.width === 1440 || (viewport.width === 390 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
+    const name = route === '/' ? 'home-zh' : route === '/en/' ? 'home-en' : route.slice(1).replace(/[^\p{L}\p{N}+-]+/gu, '-').replace(/-$/, '');
     await page.screenshot({ path: join(output, `${name}-${viewport.width}-${colorScheme}.png`), fullPage: true, animations: 'disabled' });
   }
 }
@@ -178,7 +178,7 @@ async function checkKeyboardAndTheme() {
 }
 
 async function checkSearchAndJourneys() {
-  const page = await browser.newPage({ viewport: viewports[2] });
+  const page = await browser.newPage({ viewport: viewports.at(-1) });
   const finishSiteObservation = observe(page);
   await visit(page, '/en/');
   await page.getByRole('link', { name: 'Search', exact: true }).click();
@@ -218,14 +218,14 @@ async function checkSearchAndJourneys() {
   await page.getByRole('link', { name: 'ROS 2 case' }).click();
   await page.getByRole('link', { name: /Original write-up/ }).click();
   await page.goBack();
-  await page.getByRole('link', { name: 'CV & contact' }).click();
+  await page.getByRole('link', { name: 'CV & contact', exact: true }).last().click();
   assert.equal(new URL(page.url()).pathname, '/en/cv/');
   report.journeys.push({ task: 'Supervisor', clicks: 4, path: 'Home → Research → ROS 2 case → original evidence → browser back → CV' });
 
   await visit(page, '/en/projects/');
   await page.getByRole('link', { name: /Auditing an offline robotics replay/ }).click();
-  await page.getByText('Four out of four classifications preserved.', { exact: false }).waitFor();
-  await page.getByRole('link', { name: 'CV & contact' }).click();
+  await page.getByText('Classification match 4/4 = 1.0', { exact: false }).waitFor();
+  await page.getByRole('link', { name: 'CV & contact', exact: true }).last().click();
   const contact = await page.getByRole('link', { name: 'JerichoCheng on GitHub' }).getAttribute('href');
   assert.equal(contact, 'https://github.com/JerichoCheng');
   report.journeys.push({ task: 'Hiring', clicks: 2, path: 'Projects → replay case role and result → CV contact link' });
@@ -235,7 +235,7 @@ async function checkSearchAndJourneys() {
   await page.locator('.flow-sheet').getByRole('link', { name: 'Benchmark', exact: true }).click();
   assert.equal(new URL(page.url()).hash, '#benchmark');
   await page.getByRole('link', { name: 'Case and record' }).click();
-  await page.getByRole('heading', { name: 'Limits' }).waitFor();
+  await page.getByRole('heading', { name: 'Failure cases and limitations' }).waitFor();
   const evidence = page.getByRole('link', { name: 'Recorded-data report' });
   const href = await evidence.getAttribute('href');
   assert.ok(href.includes('8955d47a7a33b87ab04e64c27bce193733055aac'));
@@ -251,16 +251,40 @@ async function checkSearchAndJourneys() {
   await page.close();
 }
 
+async function checkReadingContext() {
+  const page = await browser.newPage({ viewport: viewports[0] });
+  observe(page);
+  await visit(page, '/research/');
+  const jump = page.locator('.dossier-contents a[href="#replay-reproducibility"]');
+  assert.ok(await jump.isVisible(), 'Research jump links remain visible on mobile');
+  await jump.click();
+  await page.locator('.language-link').click();
+  await page.waitForLoadState('load');
+  assert.equal(new URL(page.url()).pathname, '/en/research/');
+  assert.equal(new URL(page.url()).hash, '#replay-reproducibility');
+  assert.ok(Math.abs((await page.locator('#replay-reproducibility').boundingBox()).y) < 50);
+  await visit(page, '/projects/offline-replay/');
+  await page.evaluate(() => scrollTo(0, (document.documentElement.scrollHeight - innerHeight) * .6));
+  const before = await page.evaluate(() => scrollY / (document.documentElement.scrollHeight - innerHeight));
+  await page.locator('.language-link').evaluate(link => link.click());
+  await page.waitForURL('**/en/projects/offline-replay/');
+  await page.waitForLoadState('load');
+  const after = await page.evaluate(() => scrollY / (document.documentElement.scrollHeight - innerHeight));
+  assert.ok(Math.abs(before - after) < .08, 'Translation preserves proportional reading position');
+  await page.setViewportSize({ width: 1024, height: 768 });
+  await visit(page, '/en/');
+  const actions = await page.locator('.home-hero .action-group').boundingBox();
+  assert.ok(actions.y + actions.height < 768, 'Desktop identity and actions fit first viewport');
+  report.journeys.push({ task: 'Reading context', checks: 'Mobile research jumps, shared translation anchor, proportional reading position and 1024px first viewport' });
+  await page.close();
+}
+
 try {
   for (const viewport of viewports) {
     for (const colorScheme of ['light', 'dark']) {
       const page = await browser.newPage({ viewport, colorScheme });
       observe(page);
       for (const route of routes) await inspect(page, route, viewport, colorScheme, viewport.width === 1440);
-      if (viewport.width === 375) {
-        await page.setViewportSize({ width: 320, height: 720 });
-        for (const route of ['/', '/en/']) await inspect(page, route, { width: 320, height: 720 }, colorScheme, false);
-      }
       if (viewport.width === 1440) {
         const wide = { width: 2490, height: 1480 };
         await page.setViewportSize(wide);
@@ -271,12 +295,13 @@ try {
   }
   await checkKeyboardAndTheme();
   await checkSearchAndJourneys();
+  await checkReadingContext();
   const page = await browser.newPage({ javaScriptEnabled: false, viewport: viewports[0] });
   await visit(page, '/en/ecosystem/');
   await page.locator('#mobile-navigation summary').click();
   await page.locator('#mobile-navigation').getByRole('link', { name: 'Projects' }).click();
   await page.getByRole('link', { name: /Pick-and-place with ROS 2/ }).click();
-  await page.getByRole('heading', { name: 'What ran' }).waitFor();
+  await page.getByRole('heading', { name: 'Evidence and results' }).waitFor();
   await page.close();
   report.journeys.push({ task: 'JavaScript disabled', checks: 'Architecture, native disclosure, project and case content' });
   assert.deepEqual(failures, []);

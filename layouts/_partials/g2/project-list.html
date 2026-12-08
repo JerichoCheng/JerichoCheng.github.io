@@ -3,10 +3,12 @@
   <article class="project-row">
     <div>
       <p class="validation-label">{{ range $i, $mode := .Params.validation_modes }}{{ if $i }} · {{ end }}{{ i18n (printf "g2_%s" $mode) }}{{ end }}</p>
-      <h3><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">↗</span></a></h3>
-      <p>{{ .Params.summary }}</p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">→</span></a></h3>
+      <p>{{ .Params.problem | default .Params.summary }}</p>
+      <p class="project-method">{{ .Params.approach }}</p>
     </div>
     <div class="row-contribution">
+      <p class="result-line">{{ .Params.result }}</p>
       <p class="field-label">{{ i18n "g2_role" }}</p>
       <p>{{ .Params.role }}</p>
       {{ with index .Params.public_evidence 0 }}

@@ -17,7 +17,7 @@
     {{ end }}
     <div class="post-content case-prose">{{ .Content }}</div>
     <section class="case-evidence" aria-labelledby="evidence-heading">
-      <h2 id="evidence-heading">{{ i18n "g2_evidence" }}</h2>
+      <h2 id="evidence-heading">{{ i18n "portfolio_resources" }}</h2>
       <ul>
         {{ range .Params.public_evidence }}
         <li>
@@ -26,6 +26,13 @@
         </li>
         {{ end }}
       </ul>
+      <details class="technical-provenance">
+        <summary>{{ i18n "portfolio_provenance" }}</summary>
+        <ul>
+          {{ range .Params.public_evidence }}<li><code>{{ .pinned_ref }}</code> — {{ .kind }}</li>{{ end }}
+          <li>{{ i18n "g2_verified" }} {{ .Params.last_verified }}</li>
+        </ul>
+      </details>
     </section>
     {{ with .Params.related }}
     <nav class="case-related" aria-label="{{ i18n "g2_projects" }}">

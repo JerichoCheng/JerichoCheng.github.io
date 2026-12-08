@@ -1,0 +1,70 @@
+{
+  "home": {
+    "performance": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "accessibility": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "best-practices": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "seo": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    }
+  },
+  "case": {
+    "performance": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "accessibility": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "best-practices": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    },
+    "seo": {
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "median": 100
+    }
+  }
+}

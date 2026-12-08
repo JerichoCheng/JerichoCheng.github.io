@@ -9,7 +9,7 @@ layout: ecosystem
 
 ## 工程问题
 
-各模块独立演进之后，能否追溯一次试验使用的配置、执行链路和结果？JCHENG Robotics 将接口定义、执行、操作工具与评估分开。我提交了已合并的 [Baseline 1 冻结记录](https://github.com/JCHENG-Robotics/.github/pull/40)，记录离线集成基线的覆盖范围。
+各模块独立演进之后，能否追溯一次试验使用的配置、执行链路和结果？JCHENG Robotics 将接口定义、执行、操作工具与评估分开。我提交了[最终整理 Baseline 1 冻结记录的 PR](https://github.com/JCHENG-Robotics/.github/pull/40)，记录离线集成基线的覆盖范围。
 
 </div>
 <div class="ecosystem-architecture">
@@ -60,3 +60,15 @@ layout: ecosystem
 离线集成记录的是给定的模块组合。仿真和实机结果仅适用于各自的设置与试验。部署状态与平台限制可参见[组织状态快照](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#current-status)。
 
 [浏览 JCHENG Robotics 源码仓库](https://github.com/JCHENG-Robotics)。
+
+## 端到端回放案例
+
+托盘/框架代理历史记录向场景 → 应用 → 技能 → 回放链路提供分类。基准工具按固定套件比较输出分类与输入，报告记录一条试验中四个样本一致。无效单位或结构字段由工具入口检查。此次重跑结果见[回放案例]({{< relref "/projects/offline-replay" >}})。
+
+架构将指令权限与基于文件的评估分开。Studio 快照记录了接口契约不匹配可能限制执行。现有证据支持这些接口与此次回放结果。延迟、实物任务成功或安全性改善的受控对比仍待实验。
+
+## 仓库导航
+
+- **接口与执行。** [契约](https://github.com/JCHENG-Robotics/jcheng-interfaces)和 [System](https://github.com/JCHENG-Robotics/jcheng-system)。
+- **操作工具。** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio)。
+- **历史证据。** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark)，固定报告见上方案例。

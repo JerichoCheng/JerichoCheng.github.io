@@ -1,28 +1,85 @@
 en:
   heading: Intent, execution and evidence
   lanes:
-    - name: Execution path
-      nodes:
-        - {name: "Studio", detail: "Operator intent", id: studio}
-        - {name: "System", detail: "Validate and arbitrate", id: system}
-        - {name: "Hardware bridge", detail: "Publish and read back", id: system}
-    - name: Offline evidence path
-      nodes:
-        - {name: "Recorded trial", detail: "Dataset digest", id: benchmark}
-        - {name: "Benchmark", detail: "Apply suite", id: benchmark}
-        - {name: "Report", detail: "Result and limits", id: benchmark}
-  caption: Solid arrows show documented paths. The file-based evaluation lane runs separately from the motion path.
+  - name: Execution path
+    nodes:
+    - name: Studio
+      detail: Operator intent
+      id: studio
+    - name: System
+      detail: Validate and arbitrate
+      id: system
+    - name: Hardware bridge
+      detail: Publish and read back
+      id: system
+    scope: Documented execution architecture; platform-specific real-robot evidence
+      is linked upstream.
+  - name: State data path
+    scope: Gateway state observed with mock and a real read-only gateway in the Studio
+      snapshot.
+    nodes:
+    - name: Bridge read-back
+      detail: Observed state
+      id: system
+    - name: System gateway
+      detail: HTTP / WS
+      id: system
+    - name: Studio
+      detail: Diagnostics
+      id: studio
+  - name: Offline evidence path
+    nodes:
+    - name: Recorded trial
+      detail: Dataset digest
+      id: benchmark
+    - name: Benchmark
+      detail: Apply suite
+      id: benchmark
+    - name: Report
+      detail: Result and limits
+      id: benchmark
+    scope: Implemented offline replay; four samples from one trial. Dataset capture
+      unverified.
+  caption: Solid arrows show documented interfaces and the offline replay chain. Each
+    lane states its evidence scope; real-robot execution is specific to the upstream
+    trial.
 zh:
   heading: 意图、执行与证据
   lanes:
-    - name: 执行链路
-      nodes:
-        - {name: Studio, detail: 操作员意图, id: studio}
-        - {name: System, detail: 核验与仲裁, id: system}
-        - {name: 硬件桥接, detail: 发布与读回, id: system}
-    - name: 离线证据链路
-      nodes:
-        - {name: 历史试验, detail: 数据集摘要, id: benchmark}
-        - {name: 基准工具, detail: 按套件评分, id: benchmark}
-        - {name: 报告, detail: 结果与局限, id: benchmark}
-  caption: 实线箭头表示公开资料记录的链路。基于文件的评估链路独立于运动执行。
+  - name: 执行链路
+    nodes:
+    - name: Studio
+      detail: 操作员意图
+      id: studio
+    - name: System
+      detail: 核验与仲裁
+      id: system
+    - name: 硬件桥接
+      detail: 发布与读回
+      id: system
+    scope: 已记录的执行架构；特定平台的实机证据见上游来源。
+  - name: 状态数据路径
+    scope: Studio 快照记录 mock 和真实只读网关的状态观测。
+    nodes:
+    - name: 桥接读回
+      detail: 观测状态
+      id: system
+    - name: System gateway
+      detail: HTTP / WS
+      id: system
+    - name: Studio
+      detail: 诊断信息
+      id: studio
+  - name: 离线证据链路
+    nodes:
+    - name: 历史试验
+      detail: 数据集摘要
+      id: benchmark
+    - name: 基准工具
+      detail: 按套件评分
+      id: benchmark
+    - name: 报告
+      detail: 结果与局限
+      id: benchmark
+    scope: 已实现离线回放；一条试验四个样本，采集过程未核验。
+  caption: 实线箭头表示已记录接口和离线回放链路。各路径单独说明证据范围；实机执行仅适用上游指定试验。

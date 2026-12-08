@@ -36,3 +36,5 @@ The verifier checks rendered pages, resources, anchors, bilingual metadata, hist
 - PRs run `Website checks`. The existing Pages workflow builds and deploys from `main`; review and merge the PR through the normal repository controls.
 
 [Maintenance and rollback](docs/website/MAINTENANCE.md) · [Baseline](docs/website/BASELINE-AUDIT.md) · [Design](docs/website/DESIGN-SPEC.md) · [QA evidence](docs/website/QA-REPORT.md) · [Skills record](docs/website/SKILLS-REPORT.md).
+
+[Academic Portfolio V2: changes, phase gates and evidence](docs/portfolio-v2/README.md) · [Current QA](docs/portfolio-v2/qa-report.md) · [Before/after screenshots](docs/portfolio-v2/screenshots/README.md).
