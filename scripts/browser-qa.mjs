@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
@@ -8,12 +8,25 @@ const base = new URL(process.env.G2_PREVIEW || 'http://127.0.0.1:1322');
 const output = process.env.G2_SCREENSHOTS;
 const axePath = fileURLToPath(import.meta.resolve('axe-core/axe.min.js'));
 const report = { browser: '', layout: [], axe: [], journeys: [], external: [] };
-const sections = [
-  '', 'about/', 'projects/', 'projects/ros2-pick-place/', 'projects/offline-replay/',
-  'research/', 'ecosystem/', 'posts/', 'cv/', 'search/', 'archives/', 'tags/', 'categories/', '404.html'
-];
+// Enumerate the matching build, so added pages cannot silently escape the matrix.
+const siteDir = process.env.G2_SITE_DIR || 'public';
+async function enumerateRoutes(directory, relative = '') {
+  const found = [];
+  for (const entry of await readdir(directory, { withFileTypes: true })) {
+    const name = relative + entry.name;
+    if (entry.isDirectory()) found.push(...await enumerateRoutes(join(directory, entry.name), name + '/'));
+    else if (entry.name.endsWith('.html')) {
+      const html = await readFile(join(directory, entry.name), 'utf8');
+      if (/http-equiv=["']?refresh/i.test(html)) continue;
+      found.push('/' + name.replace(/index\.html$/, ''));
+    }
+  }
+  return found.sort();
+}
+const routes = await enumerateRoutes(siteDir);
+assert.ok(routes.length >= 41, 'Expected legacy pages and six G2.1 translated routes');
+report.routes = routes;
 const ecosystemRoutes = ['/ecosystem/', '/en/ecosystem/'];
-const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/', '/tags/robotics/', '/tags/c++/', '/tags/moveit2/', '/tags/ros2/', '/tags/机械臂/', '/categories/技术复盘/'];
 const viewports = [
   { width: 390, height: 844 }, { width: 320, height: 720 },
   { width: 768, height: 1024 }, { width: 1024, height: 768 }, { width: 1440, height: 900 }
@@ -58,6 +71,12 @@ function observe(page) {
 
 async function inspect(page, route, viewport, colorScheme, runAxe) {
   await visit(page, route);
+  // Load every lazy figure before checking images and taking a full-page capture.
+  for (const image of await page.locator('img[loading="lazy"]').all()) {
+    await image.scrollIntoViewIfNeeded();
+    await image.evaluate(img => img.decode());
+  }
+  await page.evaluate(() => scrollTo(0, 0));
   const result = await page.evaluate(() => ({
     width: document.documentElement.scrollWidth,
     heading: document.querySelector('h1').innerText,
@@ -130,7 +149,7 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     serious.push(...violations.filter(v => ['serious', 'critical'].includes(v.impact)).map(v => ({ route, colorScheme, ...v })));
   }
 
-  if (output && (viewport.width === 2490 || viewport.width === 1440 || (viewport.width === 390 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
+  if (output && (viewport.width === 2490 || viewport.width === 1440 || (viewport.width === 390 && ['/','/en/','/ecosystem/','/en/ecosystem/','/projects/piper-x-manipulation/','/en/projects/piper-x-manipulation/','/projects/studio/','/en/projects/studio/','/datasets/','/en/datasets/','/research/','/en/research/','/cv/','/en/cv/','/en/projects/ros2-pick-place/'].includes(route)))) {
     const name = route === '/' ? 'home-zh' : route === '/en/' ? 'home-en' : route.slice(1).replace(/[^\p{L}\p{N}+-]+/gu, '-').replace(/-$/, '');
     await page.screenshot({ path: join(output, `${name}-${viewport.width}-${colorScheme}.png`), fullPage: true, animations: 'disabled' });
   }
@@ -282,6 +301,55 @@ async function checkReadingContext() {
   await page.close();
 }
 
+async function checkExpandedEvidence() {
+  const page = await browser.newPage({ viewport: viewports[0] });
+  observe(page);
+  await visit(page, '/en/');
+  await page.locator('.home-feature a[href="/en/ecosystem/"]').first().click();
+  assert.equal(new URL(page.url()).pathname, '/en/ecosystem/');
+  await page.getByRole('link', { name: 'PiPER X case', exact: true }).click();
+  assert.equal(new URL(page.url()).pathname, '/en/projects/piper-x-manipulation/');
+  await page.locator('.case-contents a[href="#limitations"]').click();
+  await page.locator('#limitations').waitFor();
+  const source = page.locator('.case-evidence a[href^="https://github.com/"]').first();
+  assert.match(await source.getAttribute('href'), /\/blob\/[0-9a-f]{40}\//);
+  const region = page.locator('.evidence-table').first();
+  await region.focus();
+  await page.keyboard.press('ArrowRight');
+  await page.waitForTimeout(150);
+  assert.ok(await region.evaluate(el => el.scrollLeft > 0), 'Focused evidence table scrolls by keyboard');
+  await page.locator('.language-link').click();
+  await page.waitForLoadState('load');
+  assert.equal(new URL(page.url()).hash, '#limitations');
+  report.journeys.push({ task: 'Flagship to PiPER evidence', checks: 'Home → Ecosystem → PiPER → limits/source; shared translation anchor; named table keyboard scroll' });
+  await visit(page, '/en/ecosystem/');
+  await page.getByRole('link', { name: 'Studio case', exact: true }).click();
+  assert.equal(new URL(page.url()).pathname, '/en/projects/studio/');
+  assert.ok(await page.locator('.case-evidence a[href*="ST-23-CONTRACT-DECISION"]').count());
+  report.journeys.push({ task: 'Studio case', checks: 'Flagship → Studio → pinned replay admission and historical step records' });
+  await visit(page, '/en/datasets/');
+  await page.locator('.dossier-contents a[href="#license"]').click();
+  assert.match(await page.locator('.post-content').innerText(), /metadata only|metadata snapshot/);
+  assert.equal(await page.locator('a[download]').count(), 0);
+  await page.getByRole('link', { name: 'Explore the research questions', exact: true }).click();
+  assert.equal(new URL(page.url()).pathname, '/en/research/');
+  assert.match(await page.locator('.post-content').innerText(), /Hypothesis/);
+  assert.ok(await page.locator('.post-content a[href*="GSH-C5-SEATING-REVIEW"]').count());
+  report.journeys.push({ task: 'Datasets and research', checks: 'Scope/license, absent unapproved download, proposed evaluation versus pinned model findings' });
+  await visit(page, '/cv/');
+  await page.locator('a[href="/projects/studio/"]').click();
+  assert.equal(new URL(page.url()).pathname, '/projects/studio/');
+  report.journeys.push({ task: 'Profile to contribution', checks: 'Chinese HTML CV → detailed Studio contribution' });
+  await page.close();
+  const plain = await browser.newPage({ javaScriptEnabled: false, viewport: viewports[0] });
+  for (const route of ['/en/datasets/','/projects/studio/','/en/projects/piper-x-manipulation/','/research/']) {
+    await visit(plain, route);
+    assert.ok(await plain.locator('main a[href^="https://"]').count(), route);
+  }
+  await plain.close();
+  report.journeys.push({ task: 'New content without JavaScript', checks: 'Dataset, both cases and research retain content and evidence links' });
+}
+
 try {
   for (const viewport of viewports) {
     for (const colorScheme of ['light', 'dark']) {
@@ -299,6 +367,7 @@ try {
   await checkKeyboardAndTheme();
   await checkSearchAndJourneys();
   await checkReadingContext();
+  await checkExpandedEvidence();
   const page = await browser.newPage({ javaScriptEnabled: false, viewport: viewports[0] });
   await visit(page, '/en/ecosystem/');
   await page.locator('#mobile-navigation summary').click();

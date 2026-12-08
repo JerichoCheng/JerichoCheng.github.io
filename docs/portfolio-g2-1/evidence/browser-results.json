@@ -1,0 +1,6420 @@
+{
+  "browser": "159.0.8154.6",
+  "layout": [
+    {
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "light",
+      "width": 390,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "colorScheme": "dark",
+      "width": 390,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "light",
+      "width": 320,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "colorScheme": "dark",
+      "width": 320,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "light",
+      "width": 768,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "colorScheme": "dark",
+      "width": 768,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "light",
+      "width": 1024,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "colorScheme": "dark",
+      "width": 1024,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "light",
+      "width": 1440,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "light",
+      "width": 2490,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "colorScheme": "dark",
+      "width": 1440,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "程科玮",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/404.html",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "找不到页面",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/about/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "关于",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/archives/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "归档",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Categories",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "技术复盘 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/cv/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "简历与联系",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/datasets/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "数据集与学习证据",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/ecosystem/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "JCHENG Robotics",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Jericho Cheng",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/404.html",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Page not found",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/about/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "About",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/archives/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Archive",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/categories/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Categories",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/cv/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "CV & contact",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/datasets/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Datasets & learning evidence",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "JCHENG Robotics",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/posts/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Writing",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Projects",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Auditing an offline robotics replay",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "PiPER X tray manipulation",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Pick-and-place with ROS 2",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "JCHENG Studio operator console",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/research/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Research",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/search/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Search",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/en/tags/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Tags",
+      "lang": "en-US",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "技术写作",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "项目",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "机器人离线回放核验",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "PiPER X 托盘操作与坐标变换",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "ROS 2 机械臂抓取与放置",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/projects/studio/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "JCHENG Studio 设备操作台",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/research/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "研究方向",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/search/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "搜索",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Tags",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/c++/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "C++ ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "MoveIt2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "Robotics ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "ROS2 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "viewport": {
+        "width": 2490,
+        "height": 1480
+      },
+      "colorScheme": "dark",
+      "width": 2490,
+      "heading": "机械臂 ",
+      "lang": "zh-CN",
+      "brokenImages": []
+    }
+  ],
+  "axe": [
+    {
+      "route": "/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/404.html",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/archives/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/categories/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/cv/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/datasets/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/ecosystem/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/404.html",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/about/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/archives/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/categories/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/cv/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/datasets/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/posts/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/research/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/search/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/en/tags/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/posts/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/projects/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/projects/studio/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/research/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/search/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/c++/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "colorScheme": "light",
+      "violations": []
+    },
+    {
+      "route": "/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/404.html",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/archives/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/categories/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/cv/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/datasets/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/ecosystem/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/404.html",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/about/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/archives/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/categories/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/cv/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/datasets/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/ecosystem/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/posts/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/piper-x-manipulation/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/projects/studio/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/research/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/search/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/en/tags/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/posts/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/projects/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/projects/piper-x-manipulation/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/projects/studio/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/research/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/search/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/c++/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/moveit2/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/robotics/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/ros2/",
+      "colorScheme": "dark",
+      "violations": []
+    },
+    {
+      "route": "/tags/机械臂/",
+      "colorScheme": "dark",
+      "violations": []
+    }
+  ],
+  "journeys": [
+    {
+      "task": "Mobile keyboard and theme",
+      "checks": "Tab, Shift+Tab, Enter, Escape, visible skip focus, reduced motion, translation, theme persistence and system changes"
+    },
+    {
+      "task": "Supervisor",
+      "clicks": 4,
+      "path": "Home → Research → ROS 2 case → original evidence → browser back → CV"
+    },
+    {
+      "task": "Hiring",
+      "clicks": 2,
+      "path": "Projects → replay case role and result → CV contact link"
+    },
+    {
+      "task": "Peer",
+      "clicks": 3,
+      "path": "Home → ecosystem → benchmark node → replay case → pinned record link"
+    },
+    {
+      "task": "Reading context",
+      "checks": "Mobile research jumps, shared translation anchor, proportional reading position and 1024px first viewport"
+    },
+    {
+      "task": "Flagship to PiPER evidence",
+      "checks": "Home → Ecosystem → PiPER → limits/source; shared translation anchor; named table keyboard scroll"
+    },
+    {
+      "task": "Studio case",
+      "checks": "Flagship → Studio → pinned replay admission and historical step records"
+    },
+    {
+      "task": "Datasets and research",
+      "checks": "Scope/license, absent unapproved download, proposed evaluation versus pinned model findings"
+    },
+    {
+      "task": "Profile to contribution",
+      "checks": "Chinese HTML CV → detailed Studio contribution"
+    },
+    {
+      "task": "New content without JavaScript",
+      "checks": "Dataset, both cases and research retain content and evidence links"
+    },
+    {
+      "task": "JavaScript disabled",
+      "checks": "Architecture, native disclosure, project and case content"
+    }
+  ],
+  "external": [],
+  "routes": [
+    "/",
+    "/404.html",
+    "/about/",
+    "/archives/",
+    "/categories/",
+    "/categories/技术复盘/",
+    "/cv/",
+    "/datasets/",
+    "/ecosystem/",
+    "/en/",
+    "/en/404.html",
+    "/en/about/",
+    "/en/archives/",
+    "/en/categories/",
+    "/en/cv/",
+    "/en/datasets/",
+    "/en/ecosystem/",
+    "/en/posts/",
+    "/en/projects/",
+    "/en/projects/offline-replay/",
+    "/en/projects/piper-x-manipulation/",
+    "/en/projects/ros2-pick-place/",
+    "/en/projects/studio/",
+    "/en/research/",
+    "/en/search/",
+    "/en/tags/",
+    "/posts/",
+    "/posts/ros2-arm-overview/",
+    "/projects/",
+    "/projects/offline-replay/",
+    "/projects/piper-x-manipulation/",
+    "/projects/ros2-pick-place/",
+    "/projects/studio/",
+    "/research/",
+    "/search/",
+    "/tags/",
+    "/tags/c++/",
+    "/tags/moveit2/",
+    "/tags/robotics/",
+    "/tags/ros2/",
+    "/tags/机械臂/"
+  ],
+  "errors": {
+    "page": [],
+    "requests": [],
+    "serious": []
+  },
+  "raw_sha256": "98958ee967df92369906a245cc1019af0c2239b10d84520d80bae113a4065c69"
+}

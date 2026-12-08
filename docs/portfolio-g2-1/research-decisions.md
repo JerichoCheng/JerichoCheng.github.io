@@ -1,0 +1,7 @@
+# Research synthesis — Phase 8
+
+Four themes retain the three historical anchors and proposal history while adding a dated evidence update and contact theme. Every theme separates a hypothesis, evidence/result, proposed method/evaluation, limitation, next gate and related work. No accepted paper, new physical evaluation or independent validation is claimed. GSH and OCM remain model-specific; affected DTC/CRM historical numbers are omitted, KIC physical reference remains open, retention and blind seating have no independent evaluation cohort. No 0/0 percentage or mixed-unit policy error appears.
+
+Verified related work on 8 December 2026: Chaumette & Hutchinson, Visual Servo Control Part I (2006), DOI 10.1109/MRA.2006.250573 (DOI transport failed; authors' university publication page and MIT-hosted PDF corroborate); Shukor et al., SmolVLA (2025), arXiv:2506.01844v1; Chi et al., UMI (2024), arXiv:2402.10329v3; Chi et al., Diffusion Policy (2023, v5 revised 2024), arXiv:2303.04137v5; Mason, Mechanics of Robotic Manipulation (MIT Press, 2001), publisher page. These are background references, not personal publications or local replication claims.
+
+Hybrid VLA is only a comparison proposal, with same-condition controls and explicit metrics/denominators. No training, simulation, data collection, robot access or experiment was run. Roadmap is defined by evidence gates rather than promised dates. Public source workspace still reports draft research; Publications remains absent.

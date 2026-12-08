@@ -14,7 +14,8 @@ BASE = "https://jerichocheng.github.io/"
 HOST = urlsplit(BASE).hostname
 CORE = ("", "about/", "projects/", "projects/ros2-pick-place/",
         "projects/offline-replay/", "research/", "ecosystem/", "posts/", "cv/",
-        "search/", "archives/", "tags/", "categories/", "404.html")
+        "search/", "archives/", "tags/", "categories/", "404.html",
+        "projects/piper-x-manipulation/", "projects/studio/", "datasets/")
 LEGACY = ("page/1/", "en/page/1/", "zh/", "posts/page/1/",
           "posts/ros2-arm-overview/", "tags/ros2/", "tags/c++/", "tags/机械臂/",
           "categories/技术复盘/")
@@ -127,7 +128,7 @@ def check_output():
                 errors.append(f"wrong language or landmarks at {prefix + route}: {doc.language}, {doc.headings}, {doc.main_count}")
             if doc.canonicals != [urljoin(BASE, prefix + route)]:
                 errors.append(f"wrong canonical for {prefix + route}: {doc.canonicals}")
-            if route in CORE[:11]:
+            if route in CORE[:11] or route in CORE[14:]:
                 expected = urljoin(BASE, other_prefix + route)
                 if doc.alternates.get(other_language) != expected:
                     errors.append(f"missing paired hreflang {expected} at {prefix + route}")
@@ -163,6 +164,16 @@ def check_output():
         except (OSError, ValueError, KeyError) as exc:
             errors.append(f"{route}: {exc}")
 
+    # Build-only records and drafts must not become public endpoint assets.
+    for banned in ("docs", "data", "evidence-register.json", "execution-log.json"):
+        if (ROOT / banned).exists():
+            errors.append(f"Build-only evidence unexpectedly published: {banned}")
+    for prefix in ("", "en/"):
+        for route in ("datasets/", "research/"):
+            text = local_file(prefix + route).read_text()
+            body = text.split('<main', 1)[-1].split('</main>', 1)[0]
+            if "**" in body:
+                errors.append(f"Literal Markdown emphasis at {prefix + route}")
     site_files = [path for path in ROOT.rglob("*") if path.is_file()]
     largest = max((path.stat().st_size for path in site_files), default=0)
     if largest > 1024 * 1024:

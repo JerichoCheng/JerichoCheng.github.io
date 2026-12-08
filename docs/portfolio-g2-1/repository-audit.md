@@ -23,4 +23,3 @@ Queried 8 December 2026. Seventeen public repositories were returned; each defau
 | jcheng-simulation | [edc4176776ff](https://github.com/JCHENG-Robotics/jcheng-simulation/tree/edc4176776ff4c3157ef58f8489985477b1f7b45) | 2026-12-08T13:12:12Z |
 
 PiPER/system observations, Studio UI/authority, and Learning/research/data were audited as distinct source chains. The organization profile is an entry point, not the authority for newer mixed-unit metric corrections, candidate-contract conditions or corrected transform results. Ops contributes debt/scope annotations; it is not hardware acceptance. No raw private dataset, draft release or unapproved laboratory medium is included in the website repository.
-
