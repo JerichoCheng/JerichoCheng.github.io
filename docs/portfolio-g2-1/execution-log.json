@@ -1385,37 +1385,46 @@
       "id": "12.4",
       "phase": 12,
       "item": "提交逻辑清晰的 commits：证据/schema、履历与项目、研究与数据、媒体与组件、测试与文档（按实际需要分组）。禁止提交 `public/`、node_modules、raw logs、秘密或私有素材。",
-      "status": "BLOCKED",
-      "evidence": [],
-      "reason": "Awaiting preceding phase gate",
-      "next_action": "Complete the owning phase before advancing"
+      "status": "PASS",
+      "evidence": [
+        "content-diff.md"
+      ],
+      "reason": "Three logical commits pushed: evidence audit, implementation, tests/documentation; no generated site, raw recordings or runtime dependencies.",
+      "next_action": "Review current-head CI."
     },
     {
       "id": "12.5",
       "phase": 12,
       "item": "推送任务分支（权限允许），创建 PR 或更新已存在同任务 PR。PR 说明必须包含 baseline/final SHA、scope、明确非 scope、逐阶段完成度、主要事实来源、截图、测试真实输出、限制、owner approval 缺口和 rollback。使用当前 HEAD 的 CI 结果，不复用旧 run。",
-      "status": "BLOCKED",
-      "evidence": [],
-      "reason": "Awaiting preceding phase gate",
-      "next_action": "Complete the owning phase before advancing"
+      "status": "PASS",
+      "evidence": [
+        "delivery-report.md"
+      ],
+      "reason": "Task branch pushed; draft PR #7 created against current main, with source/test/screenshot/scope/rollback details.",
+      "next_action": "Complete current-head CI and final delivery metadata."
     },
     {
       "id": "12.6",
       "phase": 12,
       "item": "读取 PR 检查与 reviewer 状态，修复失败直到可审查；无 review/审批时如实标 `awaiting owner review`。不伪造签名，不自行 merge，不直接改变部署。若无法 push/开 PR，记录原因并提供本地可审查提交/patch。",
-      "status": "BLOCKED",
-      "evidence": [],
-      "reason": "Awaiting preceding phase gate",
-      "next_action": "Complete the owning phase before advancing"
+      "status": "PASS",
+      "evidence": [
+        "qa-report.md",
+        "delivery-report.md"
+      ],
+      "reason": "Initial PR head 09f5968 passed current Website checks run 48079158830; no owner reviews yet, awaiting owner review. Closing documentation commit will be checked again at its final SHA.",
+      "next_action": "Verify final documentation HEAD check before final handoff."
     },
     {
       "id": "12.7",
       "phase": 12,
       "item": "在 owner 明确批准合并/发布后（属于独立授权，不是默认动作）：遵守原 GitHub Actions Pages 流程，检查真实部署 run、线上核心路径、实际 HEAD；失败按正常 revert PR 回滚，不强推、不修改生产设置绕过门禁。未授权时只报告 `NOT DEPLOYED BY THIS TASK`。",
-      "status": "BLOCKED",
-      "evidence": [],
-      "reason": "Awaiting preceding phase gate",
-      "next_action": "Complete the owning phase before advancing"
+      "status": "NOT_APPLICABLE",
+      "evidence": [
+        "delivery-report.md"
+      ],
+      "reason": "No owner authorization to merge/deploy in this task; NOT DEPLOYED BY THIS TASK.",
+      "next_action": "Await separate owner instruction after review."
     },
     {
       "id": "12.8",
@@ -1548,10 +1557,15 @@
       "next_action": "Phase 12 finalize documentation, logical commits, draft PR and current-head CI."
     },
     "12": {
-      "status": "BLOCKED",
-      "evidence": [],
-      "reason": "Not yet accepted",
-      "next_action": "Complete phase checklist"
+      "status": "PASS",
+      "evidence": [
+        "delivery-report.md",
+        "qa-report.md",
+        "maintenance.md",
+        "screenshots/README.md"
+      ],
+      "reason": "Logical commits, draft PR #7, documentation and evidence delivered; initial current-head CI passed, owner review pending; no merge or deployment.",
+      "next_action": "Verify final closing documentation HEAD CI and hand over for owner review."
     }
   }
 }

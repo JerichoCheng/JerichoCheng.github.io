@@ -25,9 +25,9 @@ The optional evidence/media/dataset extensions validate complete claims and both
 | A09 | PASS | Four questions, dated scoped findings, plans and background references | Collect evidence through separately approved research tasks. |
 | A10 | PASS | Existing lanes plus learning data path, platform records, nine milestones | Manually review refreshed pinned snapshots. |
 | A11 | PASS | 41 routes, unchanged Home ordering, legacy/translation/search/theme regression | Continue six-width regression. |
-| A12 | PASS locally | Fresh build/static/positive + six negative fixtures; 492 renders, 82 axe scans, 11 journeys | Check current PR HEAD workflow before owner review. |
+| A12 | PASS | Fresh build/static/positive + six negative fixtures; 492 renders, 82 axe scans, 11 journeys; initial PR head CI passed | Final documentation HEAD checked separately in PR. |
 | A13 | PASS | 15 fresh Lighthouse runs, four-category scores 100; independent PI/UX/privacy corrections verified | Firefox/WebKit and physical-device studies remain NOT RUN. |
-| A14 | PARTIAL | Complete docs, 16 permitted before/after/new-page captures and logical commits | Draft PR/current-head checks and activity closure. |
+| A14 | PASS | Complete docs, 16 permitted before/after/new-page captures and logical commits | Draft PR #7 exists; current-head checks and activity record tracked below. |
 
 ## Results and remaining gaps
 
@@ -40,3 +40,13 @@ The current biography, affiliations, CV PDF/new contacts, present PiPER/Studio m
 ## Review and rollback
 
 Review [content diff](content-diff.md), [checklist](execution-log.md), [owner inputs](owner-approval-checklist.md), [maintenance](maintenance.md) and [roadmap](roadmap.md). The draft PR will identify the final HEAD and current CI link; owner review is required. If later authorized and merged, use the unchanged Pages workflow. Roll back through a normal revert PR; no force push, rewritten history or protection bypass.
+
+## Pull request
+
+[Draft PR #7](https://github.com/JerichoCheng/JerichoCheng.github.io/pull/7), awaiting owner review. Implementation commit `a2cd7fa`; initial review head `09f5968a73505e26373c695c675704e890fe20da`. Current final HEAD/checks are shown by the PR. Initial head workflow passed: [Website checks](https://github.com/JerichoCheng/JerichoCheng.github.io/actions/runs/48079158830). No merge or production run was requested.
+
+Final closing documentation changes do not alter the tested source manifest. The PR description records the final full SHA and its own current-head workflow after completion; the initial passing run is not substituted for that check. Review status remains **awaiting owner review**.
+
+## Activity registry scope
+
+Root task `TASK-20261208T130644Z-0b8b80`, run `run-20261208T130717Z-8b233883`, plus three separately registered source audits. Final reviews are delegated under the root run. CLI progress and evidence were recorded; scoped sync/validation used only this task family plus already shared history. Three early progress events were withheld by the registry redactor (one high-entropy evidence locator, two absolute evidence paths). Those original local records remain intact; no redaction bypass or heartbeat commit. Only normal CLI-approved shared JSON is eligible for explicit local activity publication; robot/product source repositories are not pushed. The final activity closure is recorded with the PR evidence.

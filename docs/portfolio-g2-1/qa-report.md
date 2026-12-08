@@ -43,3 +43,7 @@ The corrected full suite retained 194 real PNG captures plus browser JSON (all r
 An initial expanded journey used the wrong Home link label and timed out after its render matrix; corrected to the actual existing href. A standalone preview process later terminated, causing connection-refused harness attempts; the successful final run served preview and QA in one scoped process. Initial Lighthouse discovery required the explicit CHROME_PATH environment variable. A stricter claim-schema draft rejected null qualitative metric definitions; it now requires the field while allowing null with explicit qualitative scope. Failed attempts are retained outside Git and are not counted as passing runs.
 
 Current education dates, experience, CV PDF/additional contact, PiPER/Studio media, data redistribution and independent research evaluations remain owner/content gaps. Their absence does not become invented achievements. Production status: **NOT DEPLOYED BY THIS TASK**. Current-head CI and PR review status are reported in the delivery record.
+
+## Remote checks
+
+Initial review head `09f5968a73505e26373c695c675704e890fe20da` passed [Website checks run 48079158830](https://github.com/JerichoCheng/JerichoCheng.github.io/actions/runs/48079158830), including production/compatibility, dependency installation, browser matrix and retained artifacts. The final documentation HEAD is checked separately and identified in the PR. No owner reviews or approval were present at delivery preparation.
