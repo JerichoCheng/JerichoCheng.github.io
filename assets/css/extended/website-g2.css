@@ -237,7 +237,7 @@ html[lang="zh-CN"] .hero-identity h1 { letter-spacing: .045em; font-weight: 600;
 .project-row p:not(.field-label):not(.validation-label), .home-feature p:not(.subject-line), .home-notes p, .project-related p { color: var(--content); line-height: 1.65; }
 .row-contribution { align-self: center; }
 .row-contribution .action-link { margin-block-start: 2px; }
-.home-feature { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 24px clamp(24px, 5vw, 64px); align-items: center; }
+.home-feature { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 24px clamp(24px, 5vw, 64px); align-items: start; }
 .home-feature h2 { margin-block: 8px 12px; }
 .home-feature .action-link, .home-notes .action-link { margin-block-start: 6px; }
 .home-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px clamp(24px, 5vw, 64px); }
