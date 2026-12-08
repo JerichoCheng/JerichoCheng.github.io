@@ -10,7 +10,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else "public").resolve()
-BASE = "https://jerichocheng.github.io/"
+BASE = sys.argv[2] if len(sys.argv) > 2 else "https://jerichocheng.github.io/"
 HOST = urlsplit(BASE).hostname
 CORE = ("", "about/", "projects/", "projects/ros2-pick-place/",
         "projects/offline-replay/", "research/", "ecosystem/", "posts/", "cv/",
@@ -176,8 +176,10 @@ def check_output():
                 errors.append(f"Literal Markdown emphasis at {prefix + route}")
     site_files = [path for path in ROOT.rglob("*") if path.is_file()]
     largest = max((path.stat().st_size for path in site_files), default=0)
-    if largest > 1024 * 1024:
-        errors.append("An emitted asset exceeds 1 MiB")
+    for path in site_files:
+        budget = 8 * 1024 * 1024 if path.suffix == ".mp4" else 1024 * 1024
+        if path.stat().st_size > budget:
+            errors.append(f"Emitted asset exceeds budget: {path.relative_to(ROOT)}")
     if any(stamp in path.as_posix() for path in site_files):
         errors.append("Draft route was generated")
 

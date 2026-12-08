@@ -1,0 +1,257 @@
+[
+  {
+    "variant": "baseline",
+    "route": "/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 751.473,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 3.8107499999999845,
+      "total-byte-weight": 71485
+    }
+  },
+  {
+    "variant": "baseline",
+    "route": "/datasets/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 751.0594000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 61085
+    }
+  },
+  {
+    "variant": "baseline",
+    "route": "/projects/piper-x-manipulation/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9283,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 63924
+    }
+  },
+  {
+    "variant": "baseline",
+    "route": "/projects/studio/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 901.0402999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 46,
+      "total-byte-weight": 65500
+    }
+  },
+  {
+    "variant": "baseline",
+    "route": "/research/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.8991000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 68401
+    }
+  },
+  {
+    "variant": "public",
+    "route": "/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 751.5477000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 16,
+      "total-byte-weight": 72422
+    }
+  },
+  {
+    "variant": "public",
+    "route": "/datasets/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 750.9166,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 62022
+    }
+  },
+  {
+    "variant": "public",
+    "route": "/projects/piper-x-manipulation/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9304,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 64861
+    }
+  },
+  {
+    "variant": "public",
+    "route": "/projects/studio/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9774,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 32.011300000000006,
+      "total-byte-weight": 66437
+    }
+  },
+  {
+    "variant": "public",
+    "route": "/research/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.8831,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 69338
+    }
+  },
+  {
+    "variant": "public-final",
+    "route": "/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 752.9694999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 72617
+    }
+  },
+  {
+    "variant": "public-final",
+    "route": "/datasets/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 750.9337,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 30,
+      "total-byte-weight": 62217
+    }
+  },
+  {
+    "variant": "public-final",
+    "route": "/projects/piper-x-manipulation/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 901.0730000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 29.463499999999954,
+      "total-byte-weight": 65056
+    }
+  },
+  {
+    "variant": "public-final",
+    "route": "/projects/studio/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 901.0059000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 66632
+    }
+  },
+  {
+    "variant": "public-final",
+    "route": "/research/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 901.375,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 69533
+    }
+  }
+]
