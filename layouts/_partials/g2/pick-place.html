@@ -9,8 +9,5 @@
   </ol>
   <figcaption>
     {{ .text.figure_caption }}
-    {{ if .link }}
-      {{ with site.GetPage "/projects/ros2-pick-place" }}<a href="{{ .RelPermalink }}">{{ i18n "g2_simulation_case" }} <span aria-hidden="true">↗</span></a>{{ end }}
-    {{ end }}
   </figcaption>
 </figure>

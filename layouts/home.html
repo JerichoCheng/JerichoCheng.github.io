@@ -1,23 +1,22 @@
 {{ define "main" }}
 {{ $t := index hugo.Data.home .Language.Lang }}
 <section class="home-hero" aria-labelledby="home-title">
-  <div class="hero-intro">
-    <div class="hero-identity">
-      <div>
-        <h1 id="home-title">{{ $t.name }}</h1>
-        <p class="other-name" lang="{{ $t.secondary_lang }}">{{ $t.secondary_name }}</p>
-        <p class="subject-line">{{ $t.focus }}</p>
-      </div>
-      <img class="hero-portrait" src="{{ "media/jericho-cheng-portrait.webp" | relURL }}"
-        width="480" height="640" alt="{{ i18n "g2_portrait_alt" }}" decoding="async">
+  <div class="hero-identity">
+    <div>
+      <h1 id="home-title">{{ $t.name }}</h1>
+      <p class="other-name" lang="{{ $t.secondary_lang }}">{{ $t.secondary_name }}</p>
+      <p class="subject-line">{{ $t.focus }}</p>
     </div>
-    <p class="hero-lede">{{ $t.intro }}</p>
-    <div class="action-group">
-      <a class="action-primary" href="#selected-work">{{ i18n "g2_projects" }} <span aria-hidden="true">↓</span></a>
-      {{ with site.GetPage "/cv" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_cv" }}</a>{{ end }}
+    <img class="hero-portrait" src="{{ "media/jericho-cheng-portrait.webp" | relURL }}"
+      width="480" height="640" alt="{{ i18n "g2_portrait_alt" }}" decoding="async">
+    <div class="hero-intro">
+      <p class="hero-lede">{{ $t.intro }}</p>
+      <div class="action-group">
+        <a class="action-primary" href="#selected-work">{{ i18n "g2_projects" }} <span aria-hidden="true">↓</span></a>
+        {{ with site.GetPage "/cv" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_cv" }}</a>{{ end }}
+      </div>
     </div>
   </div>
-  {{ partial "g2/pick-place.html" (dict "text" $t "link" true) }}
 </section>
 <section id="selected-work" class="home-section" aria-labelledby="work-title">
   <div class="section-heading">

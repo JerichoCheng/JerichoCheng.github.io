@@ -72,6 +72,7 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     assert.equal(await portrait.count(), 1, route);
     assert.ok(await portrait.isVisible(), route);
     assert.ok(await portrait.getAttribute('alt'), route);
+    assert.equal(await page.locator('.home-hero .drawing-sheet').count(), 0, route);
   } else {
     assert.equal(await portrait.count(), 0, route);
   }
