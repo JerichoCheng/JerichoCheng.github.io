@@ -1,0 +1,1338 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-08",
+  "claims": [
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-01",
+      "claim_en": "The 1 December 2026 PiPER X record documents one supervised grasp, transport, seating into a printed frame and release of a 128 × 86 mm tray.",
+      "claim_zh": "2026 年 12 月 1 日的 PiPER X 记录包含一次受监督的 128 × 86 mm 托盘抓取、搬运、放入打印框架与释放。",
+      "source_kind": "hardware task record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "One object, one supervised session and one qualitative seating observation. Operator-supplied top-camera pose; no closed-loop visual correction.",
+      "metric_definition": "Qualitative observed seating; not a percentage or metrology result.",
+      "n_trials": 1,
+      "n_samples": null,
+      "contribution": "Record names jericho as on-site operator; PR75 and its code/record diff are authored by JerichoCheng / Kewei (Jericho) Cheng. Use only scoped operation/documentation attribution.",
+      "limitations": [
+        "One trial; no repeatability, force/slip measurement or generalisation.",
+        "Cell/TCP and pose measurements remain partly verified.",
+        "A later session failed; do not present this one observation as a solved task."
+      ],
+      "reason": "Public owning report plus merged PR75 corroborate the bounded historical observation.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-02",
+      "claim_en": "In a later supervised multi-attempt tray session, the pick/lift succeeded but the tray did not seat or align, although the placement commands returned COMPLETED.",
+      "claim_zh": "随后一次受监督、多次尝试的托盘会话中，抓取与抬升完成，但托盘没有进入框架且未对齐，尽管放置指令返回 COMPLETED。",
+      "source_kind": "corrected hardware failure record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/README.md",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "One supervised multi-attempt session; final operator-confirmed failure takes priority over earlier image interpretation.",
+      "metric_definition": "Physical seating vs command completion are different outcomes; no pooled success rate.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "JerichoCheng authored merged PR87 and its explicit operator-confirmed correction; public report credits operator jericho.",
+      "limitations": [
+        "Open-loop place; frame default not remeasured.",
+        "Final capture originally misread; lower stale text still says seated.",
+        "No further attempt per correction."
+      ],
+      "reason": "Top status and PR87 correction supersede contradictory lower historical wording.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-03",
+      "claim_en": "The merged transport correction maps cell-frame targets into base coordinates using the inverse of the stored T_cell_base transform and adds a regression assertion.",
+      "claim_zh": "已合并的搬运修正使用所存 T_cell_base 变换的逆矩阵，将 cell 坐标目标映射到 base 坐标，并加入回归断言。",
+      "source_kind": "merged code change and regression diff",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/pull/75",
+      "pinned_ref": "3a23816a49d8852740d7be1b80fbca63cd69709b",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Read actual transport.py and test_transport.py patch; no code/test execution in website task.",
+      "metric_definition": "Correction removes the previously reported planned-goal offset; not an independent physical accuracy estimate.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Authored the merged transport correction and accompanying evidence correction (PR author and actual code/test diff verified). No sole-development claim.",
+      "limitations": [
+        "Authorship metadata does not establish independent/unaided implementation.",
+        "Actual deployment/session variants remain documented in owning reports."
+      ],
+      "reason": "Specific technical change is directly visible, beyond merely counting PR authorship.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-04",
+      "claim_en": "A separate merged fix makes the MVE treat a non-COMPLETED motion as stage failure, with a regression test; this fix was verified offline, not by a new robot run.",
+      "claim_zh": "另一项已合并修正让 MVE 将非 COMPLETED 运动判为阶段失败，并加入回归测试；修正属于离线验证，没有新的机器人运行。",
+      "source_kind": "merged outcome handling patch",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/pull/88",
+      "pinned_ref": "5aff9ce38d62eedb49bcddcedea8d835ad31cc06",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Actual grasp_mve.py/test_grasp_mve.py patch and PR verification description inspected.",
+      "metric_definition": "Return/stage-failure logic, not a task success metric.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "JerichoCheng authored the merged failure-propagation correction; source does not establish sole or AI-free implementation.",
+      "limitations": [
+        "Offline regression does not revalidate seating or stop behaviour on hardware."
+      ],
+      "reason": "PR88 explicitly states no motion and names the prior UNKNOWN-lift report defect.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-05",
+      "claim_en": "An earlier repeated-hover record was corrected after the cell-frame target transform was found to be reversed.",
+      "claim_zh": "早期重复悬停记录在发现 cell 坐标目标变换方向反转后得到修正。",
+      "source_kind": "hardware hover record with correction",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_transport_repeat10/README.md",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "Ten small hovers around one static board; no grasp/handoff; later transform correction disclosed.",
+      "metric_definition": "Bus-FK agreement with a planned goal is not absolute cell-target accuracy; the small error number is omitted from page copy.",
+      "n_trials": 10,
+      "n_samples": null,
+      "contribution": "JerichoCheng authored report/correction PRs71/75; no broader metrology contribution inferred.",
+      "limitations": [
+        "Same static board/session; camera repeatability is not absolute localisation.",
+        "Original planned goals were displaced; do not publish as 10/10 grasp or sub-mm end-to-end accuracy."
+      ],
+      "reason": "Only publish if correction is adjacent to number; otherwise omit the number from overview.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-06",
+      "claim_en": "The documented tray path used colour and known geometry because the translucent tray top was not reliably measurable in depth; later placement tools remain separately scoped.",
+      "claim_zh": "文档中的托盘路径使用颜色与已知几何，因为半透明托盘顶面无法可靠地由深度测量；后续放置工具需单独说明验证范围。",
+      "source_kind": "current perception status and prototype record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/README.md",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-06",
+      "evidence_mode": [
+        "implementation",
+        "hardware-readonly"
+      ],
+      "validation_scope": "Perception current status distinguishes camera-only measurements/offline placement tools from robot execution. Initial box pose was operator-supplied.",
+      "metric_definition": "Qualitative method/sensor limitation; no new accuracy number.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Use as ecosystem method context, not an unsupported individual detector-author claim.",
+      "limitations": [
+        "First trial prototype is superseded by reusable tools; current pose/hand-eye and wrist limits remain.",
+        "No live insertion-servo hardware run is established by the perception record."
+      ],
+      "reason": "Current README and the Dec1 box_pose record agree on translucent-depth gap and manual target boundary.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-07",
+      "claim_en": "The tray/frame task is laboratory-adjacent work; it does not validate the reagent_transfer scenario's vial-to-rack transfer task.",
+      "claim_zh": "托盘/框架任务属于相关实验室操作，不能证明 reagent_transfer 中试剂瓶到支架的转移任务已验证。",
+      "source_kind": "scenario integration record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-scenarios/blob/aa2d2114a082b7ca4e1c9f665a1d7b65614485f5/evidence/integration_20261201_reagent_pick_place/README.md",
+      "pinned_ref": "aa2d2114a082b7ca4e1c9f665a1d7b65614485f5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Scenario declarations and consumer states are unchanged; task record is cross-repository context.",
+      "metric_definition": "Task semantics, no scenario metric.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Owner authored PR10 linking the task record; scenario catalog itself is not solely attributable to owner (PR8 author is another public account).",
+      "limitations": [
+        "No vial, rack or liquid-handling result.",
+        "No device compatibility or scenario L2–L5 acceptance inferred."
+      ],
+      "reason": "Explicit source mapping prevents task/embodiment conflation.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-08",
+      "claim_en": "The teleop repository's PiPER X example is a mock/simulation path; its current scope does not establish hardware teleoperation.",
+      "claim_zh": "Teleop 仓库中的 PiPER X 示例是 mock/仿真路径，其当前范围不能证明实机遥操作已完成。",
+      "source_kind": "current public README",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md",
+      "pinned_ref": "904d11b3bbaa1d65627248314677c26b67cdd473",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "implementation",
+        "simulation"
+      ],
+      "validation_scope": "PiPER CAN profile and hardware path absent in this repository; system-owned hardware evidence is a separate path.",
+      "metric_definition": "Capability boundary, no physical trial count.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Repository-level architecture only; no independent individual implementation claim.",
+      "limitations": [
+        "Do not infer all PiPER work is simulation-only across the ecosystem; system has separate hardware records."
+      ],
+      "reason": "Per-repository validation modes must stay separate.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "candidate_page": "/projects/piper-x-manipulation/",
+      "verified_at": "2026-12-08T13:20:01.248Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "PX-09",
+      "claim_en": "The device catalog records PiPER X vendor specifications as partial datasheet-derived data, not measurements of the physical unit.",
+      "claim_zh": "设备目录将 PiPER X 厂商规格记录为部分完成的资料提取，而非对实物单元的测量。",
+      "source_kind": "vendor-data audit",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/evidence/20261128_agilex_piper_x/README.md",
+      "pinned_ref": "846f47b1588a25a194addf8fa3511f5cdf76ec4d",
+      "source_date": "2026-11-28",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Vendor/URDF/SDK source reconciliation offline; unresolved joint/gripper unit and sign conflicts.",
+      "metric_definition": "No device measurement; vendor ratings cannot become experimental outcomes.",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Public-source audit context; exact individual authorship not inferred from repository ownership.",
+      "limitations": [
+        "No hardware access by devices repo.",
+        "Catalog partial state does not negate a separate system-owned unit-specific execution record."
+      ],
+      "reason": "Supports platform identity/context without unverified hardware performance claims.",
+      "publication_notes": "public textual summary; new media requires owner approval"
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-01",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "JCHENG Studio is an operator console whose browser and backend communicate with the System gateway over HTTP/WebSocket; the System owns motion execution.",
+      "claim_zh": "JCHENG Studio 是操作台，浏览器与后端通过 HTTP/WebSocket 与 System 网关通信，运动执行由 System 负责。",
+      "source_kind": "architecture and source",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Documented client/runtime boundary; no direct DDS, device or local motion execution.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-02",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "The device-first console provides per-device workspaces and separates active-device state; the AR5 workspace remains planned.",
+      "claim_zh": "设备优先的操作台提供分设备工作区并隔离当前设备状态；AR5 工作区仍处于计划阶段。",
+      "source_kind": "workspace specification",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/DEVICE_WORKSPACES.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-11-28; KIC addition 2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Catalog, picker and workspace behavior; listing a device does not establish hardware functionality.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-03",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "Operator session records keep requested actions and reported results with software, contract and calibration provenance, while commanded and measured state remain distinct.",
+      "claim_zh": "操作会话按软件、契约和标定来源记录操作请求与返回结果，并区分指令值和测量值。",
+      "source_kind": "session specification and implementation record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/SESSIONS.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-11-26; later hardening on 2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Append-only store, sealed/exported record and provenance semantics. Session stores themselves are outside public git.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "Joint-only historical configuration; no task success/generalization claim, no stop-latency test, no gripper validation. Do not conflate with the separate M2b +0.05 rad run or current trajectory builder."
+      ],
+      "claim_id": "G21-STU-04",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "A 2026-12-01 supervised Studio session forwarded one joint1 step of +0.03 rad over 3.0 s through the PiPER gateway and received a bus-verified COMPLETED result.",
+      "claim_zh": "2026 年 12 月 1 日，一次受监督的 Studio 会话经 PiPER 网关提交 joint1 增加 0.03 rad、持续 3.0 s 的单步动作，并收到总线核验的 COMPLETED 结果。",
+      "source_kind": "historical hardware report",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261201_piper_m4/README.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "One joint, one supervised session; System source26df588 and Studio5920691 reported; stop latch armed but not triggered; not a pick/place or repeatability trial.",
+      "metric_definition": "Commanded joint displacement in rad and duration in s; terminal bus-confirmed completion, not a success-rate estimate.",
+      "n_trials": 1,
+      "n_samples": 1,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-05",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "Current trajectory replay is refused because the production command shape does not satisfy the pinned v0.9.0 schema; invalid commands are checked before lease writes.",
+      "claim_zh": "当前轨迹回放因生产命令结构不符合固定的 v0.9.0 schema 而被拒绝；无效命令在写入租约前即被检查。",
+      "source_kind": "merged hardening PR and decision record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/operations/ST-23-CONTRACT-DECISION.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Missing derivative keys and extra holder are schema failures; full adapter-chain real command acceptance is not established. Current refusal supersedes older availability wording.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/53",
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-06",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "The PiPER diagnostics page reads an operator-selected KIC diagnostic JSON locally in the browser and works with no configured gateway.",
+      "claim_zh": "PiPER 诊断页可在浏览器本地读取操作者选择的 KIC 诊断 JSON，无需已配置的网关。",
+      "source_kind": "source and merged feature PR",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/frontend/src/pages/devices/KicEvidence.tsx",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Local file parsing and schema/consistency checks; physical_calibration is required to remain NO, report replacement clears prior state. UI/report integration only, not physical calibration.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/54",
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-07",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "Legacy HTTP motion routes were retired with a permanent 410 response; internal mock operations remain explicitly simulated.",
+      "claim_zh": "旧 HTTP 运动接口已退役并固定返回 410；内部 mock 操作仍明确标为仿真。",
+      "source_kind": "retirement record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/engineering/T12-B-LEGACY-MOTION-RETIREMENT.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-03",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "API retirement and software invariants; no physical stop or hardware validation from this change.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "Safe role: author of the merged diagnostics/hardening PRs. No independent-design, sole-implementation or historical hardware-operator attribution is established.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-STU-08",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "JerichoCheng authored the merged PRs for targeted console hardening and the offline KIC diagnostic viewer.",
+      "claim_zh": "JerichoCheng 提交了已合并的操作台定向加固与离线 KIC 诊断查看器 PR。",
+      "source_kind": "PR API plus reviewed file diff",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/54",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "PR54 adds one viewer component, PiPER integration, style, workspace documentation and browser tests; PR53 changes replay/origin logic and corresponding tests/docs.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/53",
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "No Studio process, gateway, robot, experiment or test suite was run in this website audit."
+      ],
+      "claim_id": "G21-INTF-01",
+      "candidate_page": "/ecosystem/",
+      "claim_en": "The accepted v0.9.0 skill-consumer contract is a data contract; it does not grant motion authority.",
+      "claim_zh": "已接受的 v0.9.0 技能消费契约属于数据契约，不授予运动权限。",
+      "source_kind": "README, accepted PR and annotated tag",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-interfaces/blob/cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975/README.md",
+      "pinned_ref": "cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Acceptance PR42 and tag0dc7f730; does not retroactively establish an older candidate-adapter replay as accepted-contract validation.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08T13:19:53.928Z",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "contribution": "JerichoCheng is the verified author of Studio PRs #53 and #54. Those records establish PR authorship and change scope, not independent implementation of every component or personal operation of historical hardware.",
+      "limitations": [
+        "The current capability manifest still pins interfaces0.8 despite the later docs-only PR13/changelog claiming0.9. Do not publish a completed migration claim."
+      ],
+      "claim_id": "G21-MOB-01",
+      "candidate_page": "/ecosystem/",
+      "claim_en": "The mobile capability has a stationary Orin/Jazzy bring-up record and planner-only path generation; motion and navigation-in-motion remain unverified.",
+      "claim_zh": "移动能力已有 Orin/Jazzy 静态启动与仅规划路径生成记录，运动及移动中的导航仍未验证。",
+      "source_kind": "stationary bring-up report",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md",
+      "pinned_ref": "b9e9a4941012ea1379f7bdd5f07bd90c101af0c9",
+      "source_date": "2026-12-03",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Stationary sensor/mapping/lifecycle check; executor not started and intent had no lease. Collision monitor was self-occluded. No copied serial/host identifiers.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "publication_notes": "Publish bounded paraphrase and public source link; do not reproduce media, raw records or sensitive configuration.",
+      "reason": "Pinned public source and scoped attribution support a bounded summary; raw media and data are excluded."
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-DATA-01",
+      "candidate_page": "/datasets/",
+      "claim_en": "The reference PiPER X recording contains 51 episodes and 26,127 raw frames; its canonical derivative retains 25,541 frames from those same 51 episodes.",
+      "claim_zh": "PiPER X 参考记录包含 51 集、26,127 个原始帧；对应规范化衍生版本在同一批 51 集中保留 25,541 帧。",
+      "source_ids": [
+        "learning-full-audit",
+        "learning-image-lineage"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Reference recording and derived representation, not two independent datasets.",
+      "metric_definition": "Episode/frame inventory and importer lineage; counts are not task-success denominators.",
+      "n_trials": null,
+      "n_samples": 26127,
+      "limitations": [
+        "Same recording family; raw and native counts must not be added.",
+        "Physical calibration is not established.",
+        "Raw files and media are not publicly downloadable under verified redistribution permission."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "data_accounting": {
+        "episodes": 51,
+        "raw_frames": 26127,
+        "native_frames": 25541,
+        "independent_assets": 1
+      },
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-DATA-02",
+      "candidate_page": "/datasets/",
+      "claim_en": "The image-lineage audit attributes all 586 omitted frames: 492 have duplicate states and 94 have unique states; native retained state sequences match in all 51 episodes.",
+      "claim_zh": "图像谱系审计解释了全部 586 个被省略的帧：492 帧状态重复，94 帧状态不重复；51 集保留后的状态序列均与原生版本一致。",
+      "source_ids": [
+        "learning-image-lineage",
+        "learning-full-audit",
+        "lineage-benchmark"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261208_kic_g12/README.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Image-level import lineage of a single recorded capture; correlated omitted frames.",
+      "metric_definition": "Dropped-frame attribution and retained-state exact sequence matching, not harmlessness or accuracy.",
+      "n_trials": null,
+      "n_samples": 586,
+      "limitations": [
+        "The 586 omitted frames are correlated, not independent experiments.",
+        "Image confirmation sampled one native top-camera frame per episode.",
+        "Five unique-state drops occurred during gripper motion."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "data_accounting": {
+        "duplicate_state_drops": 492,
+        "unique_state_drops": 94,
+        "episode_sequences_matched": 51,
+        "total_episodes": 51
+      },
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-DATA-03",
+      "candidate_page": "/datasets/",
+      "claim_en": "The native representation compresses the recorded timeline by 19.53 seconds in total; this changes temporal sampling even though retained states match.",
+      "claim_zh": "原生表示累计压缩记录时间轴 19.53 秒；保留状态一致并不意味着时间采样保持不变。",
+      "source_ids": [
+        "learning-full-audit",
+        "learning-image-lineage"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Temporal transformation in the reference importer.",
+      "metric_definition": "Difference between raw and native time spans, seconds.",
+      "n_trials": null,
+      "n_samples": 51,
+      "limitations": [
+        "Total across the 51 episodes; maximum per episode about 0.93 s.",
+        "Impact on learned policies has not been evaluated."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-DATA-04",
+      "candidate_page": "/datasets/",
+      "claim_en": "The 51-episode reference recording represents six arm joints plus gripper as canonical 7-D SI states, with top and left-wrist RGB and measured-state metadata; its coarse merchandise/table-tidy label does not verify tray insertion.",
+      "claim_zh": "51 条 episode 的参考录制将六个机械臂关节及夹爪表示为规范 7 维 SI 状态，含顶置与左腕 RGB 及测量状态元数据；商品/桌面整理的粗粒度标签不核验托盘插入。",
+      "source_ids": [
+        "retention-audit",
+        "data-inventory"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-pixel-code-policy/data_audit.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Dataset/task metadata, source labels and missing labels.",
+      "metric_definition": "Two 640×480 RGB streams at nominal 30 fps; no trial-level object/retention outcome labels.",
+      "n_trials": null,
+      "n_samples": 51,
+      "limitations": [
+        "No independent retention labels, object identities or capture-session camera/cell calibration binding.",
+        "Row-level imported timestamp equality is not an independent camera-bus synchronization measurement.",
+        "Public metadata only."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-DATA-05",
+      "candidate_page": "/datasets/",
+      "claim_en": "Three historical 14-dimensional PiPER sets support a partial per-arm kinematic audit, while physical left/right identity, inter-arm extrinsics, clock synchronization and handover semantics remain unresolved.",
+      "claim_zh": "三份历史 14 维 PiPER 数据支持部分逐臂运动学审计，但物理左右臂身份、臂间外参、时钟同步及交接语义仍未解决。",
+      "source_ids": [
+        "learning-full-audit",
+        "kic-g12"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Historical model-frame reconstruction, not physical inter-arm validation.",
+      "metric_definition": "No new performance metric.",
+      "n_trials": null,
+      "n_samples": null,
+      "limitations": [
+        "One nominal bimanual set has an effectively inactive right arm.",
+        "Shared rows do not prove hardware synchronization.",
+        "Do not merge these with the reference 51-episode family or call them verified handover."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-LEARN-01",
+      "candidate_page": "/research/",
+      "claim_en": "An offline SmolVLA training run and seed-0 reproducibility rerun were recorded using 50 training episodes and one held-out episode; the policy-quality benchmark remains inconclusive.",
+      "claim_zh": "记录中已完成一次离线 SmolVLA 训练及 seed-0 可复现性重跑，划分为 50 集训练和 1 集留出；策略质量基准仍为不可判定。",
+      "source_ids": [
+        "training",
+        "training-acceptance",
+        "benchmark-readme"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-formal-train/README.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "source_date": "2026-11-30",
+      "evidence_mode": [
+        "implementation",
+        "offline-replay"
+      ],
+      "validation_scope": "Recorded offline training/artifact reproducibility, not closed-loop task evaluation.",
+      "metric_definition": "8,000 micro-batches / 1,000 optimizer updates at gradient accumulation 8; 25,153 train frames / 388 held-out frames.",
+      "n_trials": null,
+      "n_samples": 388,
+      "limitations": [
+        "One temporal holdout episode; no cross-cell/robot generalization.",
+        "Old aggregate action metrics mix arm radians and gripper metres; omit them as a clean physical-unit result.",
+        "No threshold was preregistered for the recorded v1 quality benchmark.",
+        "Training executor/person-specific design responsibility is not identified in the checked run records; owner confirmation needed for stronger personal attribution."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "training": {
+        "model": "lerobot/smolvla_base",
+        "train_episodes": 50,
+        "train_frames": 25153,
+        "holdout_episodes": 1,
+        "holdout_frames": 388,
+        "micro_batches": 8000,
+        "optimizer_updates": 1000,
+        "seed": 0
+      },
+      "recommendation": "Research evidence subsection only; do not create a validated robot-learning success case.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-LEARN-02",
+      "candidate_page": "/research/",
+      "claim_en": "A later unit audit leaves the legacy mixed-unit M2 v2 suite refused at runtime; its proposed threshold cannot retroactively qualify the earlier holdout.",
+      "claim_zh": "后续单位审计使旧版混合单位 M2 v2 套件在运行时被拒绝；拟定阈值不能追溯用于验收先前留出记录。",
+      "source_ids": [
+        "benchmark-readme",
+        "evaluation-v2"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/README.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "source_date": "2026-12-06",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Protocol/metric debt rather than a new policy result.",
+      "metric_definition": "Physical-unit source checks and legacy_mixed refusal.",
+      "n_trials": null,
+      "n_samples": null,
+      "limitations": [
+        "Do not label the old seven-coordinate mean 0.168 rad as joint-only error.",
+        "v2 requires a new holdout and correct unit-separated metric before a new acceptance claim."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-KIC-01",
+      "candidate_page": "/research/",
+      "claim_en": "KIC distinguishes traceable historical reconstruction and synthetic solver checks from independent physical calibration, which remains unverified.",
+      "claim_zh": "KIC 将可追溯的历史重建和合成求解器检查与独立物理标定区分开；物理标定仍未核验。",
+      "source_ids": [
+        "kic-g12",
+        "synthetic-calibration-benchmark"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/KIC-G1.2-REPORT.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline-replay",
+        "simulation"
+      ],
+      "validation_scope": "Synthetic observations/model-generated holdout and historical representation only.",
+      "metric_definition": "No physical calibration metric proposed for website summary.",
+      "n_trials": null,
+      "n_samples": null,
+      "limitations": [
+        "Independent 6D pose observations and command semantics are blocked.",
+        "Gazebo SDFormat conversion does not establish arbitrary-state runtime; runtime remains blocked.",
+        "Some embedded report PR-status rows are stale; current API confirms learning #73/#74 and simulation #28 merged."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-RESEARCH-01",
+      "candidate_page": "/research/",
+      "claim_en": "The public research workspace contains draft investigations and experiment designs; its own acceptance record reports no independently accepted research conclusion.",
+      "claim_zh": "公开研究工作区包含调研草稿和实验设计，其自身验收记录尚无独立审查通过的研究结论。",
+      "source_ids": [
+        "research-status",
+        "research-roadmap"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "proposal"
+      ],
+      "validation_scope": "Research status, not publication or accepted finding.",
+      "metric_definition": "No publication count inferred.",
+      "n_trials": null,
+      "n_samples": null,
+      "limitations": [
+        "Report presence or a merged PR is not an accepted paper.",
+        "No public Publications menu should be created from these drafts."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-RESEARCH-02",
+      "candidate_page": "/research/",
+      "claim_en": "The PiPER retention study remains a data-gated proposal: it records no independently labelled positive/negative retention trials and no real paired retention replay.",
+      "claim_zh": "PiPER 留持研究仍受数据门禁约束：没有独立标注的留持正负试次，也没有执行真实配对留持回放。",
+      "source_ids": [
+        "retention-protocol",
+        "retention-audit"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-pixel-code-policy/README.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "proposal",
+        "offline-replay"
+      ],
+      "validation_scope": "Read-only data audit plus proposed evaluation.",
+      "metric_definition": "Recorded data readiness, not classifier accuracy.",
+      "n_trials": null,
+      "n_samples": 0,
+      "limitations": [
+        "51-episode observation replay is not retention validation.",
+        "The first 10+10 feasibility sample is a plan, not collected evidence.",
+        "Existing hardware historical observations do not have independent retention ground truth."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-RESEARCH-03",
+      "candidate_page": "/research/",
+      "claim_en": "Formal tray-seating blind evaluation currently has zero scoreable trials; historical regression and constructed checks remain separate.",
+      "claim_zh": "正式托盘落座盲测当前没有可评分试次；历史回归与构造检查分别统计。",
+      "source_ids": [
+        "tray-formal-partition",
+        "mve2-precollection"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-piper-tray-acceptance/result.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "proposal",
+        "offline-replay"
+      ],
+      "validation_scope": "Draft research evaluation bookkeeping and software guards.",
+      "metric_definition": "Formal blind denominator = 0, so false-positive rate and recall are not estimable.",
+      "n_trials": null,
+      "n_samples": 0,
+      "limitations": [
+        "Do not present 0/0 as 0% or 100%.",
+        "Historical pilots and synthetic mixed fixtures do not fill formal quotas.",
+        "Separate independent annotation, sensor capture clocks and session calibration remain needed."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-CONTACT-01",
+      "candidate_page": "/research/",
+      "claim_en": "The contact-model investigation identifies transport/seating failure modes in simulation, with a later review requiring affected historical measurements to be rerun before reuse.",
+      "claim_zh": "接触模型研究记录了仿真中的搬运与落座失败模式；后续审查要求受影响的历史测量重跑后再引用。",
+      "source_ids": [
+        "contact-historical"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Historical MuJoCo/Gazebo snapshots with pending script/evidence synchronization.",
+      "metric_definition": "Use qualitative failure taxonomy; exclude affected old force/clearance/Gazebo/frame numbers.",
+      "n_trials": null,
+      "n_samples": null,
+      "limitations": [
+        "Section 10 states stored JSON preceded corrected scripts.",
+        "Cross-engine contact/grasp outcomes disagree, and geometry/contact parameters differ.",
+        "No physical grip-force, friction or real insertion capability is established."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-GSH-01",
+      "candidate_page": "/research/",
+      "claim_en": "A later paired MuJoCo seating study evaluates an added world-X orientation-feedback term under frozen model conditions; physical reproduction is pending.",
+      "claim_zh": "后续成对 MuJoCo 落座研究在固定模型条件下评估额外的世界 X 轴姿态反馈项，实物复现尚待进行。",
+      "source_ids": [
+        "gsh-seating"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/GSH-C5-SEATING-REVIEW.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "MuJoCo 3.3.7, v1.1 mesh overlay, 1 ms steps, B9 grasp, specified fixture/reference offsets and post-seat checks.",
+      "metric_definition": "Optional numerical detail: zero-bias negative-edge grid control 18/24, treatment 24/24; deterministic sampled grid, not independent physical trials.",
+      "n_trials": null,
+      "n_samples": 24,
+      "limitations": [
+        "Positive/central grids have different denominators; do not combine.",
+        "Narrow treated lateral margin; no uncertainty interval or generalization estimate.",
+        "Prefer qualitative source link on website rather than a headline success rate."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-OCM-01",
+      "candidate_page": "/research/",
+      "claim_en": "A compiled-model geometry audit found no positive alignment budget in the eight recorded endpoint frames; all thirteen source trials kept insertion blocked.",
+      "claim_zh": "编译模型几何审计在八个历史终点帧中未找到正的对齐余量；十三个源试次均保持入槽阻塞。",
+      "source_ids": [
+        "ocm-budget"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/OCM-C5-GEOMETRY-BUDGET.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation",
+        "offline-replay"
+      ],
+      "validation_scope": "MuJoCo 3.17 compiled collision geometry plus eight endpoint frames from three scene groups, no new movement in this audit.",
+      "metric_definition": "Alignment budget accounting, not real-hardware success; original insertion command count 0.",
+      "n_trials": null,
+      "n_samples": 8,
+      "limitations": [
+        "Eight frames are correlated and come from three scenes.",
+        "Model opening, tray geometry and observation budget do not establish real fixture tolerance or contact deformation.",
+        "Different engine/version and conditions from GSH seating study; do not pool outcomes."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "source_trials": 13,
+      "insertion_commands": 0,
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "verified_at": "2026-12-08",
+      "source_kind": "public merged-default-branch document",
+      "permission_status": "PUBLIC_LIMITED",
+      "contribution": "Ecosystem source record. Personal implementation/design ownership is not established by PR authorship; do not claim sole authorship.",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "G21-REPLAY-PRESERVE",
+      "candidate_page": "/projects/offline-replay/",
+      "claim_en": "The original SGC result remains classification preservation on four samples from one historical trial using an explicitly mapped candidate, unaccepted adapter contract.",
+      "claim_zh": "原有 SGC 结果仍是一条历史试验中四个样本的分类保留，并使用显式映射的候选未接受适配契约。",
+      "source_ids": [
+        "sgc-replay"
+      ],
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/evidence/benchmark_20261206_sgc_e2e_r2/report.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "source_date": "2026-12-06",
+      "evidence_mode": [
+        "offline-replay"
+      ],
+      "validation_scope": "Historical tray/frame proxy plumbing check; no new execution or vial/rack task assessment.",
+      "metric_definition": "classification_match = 4/4 = 1.0 ratio.",
+      "n_trials": 1,
+      "n_samples": 4,
+      "limitations": [
+        "Source dataset external and capture process not verified by report.",
+        "Later interfaces acceptance does not rewrite the historical conditions.",
+        "Operator explicitly recorded as automated ZCode session."
+      ],
+      "reason": "Pinned public sources support the narrowed statement, with the listed boundary.",
+      "publication_notes": "public text citation/sanitized metadata summary only; raw data and media redistribution unapproved"
+    },
+    {
+      "candidate_page": "/cv/",
+      "source_kind": "public source attribution",
+      "source_date": "2026-09-15",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Dated self-report and existing approved site identity.",
+      "limitations": [
+        "Current enrollment and degree dates require owner confirmation."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Retain existing approved facts without inferring a new credential.",
+      "claim_id": "G21-CV-01",
+      "claim_en": "The September 2026 retrospective identifies Jericho Cheng as a Computer Science undergraduate at the University of Western Australia.",
+      "claim_zh": "2026 年 9 月复盘将程科玮记录为西澳大学计算机科学本科生。",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/934407181fe2cbbd40e5d7a844f0231d0d630c24/content/posts/ros2-arm-overview.zh.md",
+      "pinned_ref": "934407181fe2cbbd40e5d7a844f0231d0d630c24",
+      "validation_scope": "Dated education record, not graduation or current employment."
+    },
+    {
+      "candidate_page": "/ecosystem/",
+      "source_kind": "public source attribution",
+      "source_date": "2026-11-18; provenance 2026-12-07",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Own photograph per provenance; MIT copyright Kewei (Jericho) Cheng.",
+      "limitations": [
+        "Not PiPER X media; not a quantitative experiment result."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Retain existing approved facts without inferring a new credential.",
+      "claim_id": "G21-MEDIA-01",
+      "claim_en": "The original ArmPi first-grasp photograph is documented as an own photograph under the baseline MIT license.",
+      "claim_zh": "原始 ArmPi 首次抓持照片的来源表注明为自有照片，采用基线 MIT 许可。",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/assets/README.md",
+      "pinned_ref": "3761e40c231d8fa9fe2982837aea7842e7ec69d9",
+      "validation_scope": "Historical licensed photo only; Phase 6 pixel and metadata review required.",
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/LICENSE"
+    },
+    {
+      "candidate_page": "/ecosystem/",
+      "source_kind": "public source attribution",
+      "source_date": "2026-11-28",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Owner-authored PR finalizing the freeze record, already verified in V2.",
+      "limitations": [
+        "No ecosystem deployment readiness inferred."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Retain existing approved facts without inferring a new credential.",
+      "claim_id": "G21-ECO-01",
+      "claim_en": "Baseline 1 is a completed offline integration record, separate from deployment acceptance.",
+      "claim_zh": "Baseline 1 是完成的离线集成记录，与部署验收分开。",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/docs/baseline1/README.md",
+      "pinned_ref": "3761e40c231d8fa9fe2982837aea7842e7ec69d9",
+      "validation_scope": "Ratified offline integration scope."
+    }
+  ],
+  "additional_sources": [
+    {
+      "id": "learning-full-audit",
+      "repo": "jcheng-learning",
+      "path": "docs/KIC-FULL-DATASET-AUDIT.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "learning-image-lineage",
+      "repo": "jcheng-learning",
+      "path": "evidence/20261208_kic_g12/README.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261208_kic_g12/README.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "data-inventory",
+      "repo": "jcheng-learning",
+      "path": "docs/DATA-COLLECTION.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/DATA-COLLECTION.md",
+      "source_date": "2026-12-07",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "data-contract",
+      "repo": "jcheng-learning",
+      "path": "docs/DATA.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/DATA.md",
+      "source_date": "2026-11-26",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "training",
+      "repo": "jcheng-learning",
+      "path": "evidence/20261130_m2-formal-train/README.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-formal-train/README.md",
+      "source_date": "2026-11-30",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "training-acceptance",
+      "repo": "jcheng-learning",
+      "path": "evidence/20261130_m2-acceptance/README.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-acceptance/README.md",
+      "source_date": "2026-11-30",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "evaluation-v2",
+      "repo": "jcheng-learning",
+      "path": "docs/m2/EVAL-v2.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/m2/EVAL-v2.md",
+      "source_date": "2026-11-30",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "learning-license",
+      "repo": "jcheng-learning",
+      "path": "LICENSE-REVIEW.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/LICENSE-REVIEW.md",
+      "source_date": "2026-11-26",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "benchmark-readme",
+      "repo": "jcheng-benchmark",
+      "path": "README.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/README.md",
+      "source_date": "2026-12-06",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "lineage-benchmark",
+      "repo": "jcheng-benchmark",
+      "path": "evidence/benchmark_20261208_kic_g12/image-lineage.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/evidence/benchmark_20261208_kic_g12/image-lineage.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "synthetic-calibration-benchmark",
+      "repo": "jcheng-benchmark",
+      "path": "evidence/benchmark_20261208_kic_g12/calibration-validation.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/evidence/benchmark_20261208_kic_g12/calibration-validation.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "sgc-replay",
+      "repo": "jcheng-benchmark",
+      "path": "evidence/benchmark_20261206_sgc_e2e_r2/report.md",
+      "pinned_ref": "7c221dcfad3de7ad85fbf4aa4ac555fc2b754989",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/evidence/benchmark_20261206_sgc_e2e_r2/report.md",
+      "source_date": "2026-12-06",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "research-status",
+      "repo": "jcheng-research",
+      "path": "README.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md",
+      "source_date": "2026-12-07",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "research-roadmap",
+      "repo": "jcheng-research",
+      "path": "ROADMAP.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/ROADMAP.md",
+      "source_date": "2026-12-07",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "retention-protocol",
+      "repo": "jcheng-research",
+      "path": "experiments/20261207-pixel-code-policy/README.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-pixel-code-policy/README.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "retention-audit",
+      "repo": "jcheng-research",
+      "path": "experiments/20261207-pixel-code-policy/data_audit.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-pixel-code-policy/data_audit.md",
+      "source_date": "2026-12-07",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "tray-formal-partition",
+      "repo": "jcheng-research",
+      "path": "experiments/20261207-piper-tray-acceptance/result.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-piper-tray-acceptance/result.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "mve2-precollection",
+      "repo": "jcheng-research",
+      "path": "experiments/20261207-evovla-stage-evidence/result_mve2_precollection.md",
+      "pinned_ref": "c17936ff2d7c9b88557eba94abd541a5ebb84fb0",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-evovla-stage-evidence/result_mve2_precollection.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "kic-g12",
+      "repo": "jcheng-simulation",
+      "path": "KIC-G1.2-REPORT.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/KIC-G1.2-REPORT.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "kic-readiness",
+      "repo": "jcheng-simulation",
+      "path": "docs/KIC-G2-READINESS-UPDATE.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/KIC-G2-READINESS-UPDATE.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "contact-historical",
+      "repo": "jcheng-simulation",
+      "path": "docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "gsh-seating",
+      "repo": "jcheng-simulation",
+      "path": "docs/GSH-C5-SEATING-REVIEW.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/GSH-C5-SEATING-REVIEW.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "ocm-budget",
+      "repo": "jcheng-simulation",
+      "path": "docs/OCM-C5-GEOMETRY-BUDGET.md",
+      "pinned_ref": "edc4176776ff4c3157ef58f8489985477b1f7b45",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/OCM-C5-GEOMETRY-BUDGET.md",
+      "source_date": "2026-12-08",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    },
+    {
+      "id": "ar5-data-card",
+      "repo": "jcheng-learning",
+      "path": "runs/historical-experience-mining/HXM-20261202/DATASET_CARD.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/runs/historical-experience-mining/HXM-20261202/DATASET_CARD.md",
+      "source_date": "2026-12-02",
+      "verified_at": "2026-12-08",
+      "read": "full text; public source; sensitive local fields not reproduced"
+    }
+  ]
+}
