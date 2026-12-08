@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-08",
+  "items": [
+    {
+      "id": "studio-replay-schema-gate",
+      "date": "2026-12-08",
+      "type": "merge",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/53",
+      "pinned_ref": "217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c",
+      "en": {
+        "title": "Replay schema check before lease writes",
+        "scope": "PR53 hardening; current production trajectory builder refused, no new hardware validation."
+      },
+      "zh": {
+        "title": "租约写入前检查回放命令结构",
+        "scope": "PR #53 实现；当前轨迹构造被拒绝，未新增实机验证。"
+      }
+    },
+    {
+      "id": "studio-kic-viewer",
+      "date": "2026-12-08",
+      "type": "merge",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/54",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "en": {
+        "title": "Local offline KIC diagnostics viewer",
+        "scope": "PR54 browser UI for selected diagnostic JSON, no gateway and no physical calibration."
+      },
+      "zh": {
+        "title": "本地离线 KIC 诊断查看器",
+        "scope": "PR #54 本地 JSON 查看器，不连接网关，不完成物理标定。"
+      }
+    },
+    {
+      "id": "dataset-lineage",
+      "date": "2026-12-08",
+      "type": "report",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+      "pinned_ref": "2ccb42f803775c0a900a9457588fd85d5cd90836",
+      "claim_ids": [
+        "G21-DATA-01"
+      ],
+      "en": {
+        "title": "PiPER recording lineage audit",
+        "scope": "One 51-episode family; raw/native versions are not independent datasets."
+      },
+      "zh": {
+        "title": "PiPER 录制谱系审计",
+        "scope": "同一 51 条 episode 家族；原始与派生版本不是独立数据集。"
+      }
+    },
+    {
+      "id": "skill-consumer-v1-accepted",
+      "date": "2026-12-07",
+      "type": "merge-and-tag",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-interfaces/pull/42",
+      "pinned_ref": "0dc7f730924fd0a92d8033868240e20337dced95",
+      "en": {
+        "title": "Skill consumer data contract accepted",
+        "scope": "Data schema and source tag, no motion authority; old candidate replay remains historical."
+      },
+      "zh": {
+        "title": "技能消费数据契约被接受",
+        "scope": "数据 schema 接受记录，不授予运动权限。"
+      }
+    },
+    {
+      "id": "studio-v011-tag",
+      "date": "2026-12-03",
+      "type": "tag",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/tree/v0.11.0",
+      "pinned_ref": "89e32efb1c13b47238f6b83f3ac4e67b1cc44ee0",
+      "en": {
+        "title": "Studio v0.11.0 source tag",
+        "scope": "Annotated git tag only; not a public binary release/download or deployment."
+      },
+      "zh": {
+        "title": "Studio v0.11.0 源码标签",
+        "scope": "源码标签，不是二进制发布或部署验收。"
+      }
+    },
+    {
+      "id": "piper-tray-session",
+      "date": "2026-12-01",
+      "type": "report",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "claim_ids": [
+        "PX-01"
+      ],
+      "en": {
+        "title": "Supervised PiPER tray session",
+        "scope": "One qualitative seating observation; a later retry failed."
+      },
+      "zh": {
+        "title": "受监督的 PiPER 托盘会话",
+        "scope": "一次定性入座观测；后续重试失败。"
+      }
+    },
+    {
+      "id": "studio-device-workspaces",
+      "date": "2026-11-28",
+      "type": "implementation-record",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261128_device_workspaces/README.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "en": {
+        "title": "Device-first console",
+        "scope": "Catalog/picker/workspace UI, not verification of every listed platform."
+      },
+      "zh": {
+        "title": "设备优先操作台",
+        "scope": "设备目录、选择器与工作空间，不代表所有列出平台均已核验。"
+      }
+    },
+    {
+      "id": "baseline-one",
+      "date": "2026-11-28",
+      "type": "report",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/docs/baseline1/README.md",
+      "pinned_ref": "3761e40c231d8fa9fe2982837aea7842e7ec69d9",
+      "claim_ids": [
+        "G21-ECO-01"
+      ],
+      "en": {
+        "title": "Baseline 1 freeze record",
+        "scope": "Offline integration baseline; deployment acceptance remains separate."
+      },
+      "zh": {
+        "title": "Baseline 1 冻结记录",
+        "scope": "离线集成基线；部署验收另行判断。"
+      }
+    },
+    {
+      "id": "studio-sessions",
+      "date": "2026-11-26",
+      "type": "implementation-record",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261126_gateway_v1/README.md",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "en": {
+        "title": "Operator sessions and read-only gateway client",
+        "scope": "Mock implementation evidence; separate hardware-readonly report is dated Nov27."
+      },
+      "zh": {
+        "title": "操作会话与只读网关客户端",
+        "scope": "mock 实现记录；真实只读网关另有记录。"
+      }
+    }
+  ]
+}

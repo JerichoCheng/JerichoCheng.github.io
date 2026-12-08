@@ -1,0 +1,89 @@
+{
+  "piper-reference": {
+    "id": "piper-reference",
+    "verified_at": "2026-12-08",
+    "permission_status": "METADATA_ONLY",
+    "download_status": "not-publicly-downloadable",
+    "claim_ids": [
+      "G21-DATA-01",
+      "G21-DATA-02",
+      "G21-DATA-03",
+      "G21-DATA-04",
+      "G21-DATA-05",
+      "G21-LEARN-01",
+      "G21-LEARN-02"
+    ],
+    "versions": [
+      {
+        "id": "reference-raw",
+        "episodes": 51,
+        "frames": 26127
+      },
+      {
+        "id": "native-retained",
+        "episodes": 51,
+        "frames": 25541,
+        "same_recording_as": "reference-raw"
+      }
+    ],
+    "source_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+    "en": {
+      "title": "PiPER X reference recording",
+      "facts": [
+        [
+          "Purpose",
+          "Audit lineage and action/state mappings before evaluating policies."
+        ],
+        [
+          "Embodiment",
+          "PiPER X reference capture: six arm joints plus gripper, represented as canonical 7-D SI states."
+        ],
+        [
+          "Sensors",
+          "Top and left-wrist RGB, 640 × 480, nominal 30 fps; measured-state metadata."
+        ],
+        [
+          "Task label",
+          "Coarse merchandise / table tidying; no independently confirmed tray-insertion labels."
+        ],
+        [
+          "Collection",
+          "Historical recording; the public audit describes its provenance and conversions."
+        ],
+        [
+          "License and access",
+          "Public audit metadata only. Raw data, images and checkpoints have no verified redistribution permission."
+        ]
+      ]
+    },
+    "zh": {
+      "title": "PiPER X 参考录制",
+      "facts": [
+        [
+          "目的",
+          "先审计数据谱系与动作/状态映射，再评估策略。"
+        ],
+        [
+          "本体",
+          "PiPER X 参考录制：六个机械臂关节与夹爪，表示为规范的 7 维 SI 状态。"
+        ],
+        [
+          "传感器",
+          "顶置与左腕 RGB，640 × 480、标称 30 fps；包含测量状态元数据。"
+        ],
+        [
+          "任务标签",
+          "粗粒度的商品 / 桌面整理；没有独立确认的托盘插入标签。"
+        ],
+        [
+          "采集",
+          "历史录制；公开审计说明其来源与转换。"
+        ],
+        [
+          "许可与访问",
+          "只公开审计元数据。原始数据、图像和权重均没有核实的再分发许可。"
+        ]
+      ]
+    }
+  }
+}

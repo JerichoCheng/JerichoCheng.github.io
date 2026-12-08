@@ -1,0 +1,14 @@
+{{/* Optional extensions: legacy pages without these fields retain their existing validation. */}}
+{{ $claims := partialCached "g2/claim-index.html" . }}
+{{ with .Params.locale }}{{ if ne . $.Language.Lang }}{{ errorf "%s has wrong locale" $.Path }}{{ end }}{{ end }}
+{{ partial "g2/check-approved-claims.html" (dict "owner" .Path "ids" .Params.claim_ids) }}
+{{ range .Params.evidence_modes }}
+{{ if not (in (slice "planned" "implementation" "simulation" "offline" "hardware-readonly" "hardware-execution" "hardware-task-evaluation" "production") .) }}{{ errorf "%s has unknown evidence mode %s" $.Path . }}{{ end }}
+{{ end }}
+{{ range .Params.media_ids }}{{ if not (index hugo.Data.media .) }}{{ errorf "%s unknown media %s" $.Path . }}{{ end }}{{ end }}
+{{ range .Params.dataset_ids }}{{ if not (index hugo.Data.datasets .) }}{{ errorf "%s unknown dataset %s" $.Path . }}{{ end }}{{ end }}
+
+{{ if in (slice "piper-x-manipulation" "studio") .Params.id }}{{ if not .Params.claim_ids }}{{ errorf "%s needs approved claim IDs" .Path }}{{ end }}{{ end }}
+{{ if .Params.claim_ids }}{{ range .Translations }}
+{{ if ne (jsonify (sort .Params.claim_ids)) (jsonify (sort $.Params.claim_ids)) }}{{ errorf "%s translated claim IDs differ" $.Path }}{{ end }}
+{{ end }}{{ end }}

@@ -1,0 +1,293 @@
+[
+  {
+    "url": "https://api.whatsapp.com/send?text=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98%20-%20https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  },
+  {
+    "url": "https://arxiv.org/abs/2303.04137v5",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://arxiv.org/abs/2402.10329v3",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.01844v1",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  },
+  {
+    "url": "https://doi.org/10.1109/MRA.2006.250573",
+    "status": 202,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/docs/baseline1/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/.github/pull/40",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-benchmark",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/8955d47a7a33b87ab04e64c27bce193733055aac/evidence/benchmark_20261206_sgc_e2e_r2/report.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/pull/18",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/tree/d671a9122fe44fca5ac318cdba86a86c28b1ff33",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-interfaces",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-interfaces/pull/42",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-formal-train/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/evidence/phase2/onsite_20261118/first_grasp/operator_grasp_20261118.jpg",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-piper-tray-acceptance/result.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/experiments/20261207-pixel-code-policy/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/KIC-G1.2-REPORT.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/GSH-C5-SEATING-REVIEW.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/OCM-C5-GEOMETRY-BUDGET.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/SESSIONS.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/operations/ST-23-CONTRACT-DECISION.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261126_gateway_v1/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261128_device_workspaces/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/evidence/20261201_piper_m4/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/53",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/54",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/tree/217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-studio/tree/v0.11.0",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-system",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-system/pull/75",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-system/pull/88",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JerichoCheng",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JerichoCheng/JerichoCheng.github.io/tree/main/content/posts/ros2-arm-overview.zh.md",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JerichoCheng/ros2-industrial-arm-learning",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/JerichoCheng/ros2-industrial-arm-learning/tree/eb08b9b5ad29a2ac44a49fc1d9f6c6ef67f68f59",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://github.com/adityatelange/hugo-PaperMod/",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://gohugo.io/",
+    "status": 200,
+    "classification": "reachable"
+  },
+  {
+    "url": "https://mitpress.mit.edu/9780262133968/mechanics-of-robotic-manipulation/",
+    "status": 403,
+    "classification": "access-denied-or-challenge"
+  },
+  {
+    "url": "https://news.ycombinator.com/submitlink?t=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98&u=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f",
+    "status": 405,
+    "classification": "http-error"
+  },
+  {
+    "url": "https://reddit.com/submit?url=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f&title=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  },
+  {
+    "url": "https://telegram.me/share/url?text=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98&url=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  },
+  {
+    "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f&title=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98&summary=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98&source=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f",
+    "status": 451,
+    "classification": "http-error"
+  },
+  {
+    "url": "https://x.com/intent/tweet/?text=%e4%bb%8e%e9%9b%b6%20C%2b%2b%20%e5%88%b0%e8%b7%91%e9%80%9a%e5%b7%a5%e4%b8%9a%e6%9c%ba%e6%a2%b0%e8%87%82%e4%bb%bf%e7%9c%9f%e6%8a%93%e5%8f%96%ef%bc%9a%e4%b8%80%e6%ac%a1%20ROS%202%20%2b%20MoveIt2%20%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98&url=https%3a%2f%2fjerichocheng.github.io%2fposts%2fros2-arm-overview%2f&hashtags=ROS2%2cC%2b%2b%2cMoveIt2%2cRobotics%2c%e6%9c%ba%e6%a2%b0%e8%87%82",
+    "status": null,
+    "classification": "transport-failure",
+    "error": "URLError"
+  }
+]

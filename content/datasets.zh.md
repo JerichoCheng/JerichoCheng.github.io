@@ -1,0 +1,43 @@
+---
+title: 数据集与学习证据
+description: PiPER X 录制谱系、质量检查及离线策略训练的范围。
+layout: dossier
+locale: zh
+dataset_ids: [piper-reference]
+claim_ids: [G21-DATA-01, G21-DATA-02, G21-DATA-03, G21-DATA-04, G21-DATA-05, G21-LEARN-01, G21-LEARN-02, G21-KIC-01]
+---
+
+同一录制家族支持了帧、状态映射和一次离线训练的详细审计。公开材料是**元数据**；本站不提供原始 episode 或模型权重下载。
+
+## PiPER X 参考录制 {#piper-reference}
+
+{{< dataset-facts "piper-reference" >}}
+
+## 版本与质量控制 {#lineage}
+
+- **参考版本：** 51 条 episode、26,127 个原始帧。
+- **原生派生版本：** 同样的 51 条 episode，保留 25,541 帧。这是同一录制的两种表示，不是 102 条独立 episode。
+- **移除：** 586 帧，其中 492 帧状态重复、94 帧状态唯一。51 条 episode 的保留状态序列均能对应；5 个唯一状态丢帧发生于夹爪运动阶段。
+- **时间：** 派生版本使录制时间轴累计缩短 19.53 秒。状态序列一致并不代表时间采样保持不变。
+
+图像检查每条 episode 抽查了一张原生顶置相机帧。独立传感器同步、物体/任务标签、逐帧图像质量及物理标定不在该检查范围内。[固定版本的完整数据审计](https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/docs/KIC-FULL-DATASET-AUDIT.md)。
+
+## 本体与迁移范围 {#embodiment}
+
+运动学审计区分历史重建、合成求解器检查与独立物理参照。解释策略迁移前，需要统一关节单位、符号、零位、夹爪映射、物理臂身份及坐标系。另外三份历史 14 维数据属于其他家族：其物理左右臂身份、臂间外参及双臂交接语义仍未核验，并非上方 51 条 episode 的参考录制。[运动学一致性记录](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/KIC-G1.2-REPORT.md)。
+
+粗粒度任务标签是商品或桌面整理，不提供已确认的托盘入座或试剂搬运目标域评估。[PiPER X 托盘案例]({{< relref "/projects/piper-x-manipulation" >}}) 属于另一份受监督的实机记录。
+
+## 学习记录实际说明什么 {#learning}
+
+**已记录的离线工作。** SmolVLA 训练使用 50 条 episode / 25,153 帧，留出 1 条 episode / 388 帧。报告记录了 8,000 个 microbatch、梯度累积 8 下的 1,000 次优化更新，以及 seed 0 的可复现重跑。单条留出 episode 无法说明广泛泛化能力。[固定版本训练与审计记录](https://github.com/JCHENG-Robotics/jcheng-learning/blob/2ccb42f803775c0a900a9457588fd85d5cd90836/evidence/20261130_m2-formal-train/README.md)。
+
+**评估缺口。** 后续单位审计使旧的混合单位 M2 v2 套件在运行时被拒绝。其聚合量混合了机械臂角度与夹爪距离，因此本页不引用聚合误差或通过阈值。解释策略质量前，需要重新进行单位分离的留出集评估。[单位审计决定](https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/7c221dcfad3de7ad85fbf4aa4ac555fc2b754989/README.md)。
+
+当前没有受控对照证实学习优势或闭环实机任务成功。纯 VLA、视觉伺服与 Hybrid VLA 的拟议比较见[研究方向]({{< relref "/research#perception-guided-grasping" >}})。
+
+## 复用与引用 {#license}
+
+引用本元数据快照请使用固定版本审计报告；核验日期为 2026 年 12 月 8 日。原始数据许可、再分发及模型托管仍需单独获得 owner 批准。没有核实的公开数据包，因此不设置下载按钮。
+
+[查看研究问题]({{< relref "/research" >}}) · [系统背景]({{< relref "/ecosystem" >}})

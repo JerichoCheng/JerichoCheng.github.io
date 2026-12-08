@@ -49,7 +49,7 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_PREVIEW/" > /dev/null
-          npm run test:browser
+          G2_SITE_DIR="${RUNNER_TEMP}/browser-site" npm run test:browser
       - name: Retain browser evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

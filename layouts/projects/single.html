@@ -10,6 +10,9 @@
       <div><dt>{{ i18n "g2_period" }}</dt><dd>{{ .Params.period }}</dd></div>
       <div><dt>{{ i18n "g2_verified" }}</dt><dd><time datetime="{{ .Params.last_verified }}">{{ .Params.last_verified }}</time></dd></div>
     </dl>
+    {{ if .Params.claim_ids }}
+    <div class="dossier-contents case-contents"><p class="field-label">{{ i18n "g2_on_page" }}</p>{{ .TableOfContents }}<a href="#evidence-heading">{{ i18n "portfolio_resources" }}</a></div>
+    {{ end }}
   </div>
   <div class="spread-body case-document">
     {{ if eq .Params.figure "pick-place" }}

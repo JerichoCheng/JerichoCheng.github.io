@@ -1,0 +1,13 @@
+{{ $index := dict }}
+{{ $register := transform.Unmarshal (readFile "docs/portfolio-g2-1/evidence-register.json") }}
+{{ range $register.claims }}
+{{ $c := . }}
+{{ range slice "claim_id" "candidate_page" "claim_en" "claim_zh" "source_kind" "public_url" "pinned_ref" "source_date" "verified_at" "evidence_mode" "validation_scope" "contribution" "limitations" "permission_status" "decision" "reason" }}
+{{ if not (index $c .) }}{{ errorf "Claim %s missing required field %s" $c.claim_id . }}{{ end }}
+{{ end }}
+{{ range slice "metric_definition" "n_trials" "n_samples" }}{{ if not (isset $c .) }}{{ errorf "Claim %s needs denominator field %s (null allowed)" $c.claim_id . }}{{ end }}{{ end }}
+{{ if ne (urls.Parse .public_url).Scheme "https" }}{{ errorf "Claim %s needs HTTPS evidence" .claim_id }}{{ end }}
+{{ if index $index .claim_id }}{{ errorf "Duplicate claim ID %s" .claim_id }}{{ end }}
+{{ $index = merge $index (dict .claim_id .) }}
+{{ end }}
+{{ return $index }}

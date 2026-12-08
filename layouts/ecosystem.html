@@ -1,6 +1,12 @@
 {{ define "main" }}
 <article class="dossier ecosystem-page">
   {{ partial "g2/page-intro.html" . }}
+  <nav class="ecosystem-contents" aria-label="{{ i18n "g2_on_page" }}">
+  {{ if eq .Language.Lang "en" }}
+    <a href="#platforms">Platform evidence</a><a href="#data-research">Data & research</a><a href="#milestones">Milestones</a>
+  {{ else }}
+    <a href="#platforms">平台证据</a><a href="#data-research">数据与研究</a><a href="#milestones">关键进展</a>
+  {{ end }}</nav>
   <div class="post-content">{{ .Content }}</div>
 </article>
 {{ end }}

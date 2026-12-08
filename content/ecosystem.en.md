@@ -3,6 +3,10 @@ title: JCHENG Robotics
 subject: Flagship project
 description: A manipulation system with explicit contracts, one execution boundary, and separate tooling for recorded evidence.
 layout: ecosystem
+locale: en
+claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
+media_ids: [armpi-first-grasp]
+dataset_ids: [piper-reference]
 ---
 <div class="ecosystem-overview">
 <div class="ecosystem-question">
@@ -72,3 +76,29 @@ This architecture separates command authority from file-based evaluation. A mism
 - **Interfaces and execution.** [Contracts](https://github.com/JCHENG-Robotics/jcheng-interfaces) and [System](https://github.com/JCHENG-Robotics/jcheng-system).
 - **Operator tooling.** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio).
 - **Recorded evidence.** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark) and its pinned report in the case above.
+
+## Platform evidence, by scope {#platforms}
+
+Verified snapshot: **8 December 2026**. Each entry names the strongest relevant record and the remaining task boundary.
+
+- **PiPER X · CAN/System gateway · supervised hardware execution.** One historical tray seating observation, a later failed retry and coordinate/outcome corrections. [PiPER X case]({{< relref "/projects/piper-x-manipulation" >}}).
+- **Studio · System HTTP/WebSocket · implementation and one supervised joint step.** Current trajectory replay is refused by its pinned schema before lease writes. [Studio case]({{< relref "/projects/studio" >}}).
+- **Mobile · Orin/Jazzy · stationary bring-up and planner-only record.** The record does not establish navigation in motion. [Pinned static report](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md).
+- **PiPER teleoperation · bounded intent · mock/simulation.** The example does not establish hardware teleoperation. [Pinned scope](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md).
+- **ArmPi · historical manipulation baseline · frozen platform.** The licensed photograph below illustrates the historical setup; detailed quantitative baseline claims are not expanded in this update.
+
+## Data and research path {#data-research}
+
+Perception proposes observed poses; device declarations and scenarios describe the setup/task. Teleop and Studio propose operator intent. System remains the runtime authority. Learning consumes recordings, while simulation and Benchmark evaluate bounded configurations. Research organizes hypotheses; Ops records engineering activity. Their repository presence does not establish an end-to-end hardware deployment. [Pinned module responsibilities](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture).
+
+The public learning record supports a [metadata-only dataset dossier]({{< relref "/datasets" >}}). It separates original recording, retained frames and offline training. The [research agenda]({{< relref "/research" >}}) connects that evidence to perception, embodiment, contact and outcome verification.
+
+## Selected milestones {#milestones}
+
+Dates below belong to the named record, tag or merge. They do not retroactively validate a newer software combination.
+
+{{< milestones >}}
+
+## Historical platform: ArmPi
+
+{{< evidence-media "armpi-first-grasp" >}}

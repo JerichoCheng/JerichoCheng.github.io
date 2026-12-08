@@ -40,6 +40,16 @@ en:
       id: benchmark
     scope: Implemented offline replay; four samples from one trial. Dataset capture
       unverified.
+  - name: Offline learning data
+    nodes:
+    - name: Recordings
+      detail: Lineage / units
+    - name: Learning
+      detail: Offline training
+    - name: Evaluation
+      detail: Unit-separated gate
+    scope: Metadata and offline training record; policy-quality evaluation unresolved.
+      No policy hardware deployment.
   caption: Solid arrows show documented interfaces and the offline replay chain. Each
     lane states its evidence scope; real-robot execution is specific to the upstream
     trial.
@@ -82,4 +92,13 @@ zh:
       detail: 结果与局限
       id: benchmark
     scope: 已实现离线回放；一条试验四个样本，采集过程未核验。
+  - name: 离线学习数据
+    nodes:
+    - name: 录制
+      detail: 谱系 / 单位
+    - name: Learning
+      detail: 离线训练
+    - name: 评估
+      detail: 单位分离门禁
+    scope: 元数据与离线训练记录；策略质量评估尚未解决，没有策略实机部署。
   caption: 实线箭头表示已记录接口和离线回放链路。各路径单独说明证据范围；实机执行仅适用上游指定试验。

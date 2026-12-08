@@ -1,0 +1,6 @@
+{{ $claims := partialCached "g2/claim-index.html" . }}
+{{ range .ids }}
+{{ $c := index $claims . }}
+{{ if not $c }}{{ errorf "%s references unknown claim %s" $.owner . }}
+{{ else if not (and (in (slice "PUBLIC" "PUBLIC_LIMITED") $c.decision) (in (slice "PUBLIC" "PUBLIC_LIMITED") $c.permission_status)) }}{{ errorf "%s references unapproved claim %s" $.owner . }}{{ end }}
+{{ end }}

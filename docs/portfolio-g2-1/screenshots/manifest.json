@@ -1,0 +1,162 @@
+[
+  {
+    "file": "before-home-en-1440-light.jpg",
+    "label": "Home English desktop",
+    "version": "before",
+    "original_sha256": "fe26a2cca52b5c0adaf66f4095340578ff3fb372ed06b36765d07679fa365d10",
+    "dimensions": [
+      1200,
+      1236
+    ]
+  },
+  {
+    "file": "after-home-en-1440-light.jpg",
+    "label": "Home English desktop",
+    "version": "after",
+    "original_sha256": "fe26a2cca52b5c0adaf66f4095340578ff3fb372ed06b36765d07679fa365d10",
+    "dimensions": [
+      1200,
+      1236
+    ]
+  },
+  {
+    "file": "before-projects-1440-light.jpg",
+    "label": "Projects Chinese desktop",
+    "version": "before",
+    "original_sha256": "6cf1ce2bf13557e771e1d54d3d893808812ee69970fa096294194e72f2a80028",
+    "dimensions": [
+      1200,
+      934
+    ]
+  },
+  {
+    "file": "after-projects-1440-light.jpg",
+    "label": "Projects Chinese desktop",
+    "version": "after",
+    "original_sha256": "d6908f0cfc3bb57bd96abd77ee7d63d9653320bd28e19c02091b13d885c4ac2e",
+    "dimensions": [
+      1200,
+      1265
+    ]
+  },
+  {
+    "file": "before-research-390-light.jpg",
+    "label": "Research Chinese mobile",
+    "version": "before",
+    "original_sha256": "fdedd36733616c2f3285c764eddd98759cb12f669b546400cfc5c408d6e0b74b",
+    "dimensions": [
+      390,
+      2640
+    ]
+  },
+  {
+    "file": "after-research-390-light.jpg",
+    "label": "Research Chinese mobile",
+    "version": "after",
+    "original_sha256": "2e78080d0fe127b3e2e07190d9c5a9be9219d3b92f0e82ec57c1a3b8118234e8",
+    "dimensions": [
+      390,
+      4486
+    ]
+  },
+  {
+    "file": "before-en-ecosystem-1440-light.jpg",
+    "label": "Ecosystem English desktop",
+    "version": "before",
+    "original_sha256": "61e32d35ebd6fc2d1efe9983be77399f51da9e4ada156c859b840a1e3994bff1",
+    "dimensions": [
+      1200,
+      2308
+    ]
+  },
+  {
+    "file": "after-en-ecosystem-1440-light.jpg",
+    "label": "Ecosystem English desktop",
+    "version": "after",
+    "original_sha256": "958a6969f9be36dd620ca0b1df920b2ee529906e5c89e35bef2eee1eac53933e",
+    "dimensions": [
+      1200,
+      4850
+    ]
+  },
+  {
+    "file": "before-cv-1440-light.jpg",
+    "label": "CV Chinese desktop",
+    "version": "before",
+    "original_sha256": "4fbe3d6682e66d3f2fb9f4030bace586df551470a12affd237671276e4fbcdbe",
+    "dimensions": [
+      1200,
+      1290
+    ]
+  },
+  {
+    "file": "after-cv-1440-light.jpg",
+    "label": "CV Chinese desktop",
+    "version": "after",
+    "original_sha256": "63634f578b26831496f2cade320175e45cc7296687d38ea1ae1288b94eefed3e",
+    "dimensions": [
+      1200,
+      1470
+    ]
+  },
+  {
+    "file": "new-en-projects-piper-x-manipulation-1440-light.jpg",
+    "label": "PiPER English desktop",
+    "version": "new",
+    "original_sha256": "ce9d2abb66d355106de6790f5e11a27ba7ce4319acb13fc9ec0a5a64a66c9092",
+    "dimensions": [
+      1200,
+      3243
+    ]
+  },
+  {
+    "file": "new-projects-piper-x-manipulation-390-dark.jpg",
+    "label": "PiPER Chinese mobile dark",
+    "version": "new",
+    "original_sha256": "3f053ed30d4d6ec2bf387dc1d6dd4d73aafc818eb249de8fe79acbbb123443b3",
+    "dimensions": [
+      390,
+      4395
+    ]
+  },
+  {
+    "file": "new-en-projects-studio-1440-light.jpg",
+    "label": "Studio English desktop",
+    "version": "new",
+    "original_sha256": "74d017fa35ce3f2dfdcf46df6448e8ac2fadf5cff34842a3e18c168ab5de310c",
+    "dimensions": [
+      1200,
+      3455
+    ]
+  },
+  {
+    "file": "new-projects-studio-390-dark.jpg",
+    "label": "Studio Chinese mobile dark",
+    "version": "new",
+    "original_sha256": "4ffaf9c9bb7d74ebafbff1116b22e21c8e52211959755ce5c6577fb4de56a448",
+    "dimensions": [
+      390,
+      4878
+    ]
+  },
+  {
+    "file": "new-en-datasets-1440-light.jpg",
+    "label": "Datasets English desktop",
+    "version": "new",
+    "original_sha256": "a2716d5244dfadffa3c3402fe901791882b1c9c1d2bdc8b5c2a2cc9f9f7aefea",
+    "dimensions": [
+      1200,
+      2668
+    ]
+  },
+  {
+    "file": "new-datasets-390-dark.jpg",
+    "label": "Datasets Chinese mobile dark",
+    "version": "new",
+    "original_sha256": "0ca834f562224026a63a4bc3ac7647c33b8e5fa87170f5ade4b884132ac4b356",
+    "dimensions": [
+      390,
+      3171
+    ]
+  }
+]

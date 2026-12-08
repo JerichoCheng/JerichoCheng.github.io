@@ -3,6 +3,10 @@ title: JCHENG Robotics
 subject: 旗舰项目
 description: 通过清晰的接口契约和统一的执行边界组织机器人操作，使用独立工具评估历史记录。
 layout: ecosystem
+locale: zh
+claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
+media_ids: [armpi-first-grasp]
+dataset_ids: [piper-reference]
 ---
 <div class="ecosystem-overview">
 <div class="ecosystem-question">
@@ -72,3 +76,29 @@ layout: ecosystem
 - **接口与执行。** [契约](https://github.com/JCHENG-Robotics/jcheng-interfaces)和 [System](https://github.com/JCHENG-Robotics/jcheng-system)。
 - **操作工具。** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio)。
 - **历史证据。** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark)，固定报告见上方案例。
+
+## 按范围阅读平台证据 {#platforms}
+
+核验快照：**2026 年 12 月 8 日**。各项列明相关记录实际达到的范围及剩余任务边界。
+
+- **PiPER X · CAN/System 网关 · 受监督的实机执行。** 一次历史托盘入座观测、后续失败重试及坐标/结果修正。[PiPER X 案例]({{< relref "/projects/piper-x-manipulation" >}})。
+- **Studio · System HTTP/WebSocket · 实现与一次受监督的单关节动作。** 当前轨迹回放在写入租约前被固定版本 schema 拒绝。[Studio 案例]({{< relref "/projects/studio" >}})。
+- **移动平台 · Orin/Jazzy · 静止启动与仅规划记录。** 该记录不建立运动中导航能力。[固定版本静态报告](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md)。
+- **PiPER 遥操作 · 受限意图 · mock / 仿真。** 现有示例不建立实机遥操作能力。[固定版本范围](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md)。
+- **ArmPi · 历史操作基线 · 已冻结平台。** 下方获许可照片展示历史设备；本轮不扩展详细基线定量结论。
+
+## 数据与研究路径 {#data-research}
+
+感知提出观测位姿，设备声明和场景描述装置/任务；Teleop 与 Studio 提出操作意图，System 保有运行时权限。Learning 消费录制，Simulation 与 Benchmark 在特定配置下评估，Research 组织假设，Ops 记录工程活动。仓库存在不等于端到端实机部署。[固定版本模块职责](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture)。
+
+公开学习记录支持[仅元数据的数据集说明]({{< relref "/datasets" >}})，区分原始录制、保留帧及离线训练。[研究路线]({{< relref "/research" >}})进一步连接感知、本体、接触和结果核验。
+
+## 关键进展 {#milestones}
+
+日期属于所列报告、标签或合并记录，不追溯核验更新的软件组合。
+
+{{< milestones >}}
+
+## 历史平台：ArmPi
+
+{{< evidence-media "armpi-first-grasp" >}}

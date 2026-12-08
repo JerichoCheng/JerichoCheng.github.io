@@ -17,7 +17,11 @@ weight: 50
 period: ""
 last_verified: ""
 public_evidence: []
-media: []
+media: [] # Legacy object format remains supported.
+claim_ids: [] # Approved entries in docs/portfolio-g2-1/evidence-register.json.
+evidence_modes: [] # Optional, finer scoped modes; retain validation_modes.
+media_ids: [] # Approved data/media.json IDs.
+dataset_ids: [] # data/datasets.json IDs.
 limitations: []
 related: []
 ---

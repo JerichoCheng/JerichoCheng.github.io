@@ -1,0 +1,27 @@
+[
+  {
+    "name": "frontend-design",
+    "path": "$CODEX_HOME/skills/frontend-design/SKILL.md",
+    "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+  },
+  {
+    "name": "impeccable",
+    "path": "$CODEX_HOME/skills/impeccable/SKILL.md",
+    "sha256": "7c06f7835f0aecb31f5a76e80d33db2703679c44e4a93fdf3af6d180f2b7465a"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "path": "$CODEX_HOME/skills/ui-ux-pro-max/SKILL.md",
+    "sha256": "1bf284529a15d6ba4c4f36ae64a205b1330d2f01089148bef00351887f2b9f5c"
+  },
+  {
+    "name": "web-design-guidelines",
+    "path": "$CODEX_HOME/skills/web-design-guidelines/SKILL.md",
+    "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070"
+  },
+  {
+    "name": ".system/review-agent",
+    "path": "$CODEX_HOME/skills/.system/review-agent/SKILL.md",
+    "sha256": "07079efd0dc76f05fade424e5dfb048dce1de2df7626e1a4f56292a4f3f92228"
+  }
+]

@@ -21,12 +21,14 @@ python3 scripts/check-site.py public
 scripts/check-fixtures.sh
 npm ci
 npx playwright install --with-deps chromium
-# With a local preview running at port 1322.
-npm run test:browser
+# Build and serve the exact preview to be enumerated.
+hugo --minify --baseURL http://127.0.0.1:1322/ --destination /tmp/website-preview
+# In another terminal: python3 -m http.server 1322 --bind 127.0.0.1 --directory /tmp/website-preview
+G2_SITE_DIR=/tmp/website-preview npm run test:browser
 git diff --check
 ```
 
-The verifier checks rendered pages, resources, anchors, bilingual metadata, historical routes, RSS/sitemap, search indexes, asset size and blocked output. The browser suite checks responsive, keyboard, language, theme, search, and privacy behavior. Set `G2_SCREENSHOTS=qa-output` to retain screenshots and JSON, `G2_PREVIEW` to override the preview URL, or `G2_CHROME` to use an existing Chromium executable.
+The verifier checks rendered pages, resources, anchors, bilingual metadata, historical routes, RSS/sitemap, search indexes, asset size and blocked output. The browser suite checks responsive, keyboard, language, theme, search, and privacy behavior. Set `G2_SCREENSHOTS=qa-output` to retain screenshots and JSON, `G2_PREVIEW` to override the preview URL, `G2_SITE_DIR` for the matching build directory, or `G2_CHROME` to use an existing Chromium executable. Routes are enumerated from the build, excluding redirects; new pages automatically join all six widths and two themes.
 
 ## Content and publishing
 
@@ -38,3 +40,5 @@ The verifier checks rendered pages, resources, anchors, bilingual metadata, hist
 [Maintenance and rollback](docs/website/MAINTENANCE.md) · [Baseline](docs/website/BASELINE-AUDIT.md) · [Design](docs/website/DESIGN-SPEC.md) · [QA evidence](docs/website/QA-REPORT.md) · [Skills record](docs/website/SKILLS-REPORT.md).
 
 [Academic Portfolio V2: changes, phase gates and evidence](docs/portfolio-v2/README.md) · [Current QA](docs/portfolio-v2/qa-report.md) · [Before/after screenshots](docs/portfolio-v2/screenshots/README.md).
+
+[Generation 2.1: execution and evidence](docs/portfolio-g2-1/README.md) · [G2.1 maintenance](docs/portfolio-g2-1/maintenance.md) · [G2.1 QA](docs/portfolio-g2-1/qa-report.md).

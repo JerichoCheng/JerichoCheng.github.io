@@ -1,0 +1,5 @@
+{{ $id := .Get 0 }}{{ $d := index hugo.Data.datasets $id }}
+{{ if not $d }}{{ errorf "Unknown dataset %s" $id }}{{ end }}
+{{ $t := index $d .Page.Language.Lang }}
+{{ if not $t }}{{ errorf "Dataset %s missing locale" $id }}{{ end }}
+<dl class="dataset-facts" data-dataset-id="{{ $id }}">{{ range $t.facts }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>

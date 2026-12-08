@@ -1,0 +1,2 @@
+<p class="table-hint">{{ if eq .Page.Language.Lang "zh" }}窄屏可横向滚动表格；键盘聚焦后使用左右方向键。{{ else }}On narrow screens, scroll the table horizontally; with keyboard focus, use the arrow keys.{{ end }}</p>
+<div class="evidence-table" role="region" tabindex="0" aria-label="{{ .Get 0 }}">{{ .Inner | markdownify }}</div>

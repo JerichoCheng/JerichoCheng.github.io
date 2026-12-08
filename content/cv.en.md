@@ -1,30 +1,36 @@
 ---
 title: CV & contact
-description: Education and selected engineering contributions by Jericho Cheng.
+description: Education, robotics engineering contributions and research interests
+  of Jericho Cheng.
 layout: dossier
+claim_ids:
+- G21-CV-01
+- PX-03
+- PX-04
+- G21-STU-08
+- G21-ECO-01
 ---
 ## Education
-
-**University of Western Australia · Computer Science undergraduate.** Status reported in the [September 2026 retrospective]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}), which includes an English abstract.
-
-## Engineering contributions
-
-- **ROS 2 pick-and-place.** Sole developer of the original learning project. Built the C++ simulation demo and documented model, controller, and planning issues. [Case study]({{< relref "/projects/ros2-pick-place" >}}).
-- **JCHENG Robotics.** Authored the [PR finalizing the Baseline 1 freeze record](https://github.com/JCHENG-Robotics/.github/pull/40).
-- **Offline benchmark replay.** Authored the [rerun and reproducibility PR](https://github.com/JCHENG-Robotics/jcheng-benchmark/pull/18). [Case scope and result]({{< relref "/projects/offline-replay" >}}).
-
-## Tools used in the work
-
-C++, ROS 2 Jazzy, MoveIt 2, URDF/Xacro, Gazebo Harmonic, and ROS controller integration are documented in the simulation retrospective. The benchmark case covers recorded JSONL inputs, provenance, and report-based validation.
-
-## Contact
-
-[JerichoCheng on GitHub](https://github.com/JerichoCheng).
+**University of Western Australia — Computer Science undergraduate**, as recorded in the [September 2026 retrospective]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}).
 
 ## Research interests
+Robotic manipulation, motion planning, data and embodiment consistency, and the connection between planned motion and observed outcomes. The [research agenda]({{< relref "/research" >}}) describes the questions and proposed comparisons.
 
-I am exploring pose-error tolerance in grasping, sensitivity of replay-based checks, and execution/read-back boundaries. The [research agenda]({{< relref "/research" >}}) gives proposed experiments and their current evidence.
+## Selected engineering contributions
+- **PiPER X transport and task outcomes.** Submitted the [inverse-transform correction](https://github.com/JCHENG-Robotics/jcheng-system/pull/75) and [stage-failure propagation](https://github.com/JCHENG-Robotics/jcheng-system/pull/88), with regression checks and a corrected tray-task record.
+- **JCHENG Studio.** Submitted [replay-admission hardening](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53) and a [local KIC diagnostic viewer](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54), with UI integration, tests and documentation.
+- **ROS 2 pick-and-place.** Developed the original self-directed C++ simulation project and documented robot-description, controller and planning failures. [Case study]({{< relref "/projects/ros2-pick-place" >}}).
+- **Reproducible integration.** Authored the [PR finalizing the Baseline 1 freeze record](https://github.com/JCHENG-Robotics/.github/pull/40) and the [recorded-data rerun PR](https://github.com/JCHENG-Robotics/jcheng-benchmark/pull/18). The [replay case]({{< relref "/projects/offline-replay" >}}) gives the actual sample and interface conditions.
 
-## Record scope
+## Tools in context
+The original simulation uses C++, ROS 2 Jazzy, MoveIt 2, URDF/Xacro, Gazebo Harmonic and ROS controller integration. The PiPER corrections concern Python coordinate transforms and motion-result handling; Studio changes concern TypeScript/React interfaces, JSON diagnostics and HTTP/WebSocket integration.
 
-Education is dated to the published account above. Degree dates, research appointments, a CV PDF and publications need confirmed source material before inclusion. Last content review 8 December 2026.
+## Selected writing
+[From learning C++ to simulated industrial-arm grasping]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}) — September 2026, Chinese original with English abstract.
+
+## Contact
+[JerichoCheng on GitHub](https://github.com/JerichoCheng).
+
+Education dates and additional experience await owner-confirmed details. Content reviewed 8 December 2026.
+
+[PiPER X case]({{< relref "/projects/piper-x-manipulation" >}}) · [Studio case]({{< relref "/projects/studio" >}}) · [Dataset audit]({{< relref "/datasets" >}})

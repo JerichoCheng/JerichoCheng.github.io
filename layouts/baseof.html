@@ -1,3 +1,5 @@
+{{ partialCached "g2/check-assets.html" . }}
+{{ if not .Draft }}{{ partial "g2/check-evidence.html" . }}{{ end }}
 <!doctype html>
 <html lang="{{ .Language.Locale }}" dir="{{ .Language.Direction | default "ltr" }}" data-theme="auto">
 <head>
