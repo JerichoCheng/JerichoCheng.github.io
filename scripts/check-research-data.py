@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check the approved, sanitized research inputs using the standard library only."""
 import csv
+import hashlib
 import json
 import math
 import statistics
@@ -14,6 +15,9 @@ def verify():
     def check(name, condition):
         assert condition, name
         checks.append(name)
+    media=json.loads((ROOT/'data/media.json').read_text())['success-failure-trajectories']
+    expected=next(x['sha256'] for x in media['source_inputs'] if x['alias']=='approved-model-trajectory-csv')
+    check('approved trajectory input hash',hashlib.sha256((DATA/'replay-trajectories.csv').read_bytes()).hexdigest()==expected)
     check('registered episode identities', sorted(r['episode'] for r in rows)==list(range(d['registered'])))
     check('coverage', len(ok)==d['replayed'] and len(rows)-len(ok)==d['no_grasp'])
     check('outcome denominator', d['outcome_denominator']==len(rows))
