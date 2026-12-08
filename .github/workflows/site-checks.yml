@@ -41,12 +41,14 @@ jobs:
       - name: Browser matrix
         env:
           G2_SCREENSHOTS: qa-output
+          G2_PREVIEW: http://127.0.0.1:1322
         run: |
           mkdir -p "$G2_SCREENSHOTS"
-          hugo server --environment production --minify --bind 127.0.0.1 --port 1322 --disableFastRender --disableLiveReload > "$G2_SCREENSHOTS/hugo.log" 2>&1 &
+          hugo --minify --baseURL "$G2_PREVIEW/" --destination "${RUNNER_TEMP}/browser-site"
+          python3 -m http.server 1322 --bind 127.0.0.1 --directory "${RUNNER_TEMP}/browser-site" > "$G2_SCREENSHOTS/server.log" 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
-          curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 http://127.0.0.1:1322/ > /dev/null
+          curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_PREVIEW/" > /dev/null
           npm run test:browser
       - name: Retain browser evidence
         if: always()

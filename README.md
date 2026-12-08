@@ -8,7 +8,7 @@ Use [Hugo Extended 0.166.0](https://github.com/gohugoio/hugo/releases/tag/v0.166
 
 ```bash
 hugo version
-hugo server --bind 127.0.0.1 --port 1322 --disableFastRender
+hugo server --baseURL http://127.0.0.1:1322/ --bind 127.0.0.1 --port 1322 --disableFastRender
 ```
 
 Open `http://127.0.0.1:1322/` or `http://127.0.0.1:1322/en/`. The version- and checksum-pinned Linux AMD64 installer is `scripts/install-hugo-linux.sh <bin-directory>`. For other platforms use the official release.

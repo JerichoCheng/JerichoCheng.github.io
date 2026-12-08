@@ -49,4 +49,4 @@ The measured home scripts transferred 1,506 bytes combined. The earlier preview-
 - [ROS 2 case, desktop, dark](screenshots/ros2-case-en-desktop-dark.png)
 - [Offline replay case, desktop, light](screenshots/replay-case-en-desktop-light.png)
 
-The `Website checks` run attaches the full browser screenshot matrix and test JSON. Baseline screenshots and third-party reference screenshots are kept in the local evidence folder. Production deployment after a future merge is a separate verification.
+The first remote browser run caught a preview-origin mismatch: Hugo server used `localhost` for absolute URLs and the harness monitored `127.0.0.1`. CI now serves a separate minified production build with the test origin explicitly fixed. The `Website checks` run attaches the full browser screenshot matrix and test JSON. Baseline screenshots and third-party reference screenshots are kept in the local evidence folder. Production deployment after a future merge is a separate verification.
