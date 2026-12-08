@@ -22,3 +22,8 @@ document.addEventListener('keydown', event => {
     summary.focus();
   }
 }, true);
+
+const articleContents = document.querySelector('.post-single > details.toc');
+if (articleContents && window.matchMedia('(min-width: 1024px)').matches) {
+  articleContents.open = true;
+}

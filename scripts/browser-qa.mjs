@@ -10,10 +10,10 @@ const axePath = fileURLToPath(import.meta.resolve('axe-core/axe.min.js'));
 const report = { browser: '', layout: [], axe: [], journeys: [], external: [] };
 const sections = [
   '', 'about/', 'projects/', 'projects/ros2-pick-place/', 'projects/offline-replay/',
-  'research/', 'ecosystem/', 'posts/', 'cv/', 'search/', 'archives/', 'tags/', '404.html'
+  'research/', 'ecosystem/', 'posts/', 'cv/', 'search/', 'archives/', 'tags/', 'categories/', '404.html'
 ];
 const ecosystemRoutes = ['/ecosystem/', '/en/ecosystem/'];
-const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/'];
+const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/', '/tags/robotics/', '/categories/技术复盘/'];
 const viewports = [
   { width: 375, height: 812 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }
 ];
@@ -67,6 +67,38 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
   assert.equal(result.lang, route.startsWith('/en/') ? 'en-US' : 'zh-CN', route);
   assert.ok(result.width <= viewport.width, `${route} overflows at ${viewport.width}: ${result.width}`);
   assert.deepEqual(result.brokenImages, [], route);
+  const portrait = page.locator('.hero-portrait');
+  if (route === '/' || route === '/en/') {
+    assert.equal(await portrait.count(), 1, route);
+    assert.ok(await portrait.isVisible(), route);
+    assert.ok(await portrait.getAttribute('alt'), route);
+  } else {
+    assert.equal(await portrait.count(), 0, route);
+  }
+  if (viewport.width >= 1024) {
+    const alignment = await page.evaluate(() => {
+      const main = document.querySelector('main');
+      const bar = document.querySelector('.site-bar').getBoundingClientRect();
+      const bounds = main.getBoundingClientRect();
+      const style = getComputedStyle(main);
+      return [
+        Math.abs(bounds.left + parseFloat(style.paddingLeft) - bar.left),
+        Math.abs(bounds.right - parseFloat(style.paddingRight) - bar.right)
+      ];
+    });
+    assert.ok(alignment.every(gap => gap < 1), `${route}: desktop content and header edges should align`);
+  }
+  const spreadHeading = page.locator('.desktop-spread > .spread-heading');
+  if (await spreadHeading.count()) {
+    const [heading, body] = await Promise.all([
+      spreadHeading.boundingBox(), page.locator('.desktop-spread > .spread-body').boundingBox()
+    ]);
+    if (viewport.width >= 1024) {
+      assert.ok(heading.x + heading.width < body.x, `${route}: desktop sections overlap`);
+    } else {
+      assert.ok(heading.y + heading.height <= body.y, `${route}: narrow sections should stack`);
+    }
+  }
   if (ecosystemRoutes.includes(route)) {
     const question = await page.locator('.ecosystem-question').boundingBox();
     const architecture = await page.locator('.ecosystem-architecture').boundingBox();
@@ -94,8 +126,7 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     serious.push(...violations.filter(v => ['serious', 'critical'].includes(v.impact)).map(v => ({ route, colorScheme, ...v })));
   }
 
-  const isLargeEcosystem = viewport.width === 2490 && ecosystemRoutes.includes(route);
-  if (output && (isLargeEcosystem || viewport.width === 1440 || (viewport.width === 375 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
+  if (output && (viewport.width === 2490 || viewport.width === 1440 || (viewport.width === 375 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
     const name = route === '/' ? 'home-zh' : route === '/en/' ? 'home-en' : route.slice(1).replace(/[^\w-]+/g, '-').replace(/-$/, '');
     await page.screenshot({ path: join(output, `${name}-${viewport.width}-${colorScheme}.png`), fullPage: true, animations: 'disabled' });
   }
@@ -172,7 +203,11 @@ async function checkSearchAndJourneys() {
   await fallback.click();
   assert.equal(new URL(page.url()).pathname, '/posts/ros2-arm-overview/');
   await page.getByText('Abstract', { exact: true }).waitFor();
-  await page.locator('details.toc summary').click();
+  const contents = page.locator('details.toc');
+  assert.equal(await contents.evaluate(element => element.open), true);
+  await contents.locator('summary').click();
+  assert.equal(await contents.evaluate(element => element.open), false);
+  await contents.locator('summary').click();
   await page.locator('details.toc').getByRole('link', { name: /项目背景/ }).click();
   assert.ok(new URL(page.url()).hash);
   await page.goBack();
@@ -228,7 +263,7 @@ try {
       if (viewport.width === 1440) {
         const wide = { width: 2490, height: 1480 };
         await page.setViewportSize(wide);
-        for (const route of ecosystemRoutes) await inspect(page, route, wide, colorScheme, false);
+        for (const route of routes) await inspect(page, route, wide, colorScheme, false);
       }
       await page.close();
     }
