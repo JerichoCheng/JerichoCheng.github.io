@@ -85,5 +85,119 @@
         ]
       ]
     }
+  },
+  "retail-collection": {
+    "id": "retail-collection",
+    "permission_status": "METADATA_ONLY",
+    "en": {
+      "facts": [
+        [
+          "Collection dates",
+          "6–15 August 2026"
+        ],
+        [
+          "Episodes / frames",
+          "360 episodes / 137,722 frames (LeRobot)"
+        ],
+        [
+          "Duration",
+          "5,508.88 s at 25 fps; report rounded to 5,509 s / 91.8 min"
+        ],
+        [
+          "Storage",
+          "8.14 GB reported; the five current output directories total 8,133,501,548 bytes including metadata"
+        ],
+        [
+          "Format / schema",
+          "LeRobot v3.0 / 16-D state and action"
+        ],
+        [
+          "Cameras",
+          "Front, left wrist and right wrist"
+        ],
+        [
+          "Task labels",
+          "321 Coke / 39 Sprite"
+        ],
+        [
+          "Native version",
+          "The same 360 episodes; 137,522 frames after removing 200 startup frames"
+        ],
+        [
+          "Quality scope",
+          "Six active native reports: 53 checks each, including 6 skipped; zero errors, warnings or inconclusive checks"
+        ],
+        [
+          "Publication",
+          "Reviewed data card and excerpt authorized; raw recordings are not distributed by this website"
+        ]
+      ],
+      "title": "Retail hardware collection"
+    },
+    "zh": {
+      "facts": [
+        [
+          "采集日期",
+          "2026年8月6–15日"
+        ],
+        [
+          "Episode / 帧数",
+          "360条episode / 137,722帧（LeRobot）"
+        ],
+        [
+          "时长",
+          "25fps下为5,508.88秒；报告取整为5,509秒／91.8分钟"
+        ],
+        [
+          "体积",
+          "报告为8.14GB；核对时五个输出目录共8,133,501,548字节（包含元数据）"
+        ],
+        [
+          "格式 / 维度",
+          "LeRobot v3.0；state与action均为16维"
+        ],
+        [
+          "相机",
+          "前视角、左腕与右腕相机"
+        ],
+        [
+          "任务标签",
+          "可口可乐321条／雪碧39条"
+        ],
+        [
+          "Native版本",
+          "同批360条episode；移除200个启动帧后为137,522帧"
+        ],
+        [
+          "质量检查范围",
+          "六份有效native报告，每份53项检查（6项跳过）；无错误、警告或不确定项"
+        ],
+        [
+          "公开范围",
+          "已授权公开本数据卡与视频片段；本网站不分发原始录制"
+        ]
+      ],
+      "title": "商超实机采集"
+    },
+    "verified_at": "2026-12-08",
+    "download_status": "not-publicly-downloadable",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#retail-collection",
+    "claim_ids": [
+      "G211-DATA-RETAIL"
+    ],
+    "versions": [
+      {
+        "id": "lerobot-five-batches",
+        "episodes": 360,
+        "frames": 137722
+      },
+      {
+        "id": "native-startup-trimmed",
+        "episodes": 360,
+        "frames": 137522,
+        "same_recording_as": "lerobot-five-batches"
+      }
+    ],
+    "approval_reference": "owner-all-reviewed-media-authorization-20261208"
   }
 }

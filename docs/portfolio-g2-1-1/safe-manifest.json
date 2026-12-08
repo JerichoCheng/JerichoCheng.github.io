@@ -1,9 +1,9 @@
 {
-  "scope": "Public-safe implementation only; exact candidate provenance is private",
-  "inherited_base": "e04b7251c08562e65f725a92f3014be3dd952261",
-  "new_research_media_publication_approvals": 0,
-  "new_research_media_in_public_repository": 0,
-  "candidate_integration": "Separate private review website only",
+  "scope": "Owner-authorized reviewed media release; raw sources and private origins excluded",
+  "inherited_base": "e01c1c6189cb004d6ebeba858431504379d1f5bc",
+  "new_research_media_publication_approvals": 20,
+  "new_research_media_in_public_repository": 20,
+  "candidate_integration": "Approved bilingual production content",
   "public_additions": [
     "Native video and bilingual captions/transcripts in existing media component",
     "Scientific figure fallback, full-size link and localized data table",
@@ -11,6 +11,7 @@
     "Exact reviewed bundle and static inventory validation",
     "Self-authored synthetic test pattern and browser fixtures"
   ],
-  "production_deployed": false,
-  "robot_ecosystem_modified": false
+  "robot_ecosystem_modified": false,
+  "publication_approval_reference": "owner-all-reviewed-media-authorization-20261208",
+  "deployment_tracking": "See the merged commit and its GitHub Pages workflow; this manifest records authorized asset scope."
 }

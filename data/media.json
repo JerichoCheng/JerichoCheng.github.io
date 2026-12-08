@@ -29,5 +29,1987 @@
       "caption": "ArmPi 首次抓取记录，2026 年 11 月 18 日。历史实机照片，平台与 PiPER X 不同。",
       "source_label": "原始照片"
     }
+  },
+  "joint-rms": {
+    "media_id": "joint-rms",
+    "kind": "chart",
+    "path": "/media/evidence/charts/joint-rms.svg",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "offline_data_analysis",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#joint-rms",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+    "derived_sha256": "576fc7aae0f1fb2eb7b97f48fc2249e560efa03ef4cfd4c9d9b58975bc239ef0",
+    "claim_ids": [
+      "G211-MEDIA-JOINT-RMS"
+    ],
+    "width": 1640,
+    "height": 871,
+    "fallback": "/media/evidence/charts/joint-rms.png",
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Per-episode joint RMS error",
+      "caption": "Across 48 recorded replay episodes; median and maximum per joint in degrees. Gripper distance error is a separate measure in millimetres.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "table": {
+        "caption": "Per-episode joint RMS error — source values",
+        "headers": [
+          "Joint",
+          "Median °",
+          "Maximum °"
+        ],
+        "rows": [
+          [
+            "J1",
+            0.608,
+            1.438
+          ],
+          [
+            "J2",
+            1.091,
+            1.63
+          ],
+          [
+            "J3",
+            1.299,
+            2.132
+          ],
+          [
+            "J4",
+            0.88,
+            1.32
+          ],
+          [
+            "J5",
+            1.576,
+            2.371
+          ],
+          [
+            "J6",
+            1.929,
+            2.492
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#joint-rms"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "逐episode关节RMS误差",
+      "caption": "48条已记录回放，逐关节展示episode RMS的中位数和最大值，单位度。夹爪距离误差另以毫米统计。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "table": {
+        "caption": "逐episode关节RMS误差 — 源数值",
+        "headers": [
+          "关节",
+          "中位数 °",
+          "最大值 °"
+        ],
+        "rows": [
+          [
+            "J1",
+            0.608,
+            1.438
+          ],
+          [
+            "J2",
+            1.091,
+            1.63
+          ],
+          [
+            "J3",
+            1.299,
+            2.132
+          ],
+          [
+            "J4",
+            0.88,
+            1.32
+          ],
+          [
+            "J5",
+            1.576,
+            2.371
+          ],
+          [
+            "J6",
+            1.929,
+            2.492
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#joint-rms"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Resized/compressed derivative; no new experiment.",
+    "session": "replay_1123_v2; offline source-result analysis",
+    "file_sha256": {
+      "/media/evidence/charts/joint-rms.svg": "576fc7aae0f1fb2eb7b97f48fc2249e560efa03ef4cfd4c9d9b58975bc239ef0",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/charts/joint-rms.png": "f9c6fdd84b1af08c96db2c2310b0fa555f61bca92ac1617670f3162f5c85ec41"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "576fc7aae0f1fb2eb7b97f48fc2249e560efa03ef4cfd4c9d9b58975bc239ef0",
+      "bundle_sha256": "c3b33f78ce8d50f7aa55e674e2b530e53db778ff2f464817c963632dc5541114"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "joint-rms"
+  },
+  "release-points": {
+    "media_id": "release-points",
+    "kind": "chart",
+    "path": "/media/evidence/charts/release-points.svg",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "offline_data_analysis",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#release-points",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+    "derived_sha256": "76fc45d471219177db7ffc707e6489184ef185b978cbb8804e317c0f71886f92",
+    "claim_ids": [
+      "G211-MEDIA-RELEASE-POINTS"
+    ],
+    "width": 1295,
+    "height": 1150,
+    "fallback": "/media/evidence/charts/release-points.png",
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Reconstructed release locations",
+      "caption": "47 model-frame points reconstructed from source joint/gripper geometry, not physical metrology. Inner reference bounds are model geometry; centre-in-bounds does not establish whole-object containment.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "table": {
+        "caption": "Reconstructed release locations — source values",
+        "headers": [
+          "Episode",
+          "X m",
+          "Y m",
+          "Placed"
+        ],
+        "rows": [
+          [
+            0,
+            0.97165,
+            0.20645,
+            "False"
+          ],
+          [
+            1,
+            0.97041,
+            0.20556,
+            "True"
+          ],
+          [
+            2,
+            0.97155,
+            0.20634,
+            "True"
+          ],
+          [
+            3,
+            0.98138,
+            0.20496,
+            "True"
+          ],
+          [
+            4,
+            0.97814,
+            0.2049,
+            "True"
+          ],
+          [
+            5,
+            0.98717,
+            0.20995,
+            "True"
+          ],
+          [
+            6,
+            0.96685,
+            0.20612,
+            "True"
+          ],
+          [
+            7,
+            0.97747,
+            0.21086,
+            "True"
+          ],
+          [
+            8,
+            0.98423,
+            0.21112,
+            "True"
+          ],
+          [
+            9,
+            0.96604,
+            0.20361,
+            "True"
+          ],
+          [
+            10,
+            0.96635,
+            0.20591,
+            "True"
+          ],
+          [
+            11,
+            0.96964,
+            0.20861,
+            "True"
+          ],
+          [
+            12,
+            0.95716,
+            0.20762,
+            "True"
+          ],
+          [
+            13,
+            0.98341,
+            0.20691,
+            "True"
+          ],
+          [
+            14,
+            0.97809,
+            0.20942,
+            "False"
+          ],
+          [
+            15,
+            0.96785,
+            0.20816,
+            "False"
+          ],
+          [
+            16,
+            0.96193,
+            0.21472,
+            "True"
+          ],
+          [
+            17,
+            0.96746,
+            0.21279,
+            "True"
+          ],
+          [
+            18,
+            0.97715,
+            0.21576,
+            "True"
+          ],
+          [
+            19,
+            0.96895,
+            0.20834,
+            "True"
+          ],
+          [
+            20,
+            0.99174,
+            0.21355,
+            "True"
+          ],
+          [
+            21,
+            0.97922,
+            0.21292,
+            "True"
+          ],
+          [
+            22,
+            0.96519,
+            0.21202,
+            "True"
+          ],
+          [
+            23,
+            0.97761,
+            0.21556,
+            "True"
+          ],
+          [
+            24,
+            0.96567,
+            0.21541,
+            "False"
+          ],
+          [
+            25,
+            0.9856,
+            0.21011,
+            "False"
+          ],
+          [
+            28,
+            0.97983,
+            0.21658,
+            "False"
+          ],
+          [
+            30,
+            0.97812,
+            0.21792,
+            "True"
+          ],
+          [
+            31,
+            0.99505,
+            0.21645,
+            "False"
+          ],
+          [
+            32,
+            0.98935,
+            0.21793,
+            "True"
+          ],
+          [
+            33,
+            0.99177,
+            0.21842,
+            "True"
+          ],
+          [
+            34,
+            0.97034,
+            0.22461,
+            "True"
+          ],
+          [
+            35,
+            0.98119,
+            0.21682,
+            "True"
+          ],
+          [
+            36,
+            0.98427,
+            0.2203,
+            "False"
+          ],
+          [
+            37,
+            0.97647,
+            0.21977,
+            "True"
+          ],
+          [
+            38,
+            0.98125,
+            0.21337,
+            "False"
+          ],
+          [
+            39,
+            0.97401,
+            0.21971,
+            "True"
+          ],
+          [
+            40,
+            0.98193,
+            0.21955,
+            "True"
+          ],
+          [
+            41,
+            0.97874,
+            0.21868,
+            "True"
+          ],
+          [
+            42,
+            0.963,
+            0.21514,
+            "True"
+          ],
+          [
+            43,
+            0.97813,
+            0.21931,
+            "False"
+          ],
+          [
+            44,
+            0.97319,
+            0.22137,
+            "True"
+          ],
+          [
+            45,
+            0.98903,
+            0.21881,
+            "True"
+          ],
+          [
+            46,
+            0.97679,
+            0.22426,
+            "True"
+          ],
+          [
+            47,
+            0.97927,
+            0.22015,
+            "False"
+          ],
+          [
+            48,
+            0.97106,
+            0.21583,
+            "True"
+          ],
+          [
+            49,
+            0.98212,
+            0.22156,
+            "True"
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#release-points"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "重建的松手位置",
+      "caption": "47个模型坐标系点，依据源关节/夹爪几何重建，不是物理测量。参考内边界属于模型几何；中心在边界内不等于整个物体完全容纳。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "table": {
+        "caption": "重建的松手位置 — 源数值",
+        "headers": [
+          "Episode",
+          "X 米",
+          "Y 米",
+          "Placed标记"
+        ],
+        "rows": [
+          [
+            0,
+            0.97165,
+            0.20645,
+            "False"
+          ],
+          [
+            1,
+            0.97041,
+            0.20556,
+            "True"
+          ],
+          [
+            2,
+            0.97155,
+            0.20634,
+            "True"
+          ],
+          [
+            3,
+            0.98138,
+            0.20496,
+            "True"
+          ],
+          [
+            4,
+            0.97814,
+            0.2049,
+            "True"
+          ],
+          [
+            5,
+            0.98717,
+            0.20995,
+            "True"
+          ],
+          [
+            6,
+            0.96685,
+            0.20612,
+            "True"
+          ],
+          [
+            7,
+            0.97747,
+            0.21086,
+            "True"
+          ],
+          [
+            8,
+            0.98423,
+            0.21112,
+            "True"
+          ],
+          [
+            9,
+            0.96604,
+            0.20361,
+            "True"
+          ],
+          [
+            10,
+            0.96635,
+            0.20591,
+            "True"
+          ],
+          [
+            11,
+            0.96964,
+            0.20861,
+            "True"
+          ],
+          [
+            12,
+            0.95716,
+            0.20762,
+            "True"
+          ],
+          [
+            13,
+            0.98341,
+            0.20691,
+            "True"
+          ],
+          [
+            14,
+            0.97809,
+            0.20942,
+            "False"
+          ],
+          [
+            15,
+            0.96785,
+            0.20816,
+            "False"
+          ],
+          [
+            16,
+            0.96193,
+            0.21472,
+            "True"
+          ],
+          [
+            17,
+            0.96746,
+            0.21279,
+            "True"
+          ],
+          [
+            18,
+            0.97715,
+            0.21576,
+            "True"
+          ],
+          [
+            19,
+            0.96895,
+            0.20834,
+            "True"
+          ],
+          [
+            20,
+            0.99174,
+            0.21355,
+            "True"
+          ],
+          [
+            21,
+            0.97922,
+            0.21292,
+            "True"
+          ],
+          [
+            22,
+            0.96519,
+            0.21202,
+            "True"
+          ],
+          [
+            23,
+            0.97761,
+            0.21556,
+            "True"
+          ],
+          [
+            24,
+            0.96567,
+            0.21541,
+            "False"
+          ],
+          [
+            25,
+            0.9856,
+            0.21011,
+            "False"
+          ],
+          [
+            28,
+            0.97983,
+            0.21658,
+            "False"
+          ],
+          [
+            30,
+            0.97812,
+            0.21792,
+            "True"
+          ],
+          [
+            31,
+            0.99505,
+            0.21645,
+            "False"
+          ],
+          [
+            32,
+            0.98935,
+            0.21793,
+            "True"
+          ],
+          [
+            33,
+            0.99177,
+            0.21842,
+            "True"
+          ],
+          [
+            34,
+            0.97034,
+            0.22461,
+            "True"
+          ],
+          [
+            35,
+            0.98119,
+            0.21682,
+            "True"
+          ],
+          [
+            36,
+            0.98427,
+            0.2203,
+            "False"
+          ],
+          [
+            37,
+            0.97647,
+            0.21977,
+            "True"
+          ],
+          [
+            38,
+            0.98125,
+            0.21337,
+            "False"
+          ],
+          [
+            39,
+            0.97401,
+            0.21971,
+            "True"
+          ],
+          [
+            40,
+            0.98193,
+            0.21955,
+            "True"
+          ],
+          [
+            41,
+            0.97874,
+            0.21868,
+            "True"
+          ],
+          [
+            42,
+            0.963,
+            0.21514,
+            "True"
+          ],
+          [
+            43,
+            0.97813,
+            0.21931,
+            "False"
+          ],
+          [
+            44,
+            0.97319,
+            0.22137,
+            "True"
+          ],
+          [
+            45,
+            0.98903,
+            0.21881,
+            "True"
+          ],
+          [
+            46,
+            0.97679,
+            0.22426,
+            "True"
+          ],
+          [
+            47,
+            0.97927,
+            0.22015,
+            "False"
+          ],
+          [
+            48,
+            0.97106,
+            0.21583,
+            "True"
+          ],
+          [
+            49,
+            0.98212,
+            0.22156,
+            "True"
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#release-points"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Resized/compressed derivative; no new experiment.",
+    "session": "replay_1123_v2; offline source-result analysis",
+    "file_sha256": {
+      "/media/evidence/charts/release-points.svg": "76fc45d471219177db7ffc707e6489184ef185b978cbb8804e317c0f71886f92",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/charts/release-points.png": "ce0ff132d324d30705b7b974069899c48aaf490b28a78eeed2ac12ec039bfa4a"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "76fc45d471219177db7ffc707e6489184ef185b978cbb8804e317c0f71886f92",
+      "bundle_sha256": "394381c10fb9f8afb44591256fb3d582a04b4e93bfe6948776a55a08c2994f04"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "release-points"
+  },
+  "replay-coverage": {
+    "media_id": "replay-coverage",
+    "kind": "chart",
+    "path": "/media/evidence/charts/replay-coverage.svg",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "offline_data_analysis",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#replay-coverage",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+    "derived_sha256": "38dd1d13f369649c11c254ae8879a2e1b619575f9b9d227bedada01b933c6754",
+    "claim_ids": [
+      "G211-MEDIA-REPLAY-COVERAGE"
+    ],
+    "width": 1821,
+    "height": 871,
+    "fallback": "/media/evidence/charts/replay-coverage.png",
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Recorded replay coverage and outcomes",
+      "caption": "50 registered episodes;48 replayed,2 without a grasp segment. Picked42/50,placed36/50,dropped0/50; outcome flags overlap and zero drops is not a safety result.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "table": {
+        "caption": "Recorded replay coverage and outcomes — source values",
+        "headers": [
+          "Metric",
+          "Count / registered50"
+        ],
+        "rows": [
+          [
+            "Registered",
+            50
+          ],
+          [
+            "Replayed",
+            48
+          ],
+          [
+            "No grasp",
+            2
+          ],
+          [
+            "Picked",
+            42
+          ],
+          [
+            "Placed",
+            36
+          ],
+          [
+            "Dropped",
+            0
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#replay-coverage"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "回放覆盖与结果",
+      "caption": "登记50条，48条完成回放、2条无夹持段。picked42/50、placed36/50、dropped0/50；结果标记可重叠，零掉落不代表安全率。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "table": {
+        "caption": "回放覆盖与结果 — 源数值",
+        "headers": [
+          "指标",
+          "计数 / 登记50条"
+        ],
+        "rows": [
+          [
+            "Registered",
+            50
+          ],
+          [
+            "Replayed",
+            48
+          ],
+          [
+            "No grasp",
+            2
+          ],
+          [
+            "Picked",
+            42
+          ],
+          [
+            "Placed",
+            36
+          ],
+          [
+            "Dropped",
+            0
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#replay-coverage"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Resized/compressed derivative; no new experiment.",
+    "session": "replay_1123_v2; offline source-result analysis",
+    "file_sha256": {
+      "/media/evidence/charts/replay-coverage.svg": "38dd1d13f369649c11c254ae8879a2e1b619575f9b9d227bedada01b933c6754",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/charts/replay-coverage.png": "e863a31a64fc0cd4427390739ab29757dad20bf208bc055b5ac5cf0cbbc3c2ff"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "38dd1d13f369649c11c254ae8879a2e1b619575f9b9d227bedada01b933c6754",
+      "bundle_sha256": "7f7b29ebb477cdb8335a7ef440770384ffa51acf23ac47acff527d4e5189db65"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "replay-coverage"
+  },
+  "success-failure-trajectories": {
+    "media_id": "success-failure-trajectories",
+    "kind": "chart",
+    "path": "/media/evidence/charts/success-failure-trajectories.svg",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "offline_data_analysis",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#success-failure-trajectories",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+    "derived_sha256": "c6e4b7d4443270fb392f4510b8bd43227a27fd383db7290b05360fc28622ec61",
+    "claim_ids": [
+      "G211-MEDIA-SUCCESS-FAILURE-TRAJECTORIES"
+    ],
+    "width": 1820,
+    "height": 871,
+    "fallback": "/media/evidence/charts/success-failure-trajectories.png",
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Recorded simulated box trajectories",
+      "caption": "Complete box XY/Z records for episodes 8 and0, not inferred end-effector paths. Presentation time30 fps; source physics used33 × 1 ms steps per frame. Unequal durations remain visible.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "table": {
+        "caption": "Recorded simulated box trajectories — source values",
+        "headers": [
+          "Episode",
+          "Frames",
+          "Presentation seconds",
+          "Outcome"
+        ],
+        "rows": [
+          [
+            8,
+            692,
+            "23.0667",
+            "placed"
+          ],
+          [
+            0,
+            970,
+            "32.3333",
+            "not placed"
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#success-failure-trajectories"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "已记录的仿真箱体轨迹",
+      "caption": "第8与第0条完整箱体XY/Z记录，不是推断的末端轨迹。展示时间按30fps，原仿真每帧33×1ms步；保留不同片长。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "table": {
+        "caption": "已记录的仿真箱体轨迹 — 源数值",
+        "headers": [
+          "Episode",
+          "帧数",
+          "展示秒数",
+          "结果"
+        ],
+        "rows": [
+          [
+            8,
+            692,
+            "23.0667",
+            "placed"
+          ],
+          [
+            0,
+            970,
+            "32.3333",
+            "not placed"
+          ]
+        ]
+      },
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#success-failure-trajectories"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Resized/compressed derivative; no new experiment.",
+    "session": "replay_1123_v2; offline source-result analysis",
+    "file_sha256": {
+      "/media/evidence/charts/success-failure-trajectories.svg": "c6e4b7d4443270fb392f4510b8bd43227a27fd383db7290b05360fc28622ec61",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/charts/success-failure-trajectories.png": "fb59145e245c0814b25de1790b0266d7a6e89bf7d0a84f8f430527e1793383e9"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "c6e4b7d4443270fb392f4510b8bd43227a27fd383db7290b05360fc28622ec61",
+      "bundle_sha256": "496ec0985b917aaf9e25b2d56cce474af0ad3a8aabe1d7632100027bc5adc13c"
+    },
+    "source_inputs": [
+      {
+        "alias": "stored-model-episode-0",
+        "sha256": "ae06d8b4c03bf97ec5ff82ab8304c2d8874620b50bca13cb82612ac0dd576fb6",
+        "field": "box_xyz,frame_index,fps"
+      },
+      {
+        "alias": "stored-model-episode-8",
+        "sha256": "965f1d900cfaaef6b5bf8d0521b2f91945f8041bb5b963dcfab833266469d7c5",
+        "field": "box_xyz,frame_index,fps"
+      },
+      {
+        "alias": "approved-model-trajectory-csv",
+        "sha256": "4484b32ee500b518f251bac0af191d22244b3a7c0d0934ddc17721e44b329b50"
+      }
+    ],
+    "source_page": "/evidence/sources",
+    "source_anchor": "success-failure-trajectories"
+  },
+  "after_lift": {
+    "media_id": "after_lift",
+    "kind": "photograph",
+    "path": "/media/evidence/laboratory/after_lift.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#after_lift",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "bdcb1c457305ed9325a5e17be0bd2da0d232a6a5706a4f870dcd77a845658314",
+    "derived_sha256": "2931f651397862fc4d9a3ab27e86149de94f17083cb18565d538239ef3ee35ec",
+    "claim_ids": [
+      "G211-MEDIA-AFTER_LIFT"
+    ],
+    "width": 180,
+    "height": 140,
+    "native_size": true,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Tray held above the receiving frame.",
+      "caption": "Historical lift still, initial supervised trial, 1 December 2026. Crop retains gripper,tray and target frame; people and unrelated table details removed. One observation, not repeatability or calibrated accuracy.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#after_lift"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "托盘抬起，目标框位于下方。",
+      "caption": "2026年12月1日首次监督试验的抬升静帧。裁剪保留夹爪、托盘与目标框，移除现场人员及无关桌面细节。仅展示单次观察，不代表重复性或标定精度。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#after_lift"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Task-region crop or existing historical annotation retained; people and unrelated paper details excluded; WebP encoding,metadata stripped.",
+    "session": "2026-12-01 initial supervised tray trial",
+    "file_sha256": {
+      "/media/evidence/laboratory/after_lift.webp": "2931f651397862fc4d9a3ab27e86149de94f17083cb18565d538239ef3ee35ec",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "2931f651397862fc4d9a3ab27e86149de94f17083cb18565d538239ef3ee35ec",
+      "bundle_sha256": "90b7124d54127e0fae72045cce6d8e2e7e73639e1f7e1915934a949dc3c0495b"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "after_lift"
+  },
+  "after_place": {
+    "media_id": "after_place",
+    "kind": "photograph",
+    "path": "/media/evidence/laboratory/after_place.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#after_place",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "64eb7e12f120b7ed47693441648800e6f32c4513cfe4aad9b88961f3dae15dae",
+    "derived_sha256": "ef25280613e607edd5f9a6a532d62cd071b638ba29cc855be287f8163f946b78",
+    "claim_ids": [
+      "G211-MEDIA-AFTER_PLACE"
+    ],
+    "width": 180,
+    "height": 140,
+    "native_size": true,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Tray and open gripper after the initial placement.",
+      "caption": "Historical placement still from the same initial trial. The source session records one placement and release; subsequent failed retries are separate evidence in the existing PiPER case.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#after_place"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "首次放置后的托盘与张开夹爪。",
+      "caption": "同一次首次试验的放置静帧。源会话记录了一次放置与松开；后续失败重试属于独立证据，保留在现有PiPER案例中。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#after_place"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Task-region crop or existing historical annotation retained; people and unrelated paper details excluded; WebP encoding,metadata stripped.",
+    "session": "2026-12-01 initial supervised tray trial",
+    "file_sha256": {
+      "/media/evidence/laboratory/after_place.webp": "ef25280613e607edd5f9a6a532d62cd071b638ba29cc855be287f8163f946b78",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "ef25280613e607edd5f9a6a532d62cd071b638ba29cc855be287f8163f946b78",
+      "bundle_sha256": "4f7fc05f27980f4970412758e29e8ff3d2fca227a89d946915e78f545885276a"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "after_place"
+  },
+  "after_place_overlay": {
+    "media_id": "after_place_overlay",
+    "kind": "photograph",
+    "path": "/media/evidence/laboratory/after_place_overlay.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#after_place_overlay",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "fbee1833396beba820aea74ca2c59dd39ba3ad2e7f408257665ec2ea0887be26",
+    "derived_sha256": "8be2595ea231cf48d107192255a4c626a3c209b7e2f104136b71498857bad239",
+    "claim_ids": [
+      "G211-MEDIA-AFTER_PLACE_OVERLAY"
+    ],
+    "width": 1100,
+    "height": 700,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "Historical projected outlines on the placement still.",
+      "caption": "Existing cropped annotation of the initial placement still. Colored outlines are historical image projections, not an independent measurement or a tolerance acceptance test.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#after_place_overlay"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "放置静帧上的历史投影轮廓。",
+      "caption": "首次放置静帧的既有局部标注。彩色轮廓属于历史图像投影，不是独立测量或装配公差验收。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#after_place_overlay"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Task-region crop or existing historical annotation retained; people and unrelated paper details excluded; WebP encoding,metadata stripped.",
+    "session": "2026-12-01 initial supervised tray trial",
+    "file_sha256": {
+      "/media/evidence/laboratory/after_place_overlay.webp": "8be2595ea231cf48d107192255a4c626a3c209b7e2f104136b71498857bad239",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "8be2595ea231cf48d107192255a4c626a3c209b7e2f104136b71498857bad239",
+      "bundle_sha256": "77f46e23e4f07c7641fdd9c14861208572972a8d0c9212c98d9167f2146a9a43"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "after_place_overlay"
+  },
+  "piper-ep001-left_wrist": {
+    "media_id": "piper-ep001-left_wrist",
+    "kind": "video",
+    "path": "/media/evidence/piper/piper-ep001-left_wrist.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-left_wrist",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "f60d9c0cfdc951a0778c383a4eef3f442639aa892f4c3771cbed56b6a2793059",
+    "derived_sha256": "d3e330875d8a73d50c20bc653a0998fcbd8980c7ab39a472694e703e34abb1d7",
+    "claim_ids": [
+      "G211-MEDIA-PIPER-EP001-LEFT_WRIST"
+    ],
+    "width": 640,
+    "height": 528,
+    "poster": "/media/evidence/piper/piper-ep001-left_wrist-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/piper/piper-ep001.en.vtt",
+      "zh": "/media/evidence/piper/piper-ep001.zh.vtt"
+    },
+    "en": {
+      "title": "Left-wrist camera · episode 001",
+      "table_label": "Show source data table",
+      "alt": "Left-wrist camera · episode 001 — historical hardware observation",
+      "caption": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#piper-ep001-left_wrist"
+    },
+    "zh": {
+      "title": "左腕相机 · 第001条",
+      "table_label": "展开源数据表",
+      "alt": "左腕相机 · 第001条 — 历史实机观察",
+      "caption": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-left_wrist"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Top-view upper70px background masked; task region retained.; H264/yuv420p/faststart; no audio; metadata stripped; original rate and complete episode retained.",
+    "session": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+    "file_sha256": {
+      "/media/evidence/piper/piper-ep001-left_wrist.mp4": "d3e330875d8a73d50c20bc653a0998fcbd8980c7ab39a472694e703e34abb1d7",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/piper/piper-ep001-left_wrist-poster.webp": "01aefc4ea37d03062e6bb5a6908f218d53a323e5a725059d8b8c93e646a4fc29",
+      "/media/evidence/piper/piper-ep001.en.vtt": "df6af589521f432028033eacb945b5166f386db145c34365a0280ea62193f728",
+      "/media/evidence/piper/piper-ep001.zh.vtt": "9f5b5a5843422484efad9c53f0f5b5bb8f01b761d04763f2923a9e82639c960b"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "d3e330875d8a73d50c20bc653a0998fcbd8980c7ab39a472694e703e34abb1d7",
+      "bundle_sha256": "6d12d89ed6b4a3e778e6eb58d9aa3174ab23f3c96f74389dbc87575ef2e7fe41"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "piper-ep001-left_wrist"
+  },
+  "piper-ep001-right_wrist": {
+    "media_id": "piper-ep001-right_wrist",
+    "kind": "video",
+    "path": "/media/evidence/piper/piper-ep001-right_wrist.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-right_wrist",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "b0978af9371dabe8fd3860b5e625bc975fc506ea80d38e28561808b15868d04d",
+    "derived_sha256": "d2823b764892128559172fc34c6966d9df559964d8d5f3bc5e9984d40ab9025c",
+    "claim_ids": [
+      "G211-MEDIA-PIPER-EP001-RIGHT_WRIST"
+    ],
+    "width": 640,
+    "height": 528,
+    "poster": "/media/evidence/piper/piper-ep001-right_wrist-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/piper/piper-ep001.en.vtt",
+      "zh": "/media/evidence/piper/piper-ep001.zh.vtt"
+    },
+    "en": {
+      "title": "Right-wrist camera · episode 001",
+      "table_label": "Show source data table",
+      "alt": "Right-wrist camera · episode 001 — historical hardware observation",
+      "caption": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#piper-ep001-right_wrist"
+    },
+    "zh": {
+      "title": "右腕相机 · 第001条",
+      "table_label": "展开源数据表",
+      "alt": "右腕相机 · 第001条 — 历史实机观察",
+      "caption": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-right_wrist"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Top-view upper70px background masked; task region retained.; H264/yuv420p/faststart; no audio; metadata stripped; original rate and complete episode retained.",
+    "session": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+    "file_sha256": {
+      "/media/evidence/piper/piper-ep001-right_wrist.mp4": "d2823b764892128559172fc34c6966d9df559964d8d5f3bc5e9984d40ab9025c",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/piper/piper-ep001-right_wrist-poster.webp": "900fcd9af794365005f013e484fc44e02f053c192ea56e72d974c2324f973e3a",
+      "/media/evidence/piper/piper-ep001.en.vtt": "df6af589521f432028033eacb945b5166f386db145c34365a0280ea62193f728",
+      "/media/evidence/piper/piper-ep001.zh.vtt": "9f5b5a5843422484efad9c53f0f5b5bb8f01b761d04763f2923a9e82639c960b"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "d2823b764892128559172fc34c6966d9df559964d8d5f3bc5e9984d40ab9025c",
+      "bundle_sha256": "40859838824b81e3f38d57c5bc47cba66294237032a8e5458b789f5fdac19b30"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "piper-ep001-right_wrist"
+  },
+  "piper-ep001-top": {
+    "media_id": "piper-ep001-top",
+    "kind": "video",
+    "path": "/media/evidence/piper/piper-ep001-top.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-top",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "906ade1d11fc01e4c0816406c7507fc676be073f721f49e7391509450ae26fdc",
+    "derived_sha256": "1309d2c442b489dd9e45bac65a2487578c51a1eba3748d61192ef2efb244de48",
+    "claim_ids": [
+      "G211-MEDIA-PIPER-EP001-TOP"
+    ],
+    "width": 640,
+    "height": 528,
+    "poster": "/media/evidence/piper/piper-ep001-top-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/piper/piper-ep001.en.vtt",
+      "zh": "/media/evidence/piper/piper-ep001.zh.vtt"
+    },
+    "en": {
+      "title": "Top camera · episode 001",
+      "table_label": "Show source data table",
+      "alt": "Top camera · episode 001 — historical hardware observation",
+      "caption": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#piper-ep001-top"
+    },
+    "zh": {
+      "title": "顶视角 · 第001条",
+      "table_label": "展开源数据表",
+      "alt": "顶视角 · 第001条 — 历史实机观察",
+      "caption": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-top"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Top-view upper70px background masked; task region retained.; H264/yuv420p/faststart; no audio; metadata stripped; original rate and complete episode retained.",
+    "session": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+    "file_sha256": {
+      "/media/evidence/piper/piper-ep001-top.mp4": "1309d2c442b489dd9e45bac65a2487578c51a1eba3748d61192ef2efb244de48",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/piper/piper-ep001-top-poster.webp": "d34ee832285c04e9d70ee737153c6d4f7105777200d798d0270a7e90873e484f",
+      "/media/evidence/piper/piper-ep001.en.vtt": "df6af589521f432028033eacb945b5166f386db145c34365a0280ea62193f728",
+      "/media/evidence/piper/piper-ep001.zh.vtt": "9f5b5a5843422484efad9c53f0f5b5bb8f01b761d04763f2923a9e82639c960b"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "1309d2c442b489dd9e45bac65a2487578c51a1eba3748d61192ef2efb244de48",
+      "bundle_sha256": "7ca4cdf56934e23a0072a3d76e4b00a86be23824fcea7c2000ecbc3f722e33e7"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "piper-ep001-top"
+  },
+  "mujoco-ep00-not-placed": {
+    "media_id": "mujoco-ep00-not-placed",
+    "kind": "video",
+    "path": "/media/evidence/replay/mujoco-ep00-not-placed.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "simulation_replay",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep00-not-placed",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "9bb66a4c161d87293c0c6aa79b93f74c04e3a5701713b1ec2b3755f38a106252",
+    "derived_sha256": "45c0ebda5fb2c6572a4b5c4ce92f11e0114bc7d84ef9a9f66c1c4f42844fe56b",
+    "claim_ids": [
+      "G211-MEDIA-MUJOCO-EP00-NOT-PLACED"
+    ],
+    "width": 1280,
+    "height": 552,
+    "poster": "/media/evidence/replay/mujoco-ep00-not-placed-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/replay/mujoco-ep00-not-placed.en.vtt",
+      "zh": "/media/evidence/replay/mujoco-ep00-not-placed.zh.vtt"
+    },
+    "en": {
+      "title": "Episode 0 · not placed",
+      "table_label": "Show source data table",
+      "alt": "Episode 0 · not placed — recorded simulation replay",
+      "caption": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. Placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#mujoco-ep00-not-placed"
+    },
+    "zh": {
+      "title": "第0条 · 未placed",
+      "table_label": "展开源数据表",
+      "alt": "第0条 · 未placed — 历史仿真回放",
+      "caption": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep00-not-placed"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. H264/yuv420p/faststart,noaudio/metadata; fulltwo-viewindependentfilms; optionalcomparisoncropsonevieweach,holdsfinalsuccessframe278frames with ENDlabel; 30fpspresentation vs33msoriginalphysics.",
+    "session": "replay_1123_v2; stored-qpos playback; episodes8/0",
+    "file_sha256": {
+      "/media/evidence/replay/mujoco-ep00-not-placed.mp4": "45c0ebda5fb2c6572a4b5c4ce92f11e0114bc7d84ef9a9f66c1c4f42844fe56b",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/replay/mujoco-ep00-not-placed-poster.webp": "e938b545ff06607d52786b5606fde815ef3f708dad40a84485cef86520790084",
+      "/media/evidence/replay/mujoco-ep00-not-placed.en.vtt": "c961042850b714cf2717885a41f61d5a2e6282fdbd0de4d062f1c95975ca5450",
+      "/media/evidence/replay/mujoco-ep00-not-placed.zh.vtt": "c26bf279c0c4de001166084173e008804a9785cbf6a844c4d2b6f974741caaac"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "45c0ebda5fb2c6572a4b5c4ce92f11e0114bc7d84ef9a9f66c1c4f42844fe56b",
+      "bundle_sha256": "b2139a5455ef9e5090d70ccbc4b0cb6017a665f715571d70b7a690cedc43c619"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "mujoco-ep00-not-placed"
+  },
+  "mujoco-ep08-placed": {
+    "media_id": "mujoco-ep08-placed",
+    "kind": "video",
+    "path": "/media/evidence/replay/mujoco-ep08-placed.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "simulation_replay",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep08-placed",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "8dd5bbb55b17d9346781ebe74faf12a5ac91d52cf89a4ee0b510b9f3d9bad497",
+    "derived_sha256": "4a7b9c7cfa21fed7d4f2d27d78407c88b13c578bfb2d71c0606502f6c835ad68",
+    "claim_ids": [
+      "G211-MEDIA-MUJOCO-EP08-PLACED"
+    ],
+    "width": 1280,
+    "height": 552,
+    "poster": "/media/evidence/replay/mujoco-ep08-placed-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/replay/mujoco-ep08-placed.en.vtt",
+      "zh": "/media/evidence/replay/mujoco-ep08-placed.zh.vtt"
+    },
+    "en": {
+      "title": "Episode 8 · placed",
+      "table_label": "Show source data table",
+      "alt": "Episode 8 · placed — recorded simulation replay",
+      "caption": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. Placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#mujoco-ep08-placed"
+    },
+    "zh": {
+      "title": "第8条 · placed",
+      "table_label": "展开源数据表",
+      "alt": "第8条 · placed — 历史仿真回放",
+      "caption": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep08-placed"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. H264/yuv420p/faststart,noaudio/metadata; fulltwo-viewindependentfilms; optionalcomparisoncropsonevieweach,holdsfinalsuccessframe278frames with ENDlabel; 30fpspresentation vs33msoriginalphysics.",
+    "session": "replay_1123_v2; stored-qpos playback; episodes8/0",
+    "file_sha256": {
+      "/media/evidence/replay/mujoco-ep08-placed.mp4": "4a7b9c7cfa21fed7d4f2d27d78407c88b13c578bfb2d71c0606502f6c835ad68",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/replay/mujoco-ep08-placed-poster.webp": "365a48a26ed494291775fcbc84d53355405ee49e810710deda968dd61e5422b0",
+      "/media/evidence/replay/mujoco-ep08-placed.en.vtt": "40afb29e1afc2ba037df9ac57c64c3a177927773c31225789501346fb7496d46",
+      "/media/evidence/replay/mujoco-ep08-placed.zh.vtt": "b3b11de18576189b1187c6bfda507f1aa7e2befe34bf42d5ca8d92d9f89a24f4"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "4a7b9c7cfa21fed7d4f2d27d78407c88b13c578bfb2d71c0606502f6c835ad68",
+      "bundle_sha256": "af6bc0664fca5d8dfe922f3a0e5cf7bbcc319ece1e7c30bd692b46210df2e3b1"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "mujoco-ep08-placed"
+  },
+  "mujoco-success-failure-review": {
+    "media_id": "mujoco-success-failure-review",
+    "kind": "video",
+    "path": "/media/evidence/replay/mujoco-success-failure-review.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "simulation_replay",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-success-failure-review",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "feba1d3a8c758f1dc19daeb1c699ad832573b59125d8e211ffecb29e40d337fe",
+    "derived_sha256": "00661643e5071863482c1ad1f202ffc4d9306db65866707f7665ba872f892f9c",
+    "claim_ids": [
+      "G211-MEDIA-MUJOCO-SUCCESS-FAILURE-REVIEW"
+    ],
+    "width": 1280,
+    "height": 558,
+    "poster": "/media/evidence/replay/mujoco-success-failure-review-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/replay/mujoco-success-failure-review.en.vtt",
+      "zh": "/media/evidence/replay/mujoco-success-failure-review.zh.vtt"
+    },
+    "en": {
+      "title": "Unequal-duration replay comparison",
+      "table_label": "Show source data table",
+      "alt": "Unequal-duration replay comparison — recorded simulation replay",
+      "caption": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. Placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#mujoco-success-failure-review"
+    },
+    "zh": {
+      "title": "不同片长的回放对照",
+      "table_label": "展开源数据表",
+      "alt": "不同片长的回放对照 — 历史仿真回放",
+      "caption": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-success-failure-review"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. H264/yuv420p/faststart,noaudio/metadata; fulltwo-viewindependentfilms; optionalcomparisoncropsonevieweach,holdsfinalsuccessframe278frames with ENDlabel; 30fpspresentation vs33msoriginalphysics.",
+    "session": "replay_1123_v2; stored-qpos playback; episodes8/0",
+    "file_sha256": {
+      "/media/evidence/replay/mujoco-success-failure-review.mp4": "00661643e5071863482c1ad1f202ffc4d9306db65866707f7665ba872f892f9c",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/replay/mujoco-success-failure-review-poster.webp": "ad05199759deecf1e0ee00b275943f6d01e15b5f7bdbb04137fdc2cd700e5883",
+      "/media/evidence/replay/mujoco-success-failure-review.en.vtt": "6242c8d076c6ae16acdbd3b036c70eee795d2eeba53a1106352524f57f852e48",
+      "/media/evidence/replay/mujoco-success-failure-review.zh.vtt": "cf1fc351d7e8e7bd883ef220ec409aa72e3440334cd960ef4720d137765947a2"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "00661643e5071863482c1ad1f202ffc4d9306db65866707f7665ba872f892f9c",
+      "bundle_sha256": "b78e3870c6c0004d1974d95613514afe4835bd17a28b4d1cf8d3c840125e6c24"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "mujoco-success-failure-review"
+  },
+  "retail-0811-ep001-front": {
+    "media_id": "retail-0811-ep001-front",
+    "kind": "video",
+    "path": "/media/evidence/retail/retail-0811-ep001-front.mp4",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "hardware_observation",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#retail-0811-ep001-front",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "b8e755f00e89794e3bccdc88b9d2e5b2d0c4dbd6e1a39637ecf949ea04e99074",
+    "derived_sha256": "5eaec3708fc94e8946ba30c52a06ab5792dc416da1ccbe2798f3f35f00b92a6f",
+    "claim_ids": [
+      "G211-MEDIA-RETAIL-0811-EP001-FRONT"
+    ],
+    "width": 640,
+    "height": 528,
+    "poster": "/media/evidence/retail/retail-0811-ep001-poster.webp",
+    "tracks": {
+      "en": "/media/evidence/retail/retail-0811-ep001.en.vtt",
+      "zh": "/media/evidence/retail/retail-0811-ep001.zh.vtt"
+    },
+    "en": {
+      "title": "Retail collection · front camera",
+      "table_label": "Show source data table",
+      "alt": "Retail collection · front camera — historical hardware observation",
+      "caption": "Historical hardware collection, 11 August 2026 batch, episode 001. Complete front-camera episode at recorded rate: 512 frames, 25 fps, 20.48 seconds. Collection evidence for one bottle task; batch usability is a conversion-quality assessment, not a success rate or generalization result.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "transcript": "Historical hardware collection, 11 August 2026 batch, episode 001. Complete front-camera episode at recorded rate: 512 frames, 25 fps, 20.48 seconds. Collection evidence for one bottle task; batch usability is a conversion-quality assessment, not a success rate or generalization result.",
+      "transcript_label": "Text description",
+      "download_label": "Open video",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#retail-0811-ep001-front"
+    },
+    "zh": {
+      "title": "商超采集 · 前视角",
+      "table_label": "展开源数据表",
+      "alt": "商超采集 · 前视角 — 历史实机观察",
+      "caption": "2026年8月11日批次的历史实机采集，第001条episode。前视角完整片段，512帧、25fps、20.48秒，保留原时间尺度。展示单一瓶装商品任务的采集过程；数据可用性属于转换质量判断，不代表任务成功率或泛化能力。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "transcript": "2026年8月11日批次的历史实机采集，第001条episode。前视角完整片段，512帧、25fps、20.48秒，保留原时间尺度。展示单一瓶装商品任务的采集过程；数据可用性属于转换质量判断，不代表任务成功率或泛化能力。",
+      "transcript_label": "文字说明",
+      "download_label": "打开视频",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#retail-0811-ep001-front"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Offline rendering/encoding only. Resized/compressed derivative; no new experiment.",
+    "session": "2026-08-11 collection /episode001 /512frames /25fps",
+    "file_sha256": {
+      "/media/evidence/retail/retail-0811-ep001-front.mp4": "5eaec3708fc94e8946ba30c52a06ab5792dc416da1ccbe2798f3f35f00b92a6f",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/retail/retail-0811-ep001-poster.webp": "dcd4c0b5f025d6d57791fb99d78acf8942653ce89c4fda081d7cebe776168dd4",
+      "/media/evidence/retail/retail-0811-ep001.en.vtt": "cdd5af810422e3a783246dd7cc7b747683bc2e6150bf1d1ee834378f4860a72d",
+      "/media/evidence/retail/retail-0811-ep001.zh.vtt": "595a28cbabb5bb2cd4a894949dc818f146e1c499bd25c6c53aa418631c4a5a52"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "5eaec3708fc94e8946ba30c52a06ab5792dc416da1ccbe2798f3f35f00b92a6f",
+      "bundle_sha256": "eb91ee46d443ddf65b19f6fe88d7f1ce47e38a55f9f1c4efdf737a214ac41f65"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "retail-0811-ep001-front"
+  },
+  "studio-capture": {
+    "media_id": "studio-capture",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-capture.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-capture",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "bb255d68538716ecf6ebd583ff6b6de2d4230e6d7e2eebdbf8c2ae89ccd52fce",
+    "derived_sha256": "8306bd9879e6855854cb013c0cacffe6a2347392c754f168c295aab8f115a13d",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-CAPTURE"
+    ],
+    "width": 1440,
+    "height": 942,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio capture interface with visible Mock state.",
+      "caption": "PiPER archive workspace while the runtime remains bound to ArmPi simulation. Capture is unavailable; machine/profile/configuration details are hidden without removing the unavailable state.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-capture"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio capture界面，保留可见Mock状态。",
+      "caption": "运行时仍绑定ArmPi模拟时的PiPER档案工作区。采集不可用；遮挡机器、档案与配置细节，保留不可用状态。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-capture"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing Playwright Chromium capture; source production build",
+    "file_sha256": {
+      "/media/evidence/studio/studio-capture.webp": "8306bd9879e6855854cb013c0cacffe6a2347392c754f168c295aab8f115a13d",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "8306bd9879e6855854cb013c0cacffe6a2347392c754f168c295aab8f115a13d",
+      "bundle_sha256": "e6cf57d08e2603f46789823d0cda7f01f5e5cfb7d2c36a818354e0ad727bdbc6"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-capture"
+  },
+  "studio-control": {
+    "media_id": "studio-control",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-control.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-control",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "e1cfea89713b7c741c4ea20d253476d3e88c3a21861db9b1bb31c92dd1e9185f",
+    "derived_sha256": "13538e3467ca39b35ab09e4807c28a041d43b3b9015643599ce6e253b25cf12b",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-CONTROL"
+    ],
+    "width": 1440,
+    "height": 942,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio control interface with visible Mock state.",
+      "caption": "Joint-control interface with Mock feedback and no control authority. The screenshot demonstrates interface structure, not robot motion or field acceptance.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-control"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio control界面，保留可见Mock状态。",
+      "caption": "Mock反馈且无控制权的关节控制界面。只展示界面结构，不证明机器人运动或现场验收。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-control"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing Playwright Chromium capture; source production build",
+    "file_sha256": {
+      "/media/evidence/studio/studio-control.webp": "13538e3467ca39b35ab09e4807c28a041d43b3b9015643599ce6e253b25cf12b",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "13538e3467ca39b35ab09e4807c28a041d43b3b9015643599ce6e253b25cf12b",
+      "bundle_sha256": "6d746e44d9dca68863771e509cb9a9a125ff6782fd40211172b33eac693fb148"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-control"
+  },
+  "studio-devices": {
+    "media_id": "studio-devices",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-devices.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-devices",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "e6e018228607d28dde16eb80dbe08569d35005089d2b907ec6e427c6ffcecdb3",
+    "derived_sha256": "1758b74face5e6f2e7145db074ae551dca9727f5f883d419aef0726af4f7a0c6",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-DEVICES"
+    ],
+    "width": 1440,
+    "height": 942,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio devices interface with visible Mock state.",
+      "caption": "Device catalog and connection topology with synthetic examples. Instance identifiers and endpoint are hidden; unknown and unverified states remain visible.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-devices"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio devices界面，保留可见Mock状态。",
+      "caption": "合成示例下的设备目录与连接拓扑。遮挡实例标识和端点，保留未知与待核验状态。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-devices"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing Playwright Chromium capture; source production build",
+    "file_sha256": {
+      "/media/evidence/studio/studio-devices.webp": "1758b74face5e6f2e7145db074ae551dca9727f5f883d419aef0726af4f7a0c6",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "1758b74face5e6f2e7145db074ae551dca9727f5f883d419aef0726af4f7a0c6",
+      "bundle_sha256": "dc52e208a7da8f67418433e31969cde411dfe8a759f151a945d2f10a2d958919"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-devices"
+  },
+  "studio-diagnostics": {
+    "media_id": "studio-diagnostics",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-diagnostics.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-diagnostics",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "0eb2b8e881769cddb4957d6c2757bf7e2c778fdfb3d780c5916160b75332ad37",
+    "derived_sha256": "0be9b689d0c6fd8b330ead055451f169e84baacdb3e35ad203898f00d6b1f11b",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-DIAGNOSTICS"
+    ],
+    "width": 1440,
+    "height": 942,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio diagnostics interface with visible Mock state.",
+      "caption": "Diagnostics and operator-session interface in Mock mode. Configuration details are hidden; unavailable gateway and non-execution state are preserved.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-diagnostics"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio diagnostics界面，保留可见Mock状态。",
+      "caption": "Mock模式下的诊断与操作会话界面。遮挡配置细节，保留网关未配置及非执行状态。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-diagnostics"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing Playwright Chromium capture; source production build",
+    "file_sha256": {
+      "/media/evidence/studio/studio-diagnostics.webp": "0be9b689d0c6fd8b330ead055451f169e84baacdb3e35ad203898f00d6b1f11b",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "0be9b689d0c6fd8b330ead055451f169e84baacdb3e35ad203898f00d6b1f11b",
+      "bundle_sha256": "dbf9ce1141be5a3a9d4adf7c2b6907eab0a0401b8bfa1dfdf74e1a9e5e87df03"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-diagnostics"
+  },
+  "studio-overview": {
+    "media_id": "studio-overview",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-overview.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-overview",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "bec8339b3eacae02a3d741117ccb8e47aa29092d9292324050d5075bfae683fe",
+    "derived_sha256": "682ddb522160041b0adc66ccaaf805a805e005f1f70bb6e3b1287a9fda21be6f",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-OVERVIEW"
+    ],
+    "width": 1440,
+    "height": 942,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio overview interface with visible Mock state.",
+      "caption": "Overview of an isolated Mock software runtime. Device identifier and camera topics are hidden; simulation, no control authority and mock camera labels remain visible.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-overview"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio overview界面，保留可见Mock状态。",
+      "caption": "隔离Mock软件运行的总览。遮挡设备标识与相机话题；保留模拟、无控制权及Mock相机标签。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-overview"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing Playwright Chromium capture; source production build",
+    "file_sha256": {
+      "/media/evidence/studio/studio-overview.webp": "682ddb522160041b0adc66ccaaf805a805e005f1f70bb6e3b1287a9fda21be6f",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "682ddb522160041b0adc66ccaaf805a805e005f1f70bb6e3b1287a9fda21be6f",
+      "bundle_sha256": "8911cc233bb8f99a04fcffce1505e51629fa2c192aa7c0fcf5fe9f29f9ebdf22"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-overview"
+  },
+  "studio-trajectory": {
+    "media_id": "studio-trajectory",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-trajectory.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "mock_ui",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-trajectory",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-08",
+    "original_sha256": "7d46ac62c509fdf17b7708970d15a3d60578649970e69974d31acdbc55a4a300",
+    "derived_sha256": "e1e33cc2f23d5f93fb05df4ea0925d2cc87a33886060baefc2ee2eb5fefb7ef6",
+    "claim_ids": [
+      "G211-MEDIA-STUDIO-TRAJECTORY"
+    ],
+    "width": 1240,
+    "height": 882,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "JCHENG Studio trajectory interface with visible Mock state.",
+      "caption": "Actual srp.8 native screenshot: trajectory inspector using synthetic example data. Identifier hidden; simulation truth and radian units retained. These UI values are not research results.",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-trajectory"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "JCHENG Studio trajectory界面，保留可见Mock状态。",
+      "caption": "真实srp.8原生窗口截图：轨迹检查器使用合成示例数据。遮挡标识，保留模拟真值与弧度单位；界面数值不作为研究结果。",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-trajectory"
+    },
+    "date_role": "web rendition prepared; source date stated separately when verified",
+    "approved_scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+    "processing": "Opaque labelled redactions only; no status reconstruction; full interface frame retained, footer added; WebP compression and metadata removal.",
+    "session": "Existing GTK WebKit capture; srp.8",
+    "file_sha256": {
+      "/media/evidence/studio/studio-trajectory.webp": "e1e33cc2f23d5f93fb05df4ea0925d2cc87a33886060baefc2ee2eb5fefb7ef6",
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02"
+    },
+    "approval": {
+      "reference": "owner-all-reviewed-media-authorization-20261208",
+      "date": "2026-12-08",
+      "scope": "Reviewed derivative and paired captions; public website display and GitHub hosting authorized by owner.",
+      "asset_sha256": "e1e33cc2f23d5f93fb05df4ea0925d2cc87a33886060baefc2ee2eb5fefb7ef6",
+      "bundle_sha256": "ddb8bcd492ae63ce3fe00ef2241dc28d2d0a0a1eb315a6ca19840a6247be3b63"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-trajectory"
   }
 }

@@ -1,5 +1,7 @@
 # G2.1.1 delivery scope
 
+> PR #8 implementation snapshot. The owner-authorized media release and its current verification are documented in [publication-report.md](publication-report.md).
+
 The existing academic portfolio now has reusable native-video, scientific-figure and screenshot-gallery support, with version-bound publication checks and real browser fixtures. The implementation preserves existing content and routes. It does not add unapproved research media to the public site.
 
 Actual candidate media processing and a bilingual integrated review website were completed outside Git. Exact source locators, source/derivative SHA256, transformations, mode distinctions, captions, statistical definitions and rights decisions are retained in the private review package. Access credentials and raw source files are excluded from this repository.

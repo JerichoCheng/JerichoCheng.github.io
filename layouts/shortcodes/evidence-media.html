@@ -3,6 +3,12 @@
 {{ if not $m }}{{ errorf "Unknown approved media %q" $id }}{{ end }}
 {{ $text := index $m .Page.Language.Lang }}
 {{ if not $text }}{{ errorf "Media %s missing locale %s" $id .Page.Language.Lang }}{{ end }}
+{{ $source := $text.source_url | default $m.source_url }}
+{{ with $m.source_page }}
+{{ $page := $.Page.Site.GetPage . }}
+{{ if not $page }}{{ errorf "Media %s missing source page %s" $id . }}{{ end }}
+{{ $source = printf "%s#%s" $page.RelPermalink $m.source_anchor }}
+{{ end }}
 <figure class="evidence-media{{ if $m.native_size }} evidence-media--native{{ end }}" data-media-id="{{ $id }}">
 {{ with $text.title }}<p class="evidence-media-title"><strong>{{ . }}</strong></p>{{ end }}
 {{ if eq $m.kind "video" }}
@@ -19,7 +25,7 @@
 {{ end }}
 {{ if in (slice "chart" "screenshot") $m.kind }}<span class="evidence-media-open">{{ $text.full_size_label }}</span></a>{{ end }}
 {{ end }}
-<figcaption>{{ $text.caption }} <a href="{{ $m.source_url }}">{{ $text.source_label }}</a> · <a href="{{ $m.license_url | relURL }}">{{ $m.license_label | default "MIT" }}</a></figcaption>
+<figcaption>{{ $text.caption }} <a href="{{ $source }}">{{ $text.source_label }}</a> · <a href="{{ $m.license_url | relURL }}">{{ $m.license_label | default "MIT" }}</a></figcaption>
 {{ with $text.transcript }}<details><summary>{{ $text.transcript_label }}</summary><p>{{ . }}</p></details>{{ end }}
 {{ with $text.table }}<details><summary>{{ $text.table_label | default .caption }}</summary><div class="evidence-media-table" tabindex="0" role="region" aria-label="{{ .caption }}"><table><caption>{{ .caption }}</caption><thead><tr>{{ range .headers }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead><tbody>{{ range .rows }}<tr>{{ range $i, $cell := . }}{{ if eq $i 0 }}<th scope="row">{{ $cell }}</th>{{ else }}<td>{{ $cell }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody></table></div></details>{{ end }}
 </figure>

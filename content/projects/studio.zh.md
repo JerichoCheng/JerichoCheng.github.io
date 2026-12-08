@@ -29,6 +29,12 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
+- G211-MEDIA-STUDIO-OVERVIEW
+- G211-MEDIA-STUDIO-DEVICES
+- G211-MEDIA-STUDIO-CONTROL
+- G211-MEDIA-STUDIO-CAPTURE
+- G211-MEDIA-STUDIO-TRAJECTORY
+- G211-MEDIA-STUDIO-DIAGNOSTICS
 public_evidence:
 - title: 操作台源码与状态
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
@@ -72,6 +78,9 @@ related:
 ## 概览 {#overview}
 JCHENG Studio 将设备工作区、操作会话与诊断资料组织在一个操作台中。操作意图经 System 网关提交，执行由 System 负责。最新功能可在本地读取 KIC（运动学一致性）诊断文件，无需已配置的网关。
 
+## 软件界面 {#software}
+{{< evidence-media "studio-overview" >}}
+
 ## 问题与动机 {#problem}
 操作者需要分清运动请求、测量状态和会话上下文。切换设备或回放时，旧指令与过期诊断不应看起来仍然有效。Studio 围绕设备工作区组织这些信息，而非堆叠互不相连的工具。
 
@@ -102,6 +111,15 @@ JCHENG Studio 将设备工作区、操作会话与诊断资料组织在一个操
 
 历史单步使用其报告指定的软件和契约版本，不能证明当前轨迹构造器通过 schema，也不能证明操作任务成功。
 
+## 工作流界面
+{{< evidence-gallery >}}
+{{< evidence-media "studio-devices" >}}
+{{< evidence-media "studio-control" >}}
+{{< evidence-media "studio-capture" >}}
+{{< evidence-media "studio-trajectory" >}}
+{{< evidence-media "studio-diagnostics" >}}
+{{< /evidence-gallery >}}
+
 ## 失败案例与局限 {#limitations}
 {{< evidence-table "证据表 2" >}}
 
@@ -113,7 +131,7 @@ JCHENG Studio 将设备工作区、操作会话与诊断资料组织在一个操
 
 {{< /evidence-table >}}
 
-本页不声明当前生产回放已可用。历史单步未测试停止时延、夹爪行为、任务成功或重复运行。已有公开源码标签，但这里不提供未获核准的二进制下载或真实界面截图。
+本页不声明当前生产回放已可用。历史单步未测试停止时延、夹爪行为、任务成功或重复运行。已有公开源码标签。本页的Mock截图与历史验证分别说明；不提供获批二进制下载。
 
 ## 下一步 {#next-steps}
 按标准 schema 解决命令结构决策，再重跑完整适配/mock 链路，随后才能进入另行授权的实机评估。诊断示例只使用获准且脱敏的文件，并明确模型与实物范围。

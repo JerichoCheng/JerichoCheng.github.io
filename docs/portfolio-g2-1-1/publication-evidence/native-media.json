@@ -1,0 +1,595 @@
+{
+  "browser": "159.0.8154.6",
+  "routes": [
+    {
+      "route": "/evidence/piper-recordings/",
+      "preInteractionMp4Requests": 0,
+      "videos": 3
+    },
+    {
+      "route": "/en/evidence/piper-recordings/",
+      "preInteractionMp4Requests": 0,
+      "videos": 3
+    },
+    {
+      "route": "/evidence/recorded-replay/",
+      "preInteractionMp4Requests": 0,
+      "videos": 3
+    },
+    {
+      "route": "/en/evidence/recorded-replay/",
+      "preInteractionMp4Requests": 0,
+      "videos": 3
+    },
+    {
+      "route": "/datasets/",
+      "preInteractionMp4Requests": 0,
+      "videos": 1
+    },
+    {
+      "route": "/en/datasets/",
+      "preInteractionMp4Requests": 0,
+      "videos": 1
+    }
+  ],
+  "videos": [
+    {
+      "route": "/evidence/piper-recordings/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/evidence/piper-recordings/",
+      "index": 1,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/evidence/piper-recordings/",
+      "index": 2,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/piper-recordings/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/piper-recordings/",
+      "index": 1,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/piper-recordings/",
+      "index": 2,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 26.166667,
+      "currentTime": 15.7,
+      "target": 15.7000002,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/evidence/recorded-replay/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 23.066667,
+      "currentTime": 13.84,
+      "target": 13.840000199999999,
+      "videoWidth": 1280,
+      "videoHeight": 552,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/evidence/recorded-replay/",
+      "index": 1,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 32.333333,
+      "currentTime": 19.399999,
+      "target": 19.3999998,
+      "videoWidth": 1280,
+      "videoHeight": 552,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/evidence/recorded-replay/",
+      "index": 2,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 32.333333,
+      "currentTime": 19.399999,
+      "target": 19.3999998,
+      "videoWidth": 1280,
+      "videoHeight": 558,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/recorded-replay/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 23.066667,
+      "currentTime": 13.84,
+      "target": 13.840000199999999,
+      "videoWidth": 1280,
+      "videoHeight": 552,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/recorded-replay/",
+      "index": 1,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 32.333333,
+      "currentTime": 19.399999,
+      "target": 19.3999998,
+      "videoWidth": 1280,
+      "videoHeight": 552,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/evidence/recorded-replay/",
+      "index": 2,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 32.333333,
+      "currentTime": 19.399999,
+      "target": 19.3999998,
+      "videoWidth": 1280,
+      "videoHeight": 558,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/datasets/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 20.48,
+      "currentTime": 12.288,
+      "target": 12.288,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/datasets/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 20.48,
+      "currentTime": 12.288,
+      "target": 12.288,
+      "videoWidth": 640,
+      "videoHeight": 528,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 3
+        },
+        {
+          "language": "zh",
+          "cues": 3
+        }
+      ],
+      "keyboardPlayPause": true
+    }
+  ],
+  "noJavaScript": [
+    {
+      "route": "/evidence/piper-recordings/",
+      "readableFigures": 3
+    },
+    {
+      "route": "/en/evidence/piper-recordings/",
+      "readableFigures": 3
+    },
+    {
+      "route": "/evidence/recorded-replay/",
+      "readableFigures": 7
+    },
+    {
+      "route": "/en/evidence/recorded-replay/",
+      "readableFigures": 7
+    },
+    {
+      "route": "/datasets/",
+      "readableFigures": 1
+    },
+    {
+      "route": "/en/datasets/",
+      "readableFigures": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Media evidence maintenance
 
-This change extends the existing Hugo/PaperMod evidence system. Production content remains the inherited approved content. New research candidates require a separate publication decision before entering this repository.
+This change extends the existing Hugo/PaperMod evidence system. The owner-authorized release adds the reviewed derivatives to production content. Further research candidates require their own publication decision before entering this repository.
 
 ## Add a reviewed asset
 
@@ -12,7 +12,7 @@ This change extends the existing Hugo/PaperMod evidence system. Production conte
 
 New records use `permission_status: PUBLIC_APPROVED` and one mode from the validator's documented enum. Required common fields retain the existing `media_id`, `path`, dimensions, source URL/hash, rights, license, date, processing, approved scope and EN/ZH alt/caption/source label. Every record requires at least one claim reference. Empty, unknown and unapproved indirect references are rejected by the source gate and the existing approved-claim register.
 
-Videos add a poster, EN/ZH VTT tracks, a transcript and descriptive control labels. Charts add SVG, PNG fallback and a localized table (`caption`, `headers`, `rows`). Screenshots/charts have a visible full-size action with a subject-specific accessible name. Optional `native_size` preserves small historical crops at their original size without shrinking the caption column. `evidence-gallery` groups supporting figures responsively.
+Videos add a poster, EN/ZH VTT tracks, a transcript and descriptive control labels. Charts add SVG, PNG fallback and a localized table (`caption`, `headers`, `rows`). Screenshots/charts have a visible full-size action with a subject-specific accessible name. For bilingual internal sources, set `source_page` and `source_anchor`; the shortcode resolves the page through the current language and preview origin. Optional `native_size` preserves small historical crops at their original size without shrinking the caption column. `evidence-gallery` groups supporting figures responsively.
 
 Every new record includes `file_sha256` for the main asset, license and all companions. `approval` includes `reference`, `date`, `scope`, `asset_sha256` and `bundle_sha256`. The bundle digest is SHA256 of UTF-8 JSON of the entire record except `approval` and `permission_status`, sorted by key, compact separators, Unicode preserved. `scripts/check-media.py` exposes `bundle_digest()` to calculate it. A calculated digest is a version identifier; it does not grant permission. Record the actual approval reference before using the approved state.
 
@@ -53,3 +53,7 @@ Private review builds and their screenshots, source indexes, raw logs and approv
 ## Rollback
 
 Revert the feature commit through a normal reviewable PR. Existing content, routes, portrait, search, theme, CV and historical articles are preserved. No Pages setting, production deployment authority or robot repository is changed by this work.
+
+## Scientific figure inputs
+
+The owner-authorized, sanitized aggregates and stored model coordinates are in `research/`. `python3 scripts/check-research-data.py` verifies counts, denominators, terminal conditions, angular statistics, release statistics and complete source-frame/presentation-clock sequences without a simulator. `python3 scripts/rebuild-evidence-figures.py --out /tmp/replay-figures` reproduces the four figures with NumPy/Matplotlib. Neither command accesses a device or runs physics.

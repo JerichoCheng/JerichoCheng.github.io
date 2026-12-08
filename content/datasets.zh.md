@@ -3,8 +3,19 @@ title: 数据集与学习证据
 description: PiPER X 录制谱系、质量检查及离线策略训练的范围。
 layout: dossier
 locale: zh
-dataset_ids: [piper-reference]
-claim_ids: [G21-DATA-01, G21-DATA-02, G21-DATA-03, G21-DATA-04, G21-DATA-05, G21-LEARN-01, G21-LEARN-02, G21-KIC-01]
+dataset_ids:
+- piper-reference
+claim_ids:
+- G21-DATA-01
+- G21-DATA-02
+- G21-DATA-03
+- G21-DATA-04
+- G21-DATA-05
+- G21-LEARN-01
+- G21-LEARN-02
+- G21-KIC-01
+- G211-MEDIA-RETAIL-0811-EP001-FRONT
+- G211-DATA-RETAIL
 ---
 
 同一录制家族支持了帧、状态映射和一次离线训练的详细审计。公开材料是**元数据**；本站不提供原始 episode 或模型权重下载。
@@ -41,3 +52,23 @@ claim_ids: [G21-DATA-01, G21-DATA-02, G21-DATA-03, G21-DATA-04, G21-DATA-05, G21
 引用本元数据快照请使用固定版本审计报告；核验日期为 2026 年 12 月 8 日。原始数据许可、再分发及模型托管仍需单独获得 owner 批准。没有核实的公开数据包，因此不设置下载按钮。
 
 [查看研究问题]({{< relref "/research" >}}) · [系统背景]({{< relref "/ecosystem" >}})
+
+
+## 商超实机采集
+五个批次的历史商超采集。数据版本单独列示，与14维PiPER及51条episode参考数据族分别统计。转换可用性与任务成功、泛化效果分开解释。
+
+{{< dataset-facts "retail-collection" >}}
+
+{{< evidence-table "批次元数据核验" >}}
+
+| 批次 | Episode数 | 帧数 |
+| --- | ---: | ---: |
+| 0806 | 59 | 13,129 |
+| 0810 | 140 | 22,379 |
+| 0811 | 80 | 45,625 |
+| 0812上午 | 80 | 56,281 |
+| 0815 | 1 | 308 |
+
+{{< /evidence-table >}}
+{{< evidence-media "retail-0811-ep001-front" >}}
+六份有效native质量报告每份53项检查、6项跳过，0错误/警告/不确定项。该数据卡与采集片段已获所有者公开授权。

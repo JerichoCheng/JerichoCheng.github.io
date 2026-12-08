@@ -1,0 +1,36 @@
+[
+  {
+    "variant": "approved-public",
+    "route": "/datasets/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 902.1506999999999,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 55.92465000000004,
+      "total-byte-weight": 108800
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/en/evidence/sources/",
+    "runs": 1,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 1051.1272605765253,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 101661
+    }
+  }
+]
