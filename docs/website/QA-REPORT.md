@@ -56,3 +56,11 @@ The first remote browser run caught a preview-origin mismatch: Hugo server used 
 The bilingual ecosystem pages use a two-column overview from 1024 CSS px, with the engineering question beside the diagram and the module descriptions together below. The shared page edges grow to a 1,440 px maximum. The standard matrix also checks both languages and themes at the reported 2490×1480 desktop viewport.
 
 A separate Chromium comparison checked 20 viewport and theme combinations from 320 px to 2490 px, including the 1023/1024 px transition. Diagram geometry matched at narrow widths. Before/after full-page screenshots of the Chinese page at 375×812 were pixel-identical in both themes. The displayed prose, diagram labels and module anchor links were preserved in both languages.
+
+## Sitewide desktop layout and homepage portrait · 2026-12-08 AWST
+
+Chromium 159 completed 252 render checks, 62 axe scans and five interaction journeys with zero serious or critical findings. The browser suite checks the desktop content edges across both language routes at 1440 and 2490 CSS px. It also checks that the homepage portrait is visible with alternative text and that the desktop layout stacks on narrow screens. Forty paired 375×812 inner-page captures matched the prior build pixel for pixel across both languages and themes. The homepage intentionally includes the new portrait in the narrow layout.
+
+The portrait is an owner-provided WebP derivative at 480×640, 17,370 bytes with no EXIF metadata. Both homepages use the same local asset. A separate fresh production build audited 46 HTML documents and 1,110 internal references with zero errors.
+
+Three mobile Lighthouse runs against the local static English home returned median scores of 100 for performance, accessibility, best practices and SEO. Median LCP was 0.901 s and CLS was 0. The initial network transfer was 70,065 bytes. The dated screenshots earlier in this report show their corresponding earlier revisions. The latest review build has fresh desktop and mobile screenshots attached to its Website checks run.

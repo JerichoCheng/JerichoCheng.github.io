@@ -1,6 +1,14 @@
 {{ define "main" }}
-<article class="dossier">
-  {{ partial "g2/page-intro.html" . }}
-  <div class="post-content">{{ .Content }}</div>
+<article class="dossier desktop-spread">
+  <div class="spread-heading">
+    {{ partial "g2/page-intro.html" . }}
+    {{ if .Fragments.Headings }}
+      <div class="dossier-contents">
+        <p class="field-label">{{ i18n "g2_on_page" }}</p>
+        {{ .TableOfContents }}
+      </div>
+    {{ end }}
+  </div>
+  <div class="post-content spread-body">{{ .Content }}</div>
 </article>
 {{ end }}
