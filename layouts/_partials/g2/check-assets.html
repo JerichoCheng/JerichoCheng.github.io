@@ -1,8 +1,23 @@
 {{ $claims := partialCached "g2/claim-index.html" . }}
 {{ range $id, $m := hugo.Data.media }}
-{{ if not (and (eq $id $m.media_id) (eq $m.permission_status "PUBLIC_LIMITED") $m.source_url $m.rights $m.date $m.mode $m.original_sha256 $m.derived_sha256) }}{{ errorf "Media %s missing provenance/permission" $id }}{{ end }}
+{{ if not (and (eq $id $m.media_id) (in (slice "PUBLIC_LIMITED" "PUBLIC_APPROVED") $m.permission_status) $m.source_url $m.rights $m.date $m.mode $m.original_sha256 $m.derived_sha256) }}{{ errorf "Media %s missing provenance/permission" $id }}{{ end }}
+{{ if not (in (slice "photograph" "video" "chart" "screenshot") $m.kind) }}{{ errorf "Media %s unknown kind" $id }}{{ end }}
+{{ if eq $id "armpi-first-grasp" }}
+{{ if ne (sha256 (jsonify $m)) "0c3dec513c921ada2340d1b1c9c6e29835ac20fbf47366bdbe9faa27615f2e4e" }}{{ errorf "Media %s legacy review bundle changed" $id }}{{ end }}
+{{ else }}
+{{ if not $m.claim_ids }}{{ errorf "Media %s missing claim references" $id }}{{ end }}
+{{ if not (in (slice "hardware_teleoperation" "hardware_observation" "hardware_trajectory_record" "simulation_replay" "simulation_policy_evaluation" "mock_ui" "offline_data_analysis" "conceptual_diagram") $m.mode) }}{{ errorf "Media %s unknown mode" $id }}{{ end }}
+{{ if not (and (eq $m.permission_status "PUBLIC_APPROVED") $m.approval.reference $m.approval.date $m.approval.scope (eq $m.approval.asset_sha256 $m.derived_sha256)) }}{{ errorf "Media %s missing version approval" $id }}{{ end }}
+{{ $asset := printf "static%s" $m.path }}{{ if fileExists $asset }}{{ if ne (sha256 (readFile $asset)) $m.derived_sha256 }}{{ errorf "Media %s hash mismatch" $id }}{{ end }}{{ end }}
+{{ end }}
 {{ if not (and $m.width $m.height (fileExists (printf "static%s" $m.path)) (fileExists (printf "static%s" $m.license_url))) }}{{ errorf "Media %s missing asset/dimensions/license" $id }}{{ end }}
 {{ range slice "en" "zh" }}{{ $t := index $m . }}{{ if not (and $t.alt $t.caption $t.source_label) }}{{ errorf "Media %s needs locale %s alt/caption" $id . }}{{ end }}{{ end }}
+{{ if eq $m.kind "video" }}
+{{ if not (and $m.poster $m.tracks.en $m.tracks.zh (fileExists (printf "static%s" $m.poster)) (fileExists (printf "static%s" $m.tracks.en)) (fileExists (printf "static%s" $m.tracks.zh))) }}{{ errorf "Media %s missing video poster/captions" $id }}{{ end }}
+{{ range slice "en" "zh" }}{{ $t := index $m . }}{{ if not (and $t.transcript $t.transcript_label $t.download_label) }}{{ errorf "Media %s needs video transcript locale %s" $id . }}{{ end }}{{ end }}
+{{ end }}
+{{ if eq $m.kind "chart" }}{{ if not (and $m.fallback (fileExists (printf "static%s" $m.fallback)) $m.en.table $m.zh.table) }}{{ errorf "Media %s missing chart fallback/table" $id }}{{ end }}{{ end }}
+{{ if in (slice "chart" "screenshot") $m.kind }}{{ if not (and $m.en.full_size_label $m.zh.full_size_label) }}{{ errorf "Media %s missing full size labels" $id }}{{ end }}{{ end }}
 {{ partial "g2/check-approved-claims.html" (dict "owner" (printf "Media %s" $id) "ids" $m.claim_ids) }}
 {{ end }}
 {{ range $id, $d := hugo.Data.datasets }}

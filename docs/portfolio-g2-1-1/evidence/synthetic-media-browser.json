@@ -1,0 +1,103 @@
+{
+  "browser": "159.0.8154.6",
+  "routes": [
+    {
+      "route": "/posts/media-browser-fixture/",
+      "preInteractionMp4Requests": 0,
+      "videos": 1
+    },
+    {
+      "route": "/en/posts/media-browser-fixture/",
+      "preInteractionMp4Requests": 0,
+      "videos": 1
+    }
+  ],
+  "videos": [
+    {
+      "route": "/posts/media-browser-fixture/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": false
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": true
+        }
+      ],
+      "duration": 2,
+      "currentTime": 1.2,
+      "target": 1.2,
+      "videoWidth": 160,
+      "videoHeight": 90,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    },
+    {
+      "route": "/en/posts/media-browser-fixture/",
+      "index": 0,
+      "controls": true,
+      "autoplay": false,
+      "preload": "none",
+      "playsinline": true,
+      "poster": true,
+      "tracks": [
+        {
+          "language": "en",
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "language": "zh",
+          "kind": "captions",
+          "default": false
+        }
+      ],
+      "duration": 2,
+      "currentTime": 1.2,
+      "target": 1.2,
+      "videoWidth": 160,
+      "videoHeight": 90,
+      "error": null,
+      "cues": [
+        {
+          "language": "en",
+          "cues": 1
+        },
+        {
+          "language": "zh",
+          "cues": 1
+        }
+      ],
+      "keyboardPlayPause": true
+    }
+  ],
+  "noJavaScript": [
+    {
+      "route": "/posts/media-browser-fixture/",
+      "readableFigures": 3
+    },
+    {
+      "route": "/en/posts/media-browser-fixture/",
+      "readableFigures": 3
+    }
+  ]
+}

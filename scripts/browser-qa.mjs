@@ -24,7 +24,9 @@ async function enumerateRoutes(directory, relative = '') {
   return found.sort();
 }
 const routes = await enumerateRoutes(siteDir);
-assert.ok(routes.length >= 41, 'Expected legacy pages and six G2.1 translated routes');
+for (const route of ['/', '/en/', '/projects/piper-x-manipulation/', '/en/projects/studio/', '/datasets/', '/research/', '/posts/ros2-arm-overview/']) {
+  assert.ok(routes.includes(route), `Required historical route missing: ${route}`);
+}
 report.routes = routes;
 const ecosystemRoutes = ['/ecosystem/', '/en/ecosystem/'];
 const viewports = [

@@ -30,9 +30,11 @@ jobs:
           echo "${RUNNER_TEMP}/site-bin" >> "$GITHUB_PATH"
       - name: Production output and compatibility
         run: |
+          python3 scripts/check-media.py
           hugo --minify --printPathWarnings
           python3 scripts/check-site.py public
           scripts/check-fixtures.sh
+          python3 scripts/check-media-fixtures.py
           git diff --check HEAD^ HEAD
       - name: Install browser verification dependencies
         run: |
@@ -44,12 +46,24 @@ jobs:
           G2_PREVIEW: http://127.0.0.1:1322
         run: |
           mkdir -p "$G2_SCREENSHOTS"
+          python3 scripts/check-media.py
           hugo --minify --baseURL "$G2_PREVIEW/" --destination "${RUNNER_TEMP}/browser-site"
           python3 -m http.server 1322 --bind 127.0.0.1 --directory "${RUNNER_TEMP}/browser-site" > "$G2_SCREENSHOTS/server.log" 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
           curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_PREVIEW/" > /dev/null
           G2_SITE_DIR="${RUNNER_TEMP}/browser-site" npm run test:browser
+      - name: Native media playback with synthetic data
+        env:
+          G2_MEDIA_PREVIEW: http://127.0.0.1:1343
+          G2_MEDIA_REPORT: qa-output/synthetic-media-browser.json
+        run: |
+          python3 scripts/check-media-fixtures.py "${RUNNER_TEMP}/media-fixture"
+          node scripts/serve-preview.mjs "${RUNNER_TEMP}/media-fixture/public" 1343 > qa-output/media-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_MEDIA_PREVIEW/" > /dev/null
+          node scripts/media-browser-qa.mjs
       - name: Retain browser evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
