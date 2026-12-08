@@ -1,0 +1,104 @@
+[
+  {
+    "variant": "approved-public",
+    "route": "/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 1501.3654,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 162992
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/datasets/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 901.048,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 108656
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/evidence/recorded-replay/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 1650.9881289920186,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 25,
+      "total-byte-weight": 356370
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/projects/piper-x-manipulation/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9362000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 0,
+      "total-byte-weight": 73182
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/projects/studio/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9046000000001,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 59,
+      "total-byte-weight": 162630
+    }
+  },
+  {
+    "variant": "approved-public",
+    "route": "/research/",
+    "runs": 3,
+    "median_scores": {
+      "performance": 1,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "median_metrics": {
+      "largest-contentful-paint": 900.9763,
+      "cumulative-layout-shift": 0,
+      "total-blocking-time": 40.51184999999998,
+      "total-byte-weight": 70135
+    }
+  }
+]

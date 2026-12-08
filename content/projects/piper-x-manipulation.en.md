@@ -28,6 +28,9 @@ claim_ids:
 - PX-04
 - PX-05
 - PX-07
+- G211-MEDIA-AFTER_LIFT
+- G211-MEDIA-AFTER_PLACE
+- G211-MEDIA-AFTER_PLACE_OVERLAY
 public_evidence:
 - title: Supervised tray record
   url: https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md
@@ -96,3 +99,12 @@ The records do not establish repeatable seating, grasp-force/slip measurements o
 
 ## Next steps {#next-steps}
 Before another physical evaluation, independently measure the cell/frame transform, define seating and retained-state criteria, and retain both command and task outcomes for every attempt. A proposed comparison can then test fixed-pose placement against final visual correction under matched perturbations.
+
+
+## Historical stills
+Initial supervised trial only. These are cropped stills; later failed retries remain described above.
+{{< evidence-media "after_lift" >}}
+{{< evidence-media "after_place" >}}
+{{< evidence-media "after_place_overlay" >}}
+
+[Recorded camera episode / 历史相机片段](/en/evidence/piper-recordings/) · [Recorded simulation replay / 历史仿真回放](/en/evidence/recorded-replay/)

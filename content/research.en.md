@@ -1,9 +1,23 @@
 ---
 title: Research
-description: Four research questions connecting perception, embodiment, contact and independently observed outcomes.
+description: Four research questions connecting perception, embodiment, contact and
+  independently observed outcomes.
 layout: dossier
 locale: en
-claim_ids: [PX-02, G21-DATA-01, G21-DATA-04, G21-LEARN-01, G21-LEARN-02, G21-KIC-01, G21-RESEARCH-01, G21-RESEARCH-02, G21-RESEARCH-03, G21-CONTACT-01, G21-GSH-01, G21-OCM-01, G21-REPLAY-PRESERVE]
+claim_ids:
+- PX-02
+- G21-DATA-01
+- G21-DATA-04
+- G21-LEARN-01
+- G21-LEARN-02
+- G21-KIC-01
+- G21-RESEARCH-01
+- G21-RESEARCH-02
+- G21-RESEARCH-03
+- G21-CONTACT-01
+- G21-GSH-01
+- G21-OCM-01
+- G21-REPLAY-PRESERVE
 ---
 
 Four questions connect manipulation, data and observed outcomes. **Evidence** describes the pinned work available on 8 December 2026; **Proposed evaluation** sets out the next evidence gates.
@@ -73,3 +87,8 @@ Four questions connect manipulation, data and observed outcomes. **Evidence** de
 5. **Research synthesis — after the evidence:** review uncertainty and prepare a report; no publication or acceptance is claimed.
 
 [Public research workspace](https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md) · [System and engineering cases]({{< relref "/ecosystem" >}})
+
+
+
+## Recorded replay analysis
+[MuJoCo videos, outcome definitions and source-based figures / MuJoCo视频、判定口径与源数据图表](/en/evidence/recorded-replay/)

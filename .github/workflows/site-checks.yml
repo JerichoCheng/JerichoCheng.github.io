@@ -31,6 +31,7 @@ jobs:
       - name: Production output and compatibility
         run: |
           python3 scripts/check-media.py
+          python3 scripts/check-research-data.py
           hugo --minify --printPathWarnings
           python3 scripts/check-site.py public
           scripts/check-fixtures.sh
@@ -47,6 +48,7 @@ jobs:
         run: |
           mkdir -p "$G2_SCREENSHOTS"
           python3 scripts/check-media.py
+          python3 scripts/check-research-data.py
           hugo --minify --baseURL "$G2_PREVIEW/" --destination "${RUNNER_TEMP}/browser-site"
           python3 -m http.server 1322 --bind 127.0.0.1 --directory "${RUNNER_TEMP}/browser-site" > "$G2_SCREENSHOTS/server.log" 2>&1 &
           server=$!
@@ -60,6 +62,18 @@ jobs:
         run: |
           python3 scripts/check-media-fixtures.py "${RUNNER_TEMP}/media-fixture"
           node scripts/serve-preview.mjs "${RUNNER_TEMP}/media-fixture/public" 1343 > qa-output/media-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_MEDIA_PREVIEW/" > /dev/null
+          node scripts/media-browser-qa.mjs
+      - name: Approved research media playback
+        env:
+          G2_MEDIA_PREVIEW: http://127.0.0.1:1344
+          G2_MEDIA_REPORT: qa-output/approved-media-browser.json
+          G2_MEDIA_ROUTES: '["/evidence/piper-recordings/","/en/evidence/piper-recordings/","/evidence/recorded-replay/","/en/evidence/recorded-replay/","/datasets/","/en/datasets/"]'
+        run: |
+          hugo --minify --baseURL "$G2_MEDIA_PREVIEW/" --destination "${RUNNER_TEMP}/approved-media-site"
+          node scripts/serve-preview.mjs "${RUNNER_TEMP}/approved-media-site" 1344 > qa-output/approved-media-server.log 2>&1 &
           server=$!
           trap 'kill "$server"' EXIT
           curl --fail --silent --retry 12 --retry-connrefused --retry-delay 1 "$G2_MEDIA_PREVIEW/" > /dev/null

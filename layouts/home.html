@@ -25,6 +25,16 @@
     <h2 id="flagship-title">JCHENG Robotics</h2>
     <p>{{ $t.flagship_text }}</p>
     {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }}</a>{{ end }}
+    {{ $preview := index hugo.Data.media "studio-overview" }}
+    {{ with $preview }}
+    {{ $label := index . $.Language.Lang }}
+    <figure class="home-evidence">
+      <a href="{{ (site.GetPage "/projects/studio").RelPermalink }}#software">
+        <img src="{{ .path | relURL }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" alt="{{ $label.alt }}">
+        <figcaption>{{ if eq $.Language.Lang "zh" }}Studio · 实际 Mock 软件界面，查看案例{{ else }}Studio · actual Mock software screen. View the case study{{ end }}</figcaption>
+      </a>
+    </figure>
+    {{ end }}
   </div>
   <div class="home-writing">
     <h2>{{ i18n "g2_writing" }}</h2>

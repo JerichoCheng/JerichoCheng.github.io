@@ -1,0 +1,1600 @@
+{
+  "source_result_sha256": "31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+  "registered": 50,
+  "replayed": 48,
+  "no_grasp": 2,
+  "outcome_denominator": 50,
+  "counts": {
+    "picked": 42,
+    "placed": 36,
+    "dropped": 0
+  },
+  "joint_rms_n": 48,
+  "joint_rms_median_deg": [
+    0.6079457654763103,
+    1.091046535855386,
+    1.2991042276235614,
+    0.8803723315001503,
+    1.5763985485220222,
+    1.9287021601156056
+  ],
+  "joint_rms_max_deg": [
+    1.4378399628378653,
+    1.6296474498547944,
+    2.131542099298427,
+    1.3198844670312952,
+    2.37118189103447,
+    2.492082543029296
+  ],
+  "gripper_rms_median_mm": 4.218126614236166,
+  "release_n": 47,
+  "release_mean_xy_m": [
+    0.9764430841898322,
+    0.2137064091945578
+  ],
+  "release_reference_xy_m": [
+    0.9724999999999999,
+    0.21250000000000002
+  ],
+  "release_std_population_xy_m": [
+    0.008530026445870045,
+    0.005663253812333038
+  ],
+  "release_points": [
+    {
+      "episode": 0,
+      "xy_m": [
+        0.971649941544718,
+        0.20645183731466443
+      ],
+      "placed": false
+    },
+    {
+      "episode": 1,
+      "xy_m": [
+        0.9704139690063847,
+        0.20555887548557045
+      ],
+      "placed": true
+    },
+    {
+      "episode": 2,
+      "xy_m": [
+        0.9715497481507862,
+        0.20634278313229945
+      ],
+      "placed": true
+    },
+    {
+      "episode": 3,
+      "xy_m": [
+        0.9813778408472983,
+        0.2049554884747432
+      ],
+      "placed": true
+    },
+    {
+      "episode": 4,
+      "xy_m": [
+        0.9781448929988128,
+        0.20489586766570722
+      ],
+      "placed": true
+    },
+    {
+      "episode": 5,
+      "xy_m": [
+        0.9871720225364301,
+        0.20995063184021895
+      ],
+      "placed": true
+    },
+    {
+      "episode": 6,
+      "xy_m": [
+        0.9668451883131933,
+        0.20611826428113073
+      ],
+      "placed": true
+    },
+    {
+      "episode": 7,
+      "xy_m": [
+        0.9774671155521121,
+        0.21086305731509658
+      ],
+      "placed": true
+    },
+    {
+      "episode": 8,
+      "xy_m": [
+        0.9842254730185914,
+        0.21111944425588852
+      ],
+      "placed": true
+    },
+    {
+      "episode": 9,
+      "xy_m": [
+        0.9660432326046015,
+        0.20361123602012235
+      ],
+      "placed": true
+    },
+    {
+      "episode": 10,
+      "xy_m": [
+        0.9663498513168063,
+        0.20591252265781335
+      ],
+      "placed": true
+    },
+    {
+      "episode": 11,
+      "xy_m": [
+        0.969637923720048,
+        0.2086057393342809
+      ],
+      "placed": true
+    },
+    {
+      "episode": 12,
+      "xy_m": [
+        0.9571589301084764,
+        0.2076150386494751
+      ],
+      "placed": true
+    },
+    {
+      "episode": 13,
+      "xy_m": [
+        0.9834079093835031,
+        0.20690718164365893
+      ],
+      "placed": true
+    },
+    {
+      "episode": 14,
+      "xy_m": [
+        0.9780947473990536,
+        0.20941608818674232
+      ],
+      "placed": false
+    },
+    {
+      "episode": 15,
+      "xy_m": [
+        0.9678536988096778,
+        0.2081588005764356
+      ],
+      "placed": false
+    },
+    {
+      "episode": 16,
+      "xy_m": [
+        0.9619280210946013,
+        0.21472138147249722
+      ],
+      "placed": true
+    },
+    {
+      "episode": 17,
+      "xy_m": [
+        0.9674589388159212,
+        0.21279383398721471
+      ],
+      "placed": true
+    },
+    {
+      "episode": 18,
+      "xy_m": [
+        0.977152418548126,
+        0.21575817904654987
+      ],
+      "placed": true
+    },
+    {
+      "episode": 19,
+      "xy_m": [
+        0.9689455734087405,
+        0.20833903820452987
+      ],
+      "placed": true
+    },
+    {
+      "episode": 20,
+      "xy_m": [
+        0.9917431038781577,
+        0.21354566808491532
+      ],
+      "placed": true
+    },
+    {
+      "episode": 21,
+      "xy_m": [
+        0.9792224345204006,
+        0.21292158298681618
+      ],
+      "placed": true
+    },
+    {
+      "episode": 22,
+      "xy_m": [
+        0.9651880930353912,
+        0.2120217559737466
+      ],
+      "placed": true
+    },
+    {
+      "episode": 23,
+      "xy_m": [
+        0.977612608403614,
+        0.21555943537270217
+      ],
+      "placed": true
+    },
+    {
+      "episode": 24,
+      "xy_m": [
+        0.9656689048468583,
+        0.21541322774913355
+      ],
+      "placed": false
+    },
+    {
+      "episode": 25,
+      "xy_m": [
+        0.9856015146298003,
+        0.21011335628888
+      ],
+      "placed": false
+    },
+    {
+      "episode": 28,
+      "xy_m": [
+        0.9798293789705741,
+        0.2165779361630662
+      ],
+      "placed": false
+    },
+    {
+      "episode": 30,
+      "xy_m": [
+        0.9781238911330308,
+        0.21792060382587386
+      ],
+      "placed": true
+    },
+    {
+      "episode": 31,
+      "xy_m": [
+        0.9950544625991451,
+        0.21644589396603353
+      ],
+      "placed": false
+    },
+    {
+      "episode": 32,
+      "xy_m": [
+        0.989348484360258,
+        0.217930546862459
+      ],
+      "placed": true
+    },
+    {
+      "episode": 33,
+      "xy_m": [
+        0.9917661283887882,
+        0.2184201453813156
+      ],
+      "placed": true
+    },
+    {
+      "episode": 34,
+      "xy_m": [
+        0.9703439247526177,
+        0.22461310620613506
+      ],
+      "placed": true
+    },
+    {
+      "episode": 35,
+      "xy_m": [
+        0.9811920213421033,
+        0.21682224650245413
+      ],
+      "placed": true
+    },
+    {
+      "episode": 36,
+      "xy_m": [
+        0.9842725059577653,
+        0.22030100897224225
+      ],
+      "placed": false
+    },
+    {
+      "episode": 37,
+      "xy_m": [
+        0.9764728781440418,
+        0.2197667076261567
+      ],
+      "placed": true
+    },
+    {
+      "episode": 38,
+      "xy_m": [
+        0.9812473229870899,
+        0.21337029472858793
+      ],
+      "placed": false
+    },
+    {
+      "episode": 39,
+      "xy_m": [
+        0.9740096433192948,
+        0.2197075624846651
+      ],
+      "placed": true
+    },
+    {
+      "episode": 40,
+      "xy_m": [
+        0.9819265271538591,
+        0.2195511779495374
+      ],
+      "placed": true
+    },
+    {
+      "episode": 41,
+      "xy_m": [
+        0.9787386263843629,
+        0.21867940804271999
+      ],
+      "placed": true
+    },
+    {
+      "episode": 42,
+      "xy_m": [
+        0.9629995885062294,
+        0.21514417429600852
+      ],
+      "placed": true
+    },
+    {
+      "episode": 43,
+      "xy_m": [
+        0.9781346266553717,
+        0.21930679806300513
+      ],
+      "placed": false
+    },
+    {
+      "episode": 44,
+      "xy_m": [
+        0.9731896425955937,
+        0.2213718260243926
+      ],
+      "placed": true
+    },
+    {
+      "episode": 45,
+      "xy_m": [
+        0.9890262613996681,
+        0.2188072637745247
+      ],
+      "placed": true
+    },
+    {
+      "episode": 46,
+      "xy_m": [
+        0.9767870856533067,
+        0.2242577430350427
+      ],
+      "placed": true
+    },
+    {
+      "episode": 47,
+      "xy_m": [
+        0.9792656823581272,
+        0.22015394198150315
+      ],
+      "placed": false
+    },
+    {
+      "episode": 48,
+      "xy_m": [
+        0.9710593303636585,
+        0.2158264151087506
+      ],
+      "placed": true
+    },
+    {
+      "episode": 49,
+      "xy_m": [
+        0.982122847405136,
+        0.22155611514890672
+      ],
+      "placed": true
+    }
+  ],
+  "episode_metrics": [
+    {
+      "episode": 0,
+      "status": "ok",
+      "frames": 970,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.46111294296069955,
+        0.7303678756409758,
+        1.1952022443859136,
+        1.2937079698340141,
+        2.2425280436953963,
+        1.8561870828790583
+      ],
+      "gripper_rms_mm": 21.385326268968097,
+      "release_xy": [
+        0.971649941544718,
+        0.20645183731466443
+      ],
+      "final_in_inner": true,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 1,
+      "status": "ok",
+      "frames": 797,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.35091436426869205,
+        1.4181703227825444,
+        1.6114693487280785,
+        0.8772995261246344,
+        1.5405097044018776,
+        2.0209977456954817
+      ],
+      "gripper_rms_mm": 4.597721557647192,
+      "release_xy": [
+        0.9704139690063847,
+        0.20555887548557045
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 2,
+      "status": "ok",
+      "frames": 800,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.535023739196645,
+        0.8230056830021136,
+        1.3468799715840845,
+        0.9213535666913558,
+        1.6134118579267607,
+        1.904045766678687
+      ],
+      "gripper_rms_mm": 3.2174982850739946,
+      "release_xy": [
+        0.9715497481507862,
+        0.20634278313229945
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 3,
+      "status": "ok",
+      "frames": 1019,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.3675152956301307,
+        0.7010429311955099,
+        0.7778403239401006,
+        0.8834451368756662,
+        1.7059558975030928,
+        1.7924372723380542
+      ],
+      "gripper_rms_mm": 3.8212543361299973,
+      "release_xy": [
+        0.9813778408472983,
+        0.2049554884747432
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 4,
+      "status": "ok",
+      "frames": 777,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5911945590238894,
+        0.7771274813717636,
+        1.395394329160056,
+        1.3198844670312952,
+        1.4332130071043112,
+        1.8365685916582553
+      ],
+      "gripper_rms_mm": 4.220934853020859,
+      "release_xy": [
+        0.9781448929988128,
+        0.20489586766570722
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 5,
+      "status": "ok",
+      "frames": 703,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.8957797379259834,
+        1.1118473206328974,
+        2.131542099298427,
+        1.0517123163436133,
+        1.606879262381891,
+        2.2179195598847814
+      ],
+      "gripper_rms_mm": 4.579550974705645,
+      "release_xy": [
+        0.9871720225364301,
+        0.20995063184021895
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 6,
+      "status": "ok",
+      "frames": 995,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5922610128427322,
+        1.0745078692717465,
+        1.0787249646403283,
+        1.1136336495320533,
+        1.6374859327990448,
+        2.073236748769041
+      ],
+      "gripper_rms_mm": 4.166750966266394,
+      "release_xy": [
+        0.9668451883131933,
+        0.20611826428113073
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 7,
+      "status": "ok",
+      "frames": 848,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.2500701944460116,
+        0.6901533106640552,
+        1.264159616450421,
+        0.8316658471374118,
+        1.4717244612500193,
+        1.926327998331914
+      ],
+      "gripper_rms_mm": 3.7892577908771954,
+      "release_xy": [
+        0.9774671155521121,
+        0.21086305731509658
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 8,
+      "status": "ok",
+      "frames": 692,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.9293708832631679,
+        1.2138298101647724,
+        1.4541730028192854,
+        0.9416510543374241,
+        1.7870288686370157,
+        2.370344229784626
+      ],
+      "gripper_rms_mm": 4.69730126056042,
+      "release_xy": [
+        0.9842254730185914,
+        0.21111944425588852
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 9,
+      "status": "ok",
+      "frames": 1003,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.9151933819880318,
+        0.7023403290985424,
+        1.2964241245797787,
+        0.8327505632963823,
+        1.5298297384131225,
+        2.4057304736371448
+      ],
+      "gripper_rms_mm": 3.617889473091882,
+      "release_xy": [
+        0.9660432326046015,
+        0.20361123602012235
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 10,
+      "status": "ok",
+      "frames": 713,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.8269599812824323,
+        0.9475252119391507,
+        2.1090911303474793,
+        1.2245204926229563,
+        1.622772011468539,
+        2.4154376103098296
+      ],
+      "gripper_rms_mm": 4.458611864651644,
+      "release_xy": [
+        0.9663498513168063,
+        0.20591252265781335
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 11,
+      "status": "ok",
+      "frames": 712,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.7664589029681242,
+        0.8653595876016584,
+        1.301784330667344,
+        1.104871408544861,
+        1.9102776703494133,
+        2.492082543029296
+      ],
+      "gripper_rms_mm": 4.666778142259,
+      "release_xy": [
+        0.969637923720048,
+        0.2086057393342809
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 12,
+      "status": "ok",
+      "frames": 810,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.4390201209579814,
+        0.8028568774859716,
+        1.6029243249599685,
+        1.0087322008761332,
+        1.8942746504166883,
+        2.0878727584705876
+      ],
+      "gripper_rms_mm": 4.369355680252585,
+      "release_xy": [
+        0.9571589301084764,
+        0.2076150386494751
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 13,
+      "status": "ok",
+      "frames": 953,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.46935678158714245,
+        1.3415928813159066,
+        1.420473451937526,
+        1.0899539500024755,
+        1.5545829967823563,
+        2.158292587851515
+      ],
+      "gripper_rms_mm": 3.3910687654077125,
+      "release_xy": [
+        0.9834079093835031,
+        0.20690718164365893
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 14,
+      "status": "ok",
+      "frames": 847,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.3725281046615793,
+        0.9852510157102936,
+        0.7818117700560023,
+        0.8055711067453638,
+        1.5939859493002824,
+        1.8801238311734
+      ],
+      "gripper_rms_mm": 51.81713547322078,
+      "release_xy": [
+        0.9780947473990536,
+        0.20941608818674232
+      ],
+      "final_in_inner": false,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 15,
+      "status": "ok",
+      "frames": 741,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.37087842280132327,
+        1.1869455527455226,
+        1.4120543460038553,
+        0.9326849900009243,
+        1.4630029177854675,
+        2.131561665013925
+      ],
+      "gripper_rms_mm": 52.95565252728685,
+      "release_xy": [
+        0.9678536988096778,
+        0.2081588005764356
+      ],
+      "final_in_inner": false,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 16,
+      "status": "ok",
+      "frames": 883,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.34251582455031543,
+        0.9513629605835373,
+        1.1515848147211967,
+        1.1357795866837084,
+        1.0547176609776479,
+        1.8161676593783214
+      ],
+      "gripper_rms_mm": 3.6786715397886334,
+      "release_xy": [
+        0.9619280210946013,
+        0.21472138147249722
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 17,
+      "status": "ok",
+      "frames": 744,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.43221001340625415,
+        0.9249216087798614,
+        1.4203159102976513,
+        0.8916553812209174,
+        1.0793081239449436,
+        1.8239009044295422
+      ],
+      "gripper_rms_mm": 4.314271331808935,
+      "release_xy": [
+        0.9674589388159212,
+        0.21279383398721471
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 18,
+      "status": "ok",
+      "frames": 782,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5179107576752503,
+        0.9902275592118408,
+        1.362146498313329,
+        1.020911618754911,
+        1.4017935868541813,
+        2.0182115552358137
+      ],
+      "gripper_rms_mm": 4.433760075860189,
+      "release_xy": [
+        0.977152418548126,
+        0.21575817904654987
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 19,
+      "status": "ok",
+      "frames": 808,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.30931451198056065,
+        1.0913322095386688,
+        1.4792695922511525,
+        0.796763781945954,
+        0.9965519057802221,
+        1.8864774683147014
+      ],
+      "gripper_rms_mm": 4.215318375451472,
+      "release_xy": [
+        0.9689455734087405,
+        0.20833903820452987
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 20,
+      "status": "ok",
+      "frames": 891,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6746301630021567,
+        0.6533669907892299,
+        0.830145762110944,
+        0.7247104245290478,
+        1.4744902774502966,
+        1.9310763218992975
+      ],
+      "gripper_rms_mm": 3.8201894563371313,
+      "release_xy": [
+        0.9917431038781577,
+        0.21354566808491532
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 21,
+      "status": "ok",
+      "frames": 750,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.9624743214371088,
+        0.8887029333062126,
+        1.5801948523671092,
+        0.9588147069321323,
+        1.6951020106638282,
+        2.1459556654003293
+      ],
+      "gripper_rms_mm": 4.278917976883702,
+      "release_xy": [
+        0.9792224345204006,
+        0.21292158298681618
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 22,
+      "status": "ok",
+      "frames": 628,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6425211025129733,
+        1.0907608621721032,
+        1.8827653528590096,
+        1.1279742609857766,
+        1.6358482389832871,
+        2.2687828595733746
+      ],
+      "gripper_rms_mm": 4.271714257890716,
+      "release_xy": [
+        0.9651880930353912,
+        0.2120217559737466
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 23,
+      "status": "ok",
+      "frames": 676,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5119968835967916,
+        1.1240335491675824,
+        1.4391768470239463,
+        1.0883154878183503,
+        1.5380195957518523,
+        2.264607876898012
+      ],
+      "gripper_rms_mm": 4.153481300463407,
+      "release_xy": [
+        0.977612608403614,
+        0.21555943537270217
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 24,
+      "status": "ok",
+      "frames": 670,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6924448135417864,
+        1.0953370167902454,
+        1.2279271480800453,
+        1.3163171636633832,
+        1.419251553231961,
+        2.485857035530574
+      ],
+      "gripper_rms_mm": 43.72156504924388,
+      "release_xy": [
+        0.9656689048468583,
+        0.21541322774913355
+      ],
+      "final_in_inner": false,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 25,
+      "status": "ok",
+      "frames": 969,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.9330716980175421,
+        1.1494788617838747,
+        1.4568211350341977,
+        1.0601251059170236,
+        1.7412169894126672,
+        2.1512996406527756
+      ],
+      "gripper_rms_mm": 25.001055996240904,
+      "release_xy": [
+        0.9856015146298003,
+        0.21011335628888
+      ],
+      "final_in_inner": false,
+      "final_flat": false,
+      "final_any_finger_contact": true
+    },
+    {
+      "episode": 26,
+      "status": "no_grasp",
+      "frames": 1184,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": null,
+      "gripper_rms_mm": null,
+      "release_xy": null
+    },
+    {
+      "episode": 27,
+      "status": "no_grasp",
+      "frames": 1083,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": null,
+      "gripper_rms_mm": null,
+      "release_xy": null
+    },
+    {
+      "episode": 28,
+      "status": "ok",
+      "frames": 947,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6230704677799879,
+        0.8565685491133236,
+        0.8150761249772157,
+        0.8737045279440024,
+        2.1445215070525787,
+        1.9826253444641764
+      ],
+      "gripper_rms_mm": 22.153278600743494,
+      "release_xy": [
+        0.9798293789705741,
+        0.2165779361630662
+      ],
+      "final_in_inner": true,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 29,
+      "status": "ok",
+      "frames": 943,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.39636503774801135,
+        1.0653437671083565,
+        1.2265796384666983,
+        0.6383290254835032,
+        1.215180015259327,
+        1.9656266723643279
+      ],
+      "gripper_rms_mm": 33.31820796226653,
+      "release_xy": null,
+      "final_in_inner": false,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 30,
+      "status": "ok",
+      "frames": 718,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.7654574426076504,
+        1.6296474498547944,
+        1.623565715693598,
+        0.6857797633356494,
+        1.4395748029162496,
+        2.0676062723161936
+      ],
+      "gripper_rms_mm": 3.311134887510158,
+      "release_xy": [
+        0.9781238911330308,
+        0.21792060382587386
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 31,
+      "status": "ok",
+      "frames": 902,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.3781256989537473,
+        1.447699388490927,
+        1.8731234279998958,
+        0.8897755439620636,
+        1.6744798251277249,
+        1.7429537946853133
+      ],
+      "gripper_rms_mm": 23.322865512598952,
+      "release_xy": [
+        0.9950544625991451,
+        0.21644589396603353
+      ],
+      "final_in_inner": true,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 32,
+      "status": "ok",
+      "frames": 1006,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6512954699339573,
+        0.7266620136578376,
+        1.0758039429282986,
+        0.6336475941181802,
+        1.611931269121971,
+        1.9723819251113437
+      ],
+      "gripper_rms_mm": 2.7777836192623373,
+      "release_xy": [
+        0.989348484360258,
+        0.217930546862459
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 33,
+      "status": "ok",
+      "frames": 1000,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5928210631726326,
+        0.8343161614507801,
+        1.03696374506995,
+        0.6475656752877574,
+        1.3417434978431624,
+        1.951896043578073
+      ],
+      "gripper_rms_mm": 2.5739618551052805,
+      "release_xy": [
+        0.9917661283887882,
+        0.2184201453813156
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 34,
+      "status": "ok",
+      "frames": 1225,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.320360275550214,
+        0.6212727751578159,
+        0.6917455199888658,
+        0.6658648654568325,
+        1.5677714531773523,
+        1.8316390397673625
+      ],
+      "gripper_rms_mm": 2.4392157722421226,
+      "release_xy": [
+        0.9703439247526177,
+        0.22461310620613506
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 35,
+      "status": "ok",
+      "frames": 926,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.5915066156195369,
+        0.6714952318836459,
+        0.8736933920833448,
+        0.779995534396014,
+        1.6001146311248564,
+        1.7914934160725084
+      ],
+      "gripper_rms_mm": 3.3233247227143754,
+      "release_xy": [
+        0.9811920213421033,
+        0.21682224650245413
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 36,
+      "status": "ok",
+      "frames": 845,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.7585601413410659,
+        1.2376282033953334,
+        1.918605575126633,
+        0.8518330522497107,
+        1.969389646533267,
+        1.7912315203153504
+      ],
+      "gripper_rms_mm": 23.36496167198099,
+      "release_xy": [
+        0.9842725059577653,
+        0.22030100897224225
+      ],
+      "final_in_inner": true,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 37,
+      "status": "ok",
+      "frames": 1213,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.7180139416713464,
+        1.021355366761046,
+        1.2114577983396295,
+        0.6604180441628444,
+        1.2982862392181456,
+        1.7477911886590356
+      ],
+      "gripper_rms_mm": 2.5258963765013194,
+      "release_xy": [
+        0.9764728781440418,
+        0.2197667076261567
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 38,
+      "status": "ok",
+      "frames": 1114,
+      "picked": true,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6730872507740315,
+        1.2507353729221118,
+        1.0323081354611654,
+        1.0528324042314796,
+        1.5897053144515285,
+        1.7667538189993122
+      ],
+      "gripper_rms_mm": 21.764720531915344,
+      "release_xy": [
+        0.9812473229870899,
+        0.21337029472858793
+      ],
+      "final_in_inner": true,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 39,
+      "status": "ok",
+      "frames": 1055,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6900520208592199,
+        1.323643710009439,
+        0.7446232012685643,
+        0.6254564323541782,
+        1.257776387661138,
+        1.5967363492742996
+      ],
+      "gripper_rms_mm": 3.0739199100191987,
+      "release_xy": [
+        0.9740096433192948,
+        0.2197075624846651
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 40,
+      "status": "ok",
+      "frames": 1159,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6667844541244156,
+        1.194749909521521,
+        0.7505688324608342,
+        0.5991510663598701,
+        1.3449690679506126,
+        1.6780094305737758
+      ],
+      "gripper_rms_mm": 2.967604542083287,
+      "release_xy": [
+        0.9819265271538591,
+        0.2195511779495374
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 41,
+      "status": "ok",
+      "frames": 1133,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.7837668406861645,
+        1.1478955604241283,
+        1.3105061962062732,
+        0.6303346312639779,
+        1.585025643866692,
+        1.8302486066262909
+      ],
+      "gripper_rms_mm": 3.2099930262347156,
+      "release_xy": [
+        0.9787386263843629,
+        0.21867940804271999
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 42,
+      "status": "ok",
+      "frames": 977,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.3055421265831505,
+        1.3878015557965913,
+        1.0975738900606717,
+        0.7879771033914681,
+        1.0885533702769323,
+        1.6340748142423727
+      ],
+      "gripper_rms_mm": 4.0356673681902135,
+      "release_xy": [
+        0.9629995885062294,
+        0.21514417429600852
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 43,
+      "status": "ok",
+      "frames": 1096,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        1.117541630496016,
+        1.5538605436963795,
+        1.1085195913724504,
+        1.0453142374799533,
+        2.37118189103447,
+        2.029283471703441
+      ],
+      "gripper_rms_mm": 55.89052670466391,
+      "release_xy": [
+        0.9781346266553717,
+        0.21930679806300513
+      ],
+      "final_in_inner": false,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 44,
+      "status": "ok",
+      "frames": 1013,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.6812937220675684,
+        1.1816828208666892,
+        0.974261662478772,
+        0.9481771581903514,
+        1.2050028991083168,
+        1.8260917833352932
+      ],
+      "gripper_rms_mm": 2.977138434081338,
+      "release_xy": [
+        0.9731896425955937,
+        0.2213718260243926
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 45,
+      "status": "ok",
+      "frames": 972,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.8682662229295856,
+        1.1915346470492463,
+        0.927362496009505,
+        0.6169963586141167,
+        1.3406634591638238,
+        1.9682527924013726
+      ],
+      "gripper_rms_mm": 3.8372502826889416,
+      "release_xy": [
+        0.9890262613996681,
+        0.2188072637745247
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 46,
+      "status": "ok",
+      "frames": 991,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.4898172824734654,
+        1.131308484431239,
+        1.2575559986127998,
+        0.7460310050425031,
+        1.4828324988264001,
+        1.8394522257352233
+      ],
+      "gripper_rms_mm": 3.506780995916044,
+      "release_xy": [
+        0.9767870856533067,
+        0.2242577430350427
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 47,
+      "status": "ok",
+      "frames": 1036,
+      "picked": false,
+      "placed": false,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.35979602807608957,
+        1.3349820533239853,
+        1.6871804090309686,
+        0.6994199870004145,
+        1.9834486457428278,
+        1.840380335747949
+      ],
+      "gripper_rms_mm": 50.19812292169205,
+      "release_xy": [
+        0.9792656823581272,
+        0.22015394198150315
+      ],
+      "final_in_inner": false,
+      "final_flat": false,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 48,
+      "status": "ok",
+      "frames": 870,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        0.9026511597853693,
+        1.1983138893285628,
+        1.689045442201739,
+        0.6876971555223459,
+        1.670040771931648,
+        1.6969734133432992
+      ],
+      "gripper_rms_mm": 3.907354465297086,
+      "release_xy": [
+        0.9710593303636585,
+        0.2158264151087506
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    },
+    {
+      "episode": 49,
+      "status": "ok",
+      "frames": 774,
+      "picked": true,
+      "placed": true,
+      "dropped": false,
+      "joint_rms_deg": [
+        1.4378399628378653,
+        1.6066039468333355,
+        1.8825983097013481,
+        0.7808655575638958,
+        1.7355718958533213,
+        1.9098751920936186
+      ],
+      "gripper_rms_mm": 4.366321723838329,
+      "release_xy": [
+        0.982122847405136,
+        0.22155611514890672
+      ],
+      "final_in_inner": true,
+      "final_flat": true,
+      "final_any_finger_contact": false
+    }
+  ],
+  "model_inner_xy": [
+    0.9099999999999999,
+    1.035,
+    0.16,
+    0.265
+  ]
+}

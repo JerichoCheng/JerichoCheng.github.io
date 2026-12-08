@@ -1,5 +1,7 @@
 # G2.1.1 verification
 
+> PR #8 implementation snapshot. The owner-authorized media release and its current verification are documented in [publication-report.md](publication-report.md).
+
 The public branch contains component/validation/test changes and inherited approved production content. New research media and their result values remain in a separate private review package.
 
 | Check | Actual result |

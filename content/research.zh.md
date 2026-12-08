@@ -3,7 +3,20 @@ title: 研究方向
 description: 连接感知、本体、接触及独立可观测结果的四个研究问题。
 layout: dossier
 locale: zh
-claim_ids: [PX-02, G21-DATA-01, G21-DATA-04, G21-LEARN-01, G21-LEARN-02, G21-KIC-01, G21-RESEARCH-01, G21-RESEARCH-02, G21-RESEARCH-03, G21-CONTACT-01, G21-GSH-01, G21-OCM-01, G21-REPLAY-PRESERVE]
+claim_ids:
+- PX-02
+- G21-DATA-01
+- G21-DATA-04
+- G21-LEARN-01
+- G21-LEARN-02
+- G21-KIC-01
+- G21-RESEARCH-01
+- G21-RESEARCH-02
+- G21-RESEARCH-03
+- G21-CONTACT-01
+- G21-GSH-01
+- G21-OCM-01
+- G21-REPLAY-PRESERVE
 ---
 
 四个问题连接操作、数据与可观测结果。**现有证据**指截至 2026 年 12 月 8 日固定版本的记录；**拟议评估**说明后续需要通过的证据门禁。
@@ -73,3 +86,8 @@ claim_ids: [PX-02, G21-DATA-01, G21-DATA-04, G21-LEARN-01, G21-LEARN-02, G21-KIC
 5. **研究整理——证据之后：** 审查不确定性并准备报告；不宣称论文发表或录用。
 
 [公开研究工作区](https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md) · [系统与工程案例]({{< relref "/ecosystem" >}})
+
+
+
+## 历史回放分析
+[MuJoCo videos, outcome definitions and source-based figures / MuJoCo视频、判定口径与源数据图表](/evidence/recorded-replay/)

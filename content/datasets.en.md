@@ -1,10 +1,22 @@
 ---
 title: Datasets & learning evidence
-description: PiPER X recording lineage, quality checks and the scope of offline policy training.
+description: PiPER X recording lineage, quality checks and the scope of offline policy
+  training.
 layout: dossier
 locale: en
-dataset_ids: [piper-reference]
-claim_ids: [G21-DATA-01, G21-DATA-02, G21-DATA-03, G21-DATA-04, G21-DATA-05, G21-LEARN-01, G21-LEARN-02, G21-KIC-01]
+dataset_ids:
+- piper-reference
+claim_ids:
+- G21-DATA-01
+- G21-DATA-02
+- G21-DATA-03
+- G21-DATA-04
+- G21-DATA-05
+- G21-LEARN-01
+- G21-LEARN-02
+- G21-KIC-01
+- G211-MEDIA-RETAIL-0811-EP001-FRONT
+- G211-DATA-RETAIL
 ---
 
 One recording family supports a detailed audit of frames, state mappings and an offline training run. The public material is **metadata only**; raw episodes and model checkpoints are not publicly downloadable here.
@@ -41,3 +53,23 @@ No controlled comparison establishes a learning advantage or closed-loop hardwar
 Use the pinned audit report to cite this metadata snapshot, verified 8 December 2026. Raw-data licensing, redistribution and model hosting require separate owner approval. There is no download button because no approved public package was verified.
 
 [Explore the research questions]({{< relref "/research" >}}) · [System context]({{< relref "/ecosystem" >}})
+
+
+## Retail hardware collection
+Historical retail collection in five batches. Versions remain separate from the 14-D PiPER and 51-episode reference families. Conversion usability is distinct from task success or generalization.
+
+{{< dataset-facts "retail-collection" >}}
+
+{{< evidence-table "Verified batch metadata" >}}
+
+| Batch | Episodes | Frames |
+| --- | ---: | ---: |
+| 0806 | 59 | 13,129 |
+| 0810 | 140 | 22,379 |
+| 0811 | 80 | 45,625 |
+| 0812 morning | 80 | 56,281 |
+| 0815 | 1 | 308 |
+
+{{< /evidence-table >}}
+{{< evidence-media "retail-0811-ep001-front" >}}
+Six active native QC reports each contain53 checks,6 skipped,0 errors/warnings/inconclusive. The owner has authorized publication of this reviewed data card and collection excerpt.

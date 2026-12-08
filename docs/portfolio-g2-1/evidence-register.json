@@ -1091,6 +1091,570 @@
       "public_url": "https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/docs/baseline1/README.md",
       "pinned_ref": "3761e40c231d8fa9fe2982837aea7842e7ec69d9",
       "validation_scope": "Ratified offline integration scope."
+    },
+    {
+      "claim_id": "G211-MEDIA-JOINT-RMS",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Across 48 recorded replay episodes; median and maximum per joint in degrees. Gripper distance error is a separate measure in millimetres.",
+      "claim_zh": "48条已记录回放，逐关节展示episode RMS的中位数和最大值，单位度。夹爪距离误差另以毫米统计。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#joint-rms",
+      "pinned_ref": "sha256:31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+      "source_date": "replay_1123_v2; offline source-result analysis",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "offline_data_analysis"
+      ],
+      "metric_definition": "Source-defined nonexclusiveoutcomes; per-episodeRMS jointdegrees separatefromgrippermm; reconstructed47releasepoints inmodel frame; storedmodelboxcoordinates,not inferredFK.",
+      "n_trials": null,
+      "n_samples": "50registered/48RMSrows/47releasepoints/2completeboxpaths; separate96evaluationrows=48distincthomeepisodes×2repeats",
+      "validation_scope": "replay_1123_v2; offline source-result analysis",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Registered50 vs replayed48 denominators; picked and placed are nonexclusive.",
+        "Reconstructed release point is not physical metrology.",
+        "Failure baseline is another run/input condition; no causal pooled comparison."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-RELEASE-POINTS",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "47 model-frame points reconstructed from source joint/gripper geometry, not physical metrology. Inner reference bounds are model geometry; centre-in-bounds does not establish whole-object containment.",
+      "claim_zh": "47个模型坐标系点，依据源关节/夹爪几何重建，不是物理测量。参考内边界属于模型几何；中心在边界内不等于整个物体完全容纳。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#release-points",
+      "pinned_ref": "sha256:31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+      "source_date": "replay_1123_v2; offline source-result analysis",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "offline_data_analysis"
+      ],
+      "metric_definition": "Source-defined nonexclusiveoutcomes; per-episodeRMS jointdegrees separatefromgrippermm; reconstructed47releasepoints inmodel frame; storedmodelboxcoordinates,not inferredFK.",
+      "n_trials": null,
+      "n_samples": "50registered/48RMSrows/47releasepoints/2completeboxpaths; separate96evaluationrows=48distincthomeepisodes×2repeats",
+      "validation_scope": "replay_1123_v2; offline source-result analysis",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Registered50 vs replayed48 denominators; picked and placed are nonexclusive.",
+        "Reconstructed release point is not physical metrology.",
+        "Failure baseline is another run/input condition; no causal pooled comparison."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-REPLAY-COVERAGE",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "50 registered episodes;48 replayed,2 without a grasp segment. Picked42/50,placed36/50,dropped0/50; outcome flags overlap and zero drops is not a safety result.",
+      "claim_zh": "登记50条，48条完成回放、2条无夹持段。picked42/50、placed36/50、dropped0/50；结果标记可重叠，零掉落不代表安全率。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#replay-coverage",
+      "pinned_ref": "sha256:31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+      "source_date": "replay_1123_v2; offline source-result analysis",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "offline_data_analysis"
+      ],
+      "metric_definition": "Source-defined nonexclusiveoutcomes; per-episodeRMS jointdegrees separatefromgrippermm; reconstructed47releasepoints inmodel frame; storedmodelboxcoordinates,not inferredFK.",
+      "n_trials": null,
+      "n_samples": "50registered/48RMSrows/47releasepoints/2completeboxpaths; separate96evaluationrows=48distincthomeepisodes×2repeats",
+      "validation_scope": "replay_1123_v2; offline source-result analysis",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Registered50 vs replayed48 denominators; picked and placed are nonexclusive.",
+        "Reconstructed release point is not physical metrology.",
+        "Failure baseline is another run/input condition; no causal pooled comparison."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-SUCCESS-FAILURE-TRAJECTORIES",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Complete box XY/Z records for episodes 8 and0, not inferred end-effector paths. Presentation time30 fps; source physics used33 × 1 ms steps per frame. Unequal durations remain visible.",
+      "claim_zh": "第8与第0条完整箱体XY/Z记录，不是推断的末端轨迹。展示时间按30fps，原仿真每帧33×1ms步；保留不同片长。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#success-failure-trajectories",
+      "pinned_ref": "sha256:31575850faba01d8ce924d5688ec1292eb19a1e104da5eedb1cb6c14c3b8bf55",
+      "source_date": "replay_1123_v2; offline source-result analysis",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "offline_data_analysis"
+      ],
+      "metric_definition": "Source-defined nonexclusiveoutcomes; per-episodeRMS jointdegrees separatefromgrippermm; reconstructed47releasepoints inmodel frame; storedmodelboxcoordinates,not inferredFK.",
+      "n_trials": null,
+      "n_samples": "50registered/48RMSrows/47releasepoints/2completeboxpaths; separate96evaluationrows=48distincthomeepisodes×2repeats",
+      "validation_scope": "replay_1123_v2; offline source-result analysis",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Registered50 vs replayed48 denominators; picked and placed are nonexclusive.",
+        "Reconstructed release point is not physical metrology.",
+        "Failure baseline is another run/input condition; no causal pooled comparison."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-AFTER_LIFT",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical lift still, initial supervised trial, 1 December 2026. Crop retains gripper,tray and target frame; people and unrelated table details removed. One observation, not repeatability or calibrated accuracy.",
+      "claim_zh": "2026年12月1日首次监督试验的抬升静帧。裁剪保留夹爪、托盘与目标框，移除现场人员及无关桌面细节。仅展示单次观察，不代表重复性或标定精度。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#after_lift",
+      "pinned_ref": "sha256:bdcb1c457305ed9325a5e17be0bd2da0d232a6a5706a4f870dcd77a845658314",
+      "source_date": "2026-12-01 initial supervised tray trial",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Qualitative original single supervised initial placement observation,not repeatability or accuracy",
+      "n_trials": null,
+      "n_samples": "One initial trial,not pooled with later failedretry",
+      "validation_scope": "2026-12-01 initial supervised tray trial",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Single initial supervised trial, not later retries.",
+        "No operation video source.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-AFTER_PLACE",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical placement still from the same initial trial. The source session records one placement and release; subsequent failed retries are separate evidence in the existing PiPER case.",
+      "claim_zh": "同一次首次试验的放置静帧。源会话记录了一次放置与松开；后续失败重试属于独立证据，保留在现有PiPER案例中。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#after_place",
+      "pinned_ref": "sha256:64eb7e12f120b7ed47693441648800e6f32c4513cfe4aad9b88961f3dae15dae",
+      "source_date": "2026-12-01 initial supervised tray trial",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Qualitative original single supervised initial placement observation,not repeatability or accuracy",
+      "n_trials": null,
+      "n_samples": "One initial trial,not pooled with later failedretry",
+      "validation_scope": "2026-12-01 initial supervised tray trial",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Single initial supervised trial, not later retries.",
+        "No operation video source.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-AFTER_PLACE_OVERLAY",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Existing cropped annotation of the initial placement still. Colored outlines are historical image projections, not an independent measurement or a tolerance acceptance test.",
+      "claim_zh": "首次放置静帧的既有局部标注。彩色轮廓属于历史图像投影，不是独立测量或装配公差验收。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#after_place_overlay",
+      "pinned_ref": "sha256:fbee1833396beba820aea74ca2c59dd39ba3ad2e7f408257665ec2ea0887be26",
+      "source_date": "2026-12-01 initial supervised tray trial",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Qualitative original single supervised initial placement observation,not repeatability or accuracy",
+      "n_trials": null,
+      "n_samples": "One initial trial,not pooled with later failedretry",
+      "validation_scope": "2026-12-01 initial supervised tray trial",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Single initial supervised trial, not later retries.",
+        "No operation video source.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-PIPER-EP001-LEFT_WRIST",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "claim_zh": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-left_wrist",
+      "pinned_ref": "sha256:f60d9c0cfdc951a0778c383a4eef3f442639aa892f4c3771cbed56b6a2793059",
+      "source_date": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Complete recorded episode,785frames at30fps; encoded PTS alignment only",
+      "n_trials": null,
+      "n_samples": "Single episode001,not a task-success sample",
+      "validation_scope": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Teleoperation vs policy collection not established by recorder manifest.",
+        "Physical left/right identity and capture-clock synchronization unverified; index alignment is a narrower result.",
+        "This is the 14-D 101-episode family, separate from the51-episode7-D reference."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-PIPER-EP001-RIGHT_WRIST",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "claim_zh": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-right_wrist",
+      "pinned_ref": "sha256:b0978af9371dabe8fd3860b5e625bc975fc506ea80d38e28561808b15868d04d",
+      "source_date": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Complete recorded episode,785frames at30fps; encoded PTS alignment only",
+      "n_trials": null,
+      "n_samples": "Single episode001,not a task-success sample",
+      "validation_scope": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Teleoperation vs policy collection not established by recorder manifest.",
+        "Physical left/right identity and capture-clock synchronization unverified; index alignment is a narrower result.",
+        "This is the 14-D 101-episode family, separate from the51-episode7-D reference."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-PIPER-EP001-TOP",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical PiPER-labelled hardware recording, episode 001. Camera roles follow metadata; physical arm identity and control provenance remain unverified. Multi-view candidate is index-aligned only.",
+      "claim_zh": "标注为PiPER的历史实机录制，第001条episode。相机角色沿用元数据；物理臂身份及控制方式来源尚未核验。多视角候选仅证明索引对齐。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#piper-ep001-top",
+      "pinned_ref": "sha256:906ade1d11fc01e4c0816406c7507fc676be073f721f49e7391509450ae26fdc",
+      "source_date": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "Complete recorded episode,785frames at30fps; encoded PTS alignment only",
+      "n_trials": null,
+      "n_samples": "Single episode001,not a task-success sample",
+      "validation_scope": "1124-100 / episode001 /785frames /30fps; camera names follow metadata",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Teleoperation vs policy collection not established by recorder manifest.",
+        "Physical left/right identity and capture-clock synchronization unverified; index alignment is a narrower result.",
+        "This is the 14-D 101-episode family, separate from the51-episode7-D reference."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-MUJOCO-EP00-NOT-PLACED",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "claim_zh": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep00-not-placed",
+      "pinned_ref": "sha256:9bb66a4c161d87293c0c6aa79b93f74c04e3a5701713b1ec2b3755f38a106252",
+      "source_date": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "simulation_replay"
+      ],
+      "metric_definition": "Placed requires simultaneously at final recorded frame: no contact with either finger,box centre inside model innerbounds,tilt<15degrees. Picked:doublefingercontact and bottomlift>3cm. Dropped:centreZ<0.30m.",
+      "n_trials": null,
+      "n_samples": "50registered,48replayed,2nograsp; outcome flags nonexclusive",
+      "validation_scope": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Recorded MuJoCo outcomes, not hardware policy execution.",
+        "Success/failure criteria and unequal durations retained; no truncation of terminal stage."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-MUJOCO-EP08-PLACED",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "claim_zh": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-ep08-placed",
+      "pinned_ref": "sha256:8dd5bbb55b17d9346781ebe74faf12a5ac91d52cf89a4ee0b510b9f3d9bad497",
+      "source_date": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "simulation_replay"
+      ],
+      "metric_definition": "Placed requires simultaneously at final recorded frame: no contact with either finger,box centre inside model innerbounds,tilt<15degrees. Picked:doublefingercontact and bottomlift>3cm. Dropped:centreZ<0.30m.",
+      "n_trials": null,
+      "n_samples": "50registered,48replayed,2nograsp; outcome flags nonexclusive",
+      "validation_scope": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Recorded MuJoCo outcomes, not hardware policy execution.",
+        "Success/failure criteria and unequal durations retained; no truncation of terminal stage."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-MUJOCO-SUCCESS-FAILURE-REVIEW",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical demonstration-driven MuJoCo stored-qpos playback. Complete episodes 8 and 0 use the same source criteria; shorter film holds its final frame in the optional comparison. At the final recorded frame, placed requires centre in model inner bounds, no finger contact and tilt <15 degrees; not complete-object containment or physical insertion.",
+      "claim_zh": "历史示范动作驱动的MuJoCo存储qpos回放。第8/0条保留完整片段并使用同一判据；可选对照中短片结束后保持末帧。placed要求最终记录帧同时满足：箱体中心在模型内沿范围、双指均无接触且倾斜小于15度，不代表整盒完全包含或物理插入。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#mujoco-success-failure-review",
+      "pinned_ref": "sha256:feba1d3a8c758f1dc19daeb1c699ad832573b59125d8e211ffecb29e40d337fe",
+      "source_date": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "simulation_replay"
+      ],
+      "metric_definition": "Placed requires simultaneously at final recorded frame: no contact with either finger,box centre inside model innerbounds,tilt<15degrees. Picked:doublefingercontact and bottomlift>3cm. Dropped:centreZ<0.30m.",
+      "n_trials": null,
+      "n_samples": "50registered,48replayed,2nograsp; outcome flags nonexclusive",
+      "validation_scope": "replay_1123_v2; stored-qpos playback; episodes8/0",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Recorded MuJoCo outcomes, not hardware policy execution.",
+        "Success/failure criteria and unequal durations retained; no truncation of terminal stage."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-RETAIL-0811-EP001-FRONT",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Historical hardware collection, 11 August 2026 batch, episode 001. Complete front-camera episode at recorded rate: 512 frames, 25 fps, 20.48 seconds. Collection evidence for one bottle task; batch usability is a conversion-quality assessment, not a success rate or generalization result.",
+      "claim_zh": "2026年8月11日批次的历史实机采集，第001条episode。前视角完整片段，512帧、25fps、20.48秒，保留原时间尺度。展示单一瓶装商品任务的采集过程；数据可用性属于转换质量判断，不代表任务成功率或泛化能力。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#retail-0811-ep001-front",
+      "pinned_ref": "sha256:b8e755f00e89794e3bccdc88b9d2e5b2d0c4dbd6e1a39637ecf949ea04e99074",
+      "source_date": "2026-08-11 collection /episode001 /512frames /25fps",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "hardware_observation"
+      ],
+      "metric_definition": "LeRobot episode/frame totals vs native startup-frame trim; QC usability,not tasksuccess",
+      "n_trials": null,
+      "n_samples": "Five LeRobotbatch360episodes137722frames; selectedep001512frames; nativeversion same360episodes137522frames",
+      "validation_scope": "2026-08-11 collection /episode001 /512frames /25fps",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "53 checks per active native dataset,6 skipped; usability/conversion assessment, not all-task success or generalization",
+        "Not combined with PiPER14D or51-episode7D reference family",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-CAPTURE",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "PiPER archive workspace while the runtime remains bound to ArmPi simulation. Capture is unavailable; machine/profile/configuration details are hidden without removing the unavailable state.",
+      "claim_zh": "运行时仍绑定ArmPi模拟时的PiPER档案工作区。采集不可用；遮挡机器、档案与配置细节，保留不可用状态。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-capture",
+      "pinned_ref": "sha256:bb255d68538716ecf6ebd583ff6b6de2d4230e6d7e2eebdbf8c2ae89ccd52fce",
+      "source_date": "Existing Playwright Chromium capture; source production build",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing Playwright Chromium capture; source production build",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-CONTROL",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Joint-control interface with Mock feedback and no control authority. The screenshot demonstrates interface structure, not robot motion or field acceptance.",
+      "claim_zh": "Mock反馈且无控制权的关节控制界面。只展示界面结构，不证明机器人运动或现场验收。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-control",
+      "pinned_ref": "sha256:e1cfea89713b7c741c4ea20d253476d3e88c3a21861db9b1bb31c92dd1e9185f",
+      "source_date": "Existing Playwright Chromium capture; source production build",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing Playwright Chromium capture; source production build",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-DEVICES",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Device catalog and connection topology with synthetic examples. Instance identifiers and endpoint are hidden; unknown and unverified states remain visible.",
+      "claim_zh": "合成示例下的设备目录与连接拓扑。遮挡实例标识和端点，保留未知与待核验状态。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-devices",
+      "pinned_ref": "sha256:e6e018228607d28dde16eb80dbe08569d35005089d2b907ec6e427c6ffcecdb3",
+      "source_date": "Existing Playwright Chromium capture; source production build",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing Playwright Chromium capture; source production build",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-DIAGNOSTICS",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Diagnostics and operator-session interface in Mock mode. Configuration details are hidden; unavailable gateway and non-execution state are preserved.",
+      "claim_zh": "Mock模式下的诊断与操作会话界面。遮挡配置细节，保留网关未配置及非执行状态。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-diagnostics",
+      "pinned_ref": "sha256:0eb2b8e881769cddb4957d6c2757bf7e2c778fdfb3d780c5916160b75332ad37",
+      "source_date": "Existing Playwright Chromium capture; source production build",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing Playwright Chromium capture; source production build",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-OVERVIEW",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Overview of an isolated Mock software runtime. Device identifier and camera topics are hidden; simulation, no control authority and mock camera labels remain visible.",
+      "claim_zh": "隔离Mock软件运行的总览。遮挡设备标识与相机话题；保留模拟、无控制权及Mock相机标签。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-overview",
+      "pinned_ref": "sha256:bec8339b3eacae02a3d741117ccb8e47aa29092d9292324050d5075bfae683fe",
+      "source_date": "Existing Playwright Chromium capture; source production build",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing Playwright Chromium capture; source production build",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-MEDIA-STUDIO-TRAJECTORY",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "Actual srp.8 native screenshot: trajectory inspector using synthetic example data. Identifier hidden; simulation truth and radian units retained. These UI values are not research results.",
+      "claim_zh": "真实srp.8原生窗口截图：轨迹检查器使用合成示例数据。遮挡标识，保留模拟真值与弧度单位；界面数值不作为研究结果。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-trajectory",
+      "pinned_ref": "sha256:7d46ac62c509fdf17b7708970d15a3d60578649970e69974d31acdbc55a4a300",
+      "source_date": "Existing GTK WebKit capture; srp.8",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Existing GTK WebKit capture; srp.8",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "G211-DATA-RETAIL",
+      "candidate_page": "/datasets/",
+      "claim_en": "Five separately tracked retail LeRobot batches contain360episodes and137722frames at25fps; the same native episodes contain137522frames after startup trimming.",
+      "claim_zh": "五个分别记录的商超LeRobot批次共360条episode、137722帧、25fps；同批native版本裁掉启动帧后为137522帧。",
+      "source_kind": "Reconciled source metadata and conversion quality reports",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#retail-collection",
+      "pinned_ref": "sha256:8a0c44748217ab6db6d798dc8511594b79b6d79c598122f3b6a6f1b11c7d0e4f",
+      "source_date": "2026-08-06 to2026-08-15; conversion review2026-12-06/07",
+      "verified_at": "2026-12-08",
+      "evidence_mode": [
+        "offline_data_analysis"
+      ],
+      "metric_definition": "Episode and frame count by version,not a task-success metric.",
+      "n_trials": null,
+      "n_samples": 360,
+      "validation_scope": "Five LeRobot output metadata/episode tables and six active native quality reports.",
+      "contribution": "Lineage reconciliation and website data-card presentation.",
+      "limitations": [
+        "No cross-family total.",
+        "Conversion usability is not policy generalization or all-task success.",
+        "Raw data are not distributed in this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner authorized the reviewed data statistics and collection excerpt."
     }
   ],
   "additional_sources": [

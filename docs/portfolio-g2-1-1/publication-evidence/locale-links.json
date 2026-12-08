@@ -1,0 +1,20 @@
+[
+  {
+    "from": "/en/projects/studio/",
+    "path": "/en/evidence/sources/",
+    "lang": "en-US",
+    "anchor": true
+  },
+  {
+    "from": "/en/datasets/",
+    "path": "/en/evidence/sources/",
+    "lang": "en-US",
+    "anchor": true
+  },
+  {
+    "from": "/en/evidence/recorded-replay/",
+    "path": "/en/evidence/sources/",
+    "lang": "en-US",
+    "anchor": true
+  }
+]

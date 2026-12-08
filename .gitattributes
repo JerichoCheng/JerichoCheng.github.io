@@ -1,0 +1,5 @@
+# Preserve reviewed generated artifact bytes across checkouts.
+# Matplotlib writes legal trailing separators inside SVG path attributes.
+static/media/evidence/charts/*.svg -text whitespace=-blank-at-eol
+# Python's CSV writer uses RFC 4180 CRLF; retain it and validate all other whitespace.
+docs/portfolio-g2-1-1/research/replay-trajectories.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

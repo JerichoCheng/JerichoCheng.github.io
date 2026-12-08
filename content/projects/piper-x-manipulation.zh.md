@@ -27,6 +27,9 @@ claim_ids:
 - PX-04
 - PX-05
 - PX-07
+- G211-MEDIA-AFTER_LIFT
+- G211-MEDIA-AFTER_PLACE
+- G211-MEDIA-AFTER_PLACE_OVERLAY
 public_evidence:
 - title: 首次监督托盘记录
   url: https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md
@@ -95,3 +98,12 @@ PiPER X 托盘任务连接 cell 坐标目标、监督运动与实际落座观察
 
 ## 下一步 {#next-steps}
 下一次实物评估前，先独立测量 cell/框架变换，定义落座与释放后留持判据，并为每次尝试同时保留指令和任务结果。之后可在相同扰动条件下，比较固定位姿放置与末端视觉修正。
+
+
+## 历史静帧
+仅对应首次监督试验。以下为局部静帧，后续失败重试保留在上文。
+{{< evidence-media "after_lift" >}}
+{{< evidence-media "after_place" >}}
+{{< evidence-media "after_place_overlay" >}}
+
+[Recorded camera episode / 历史相机片段](/evidence/piper-recordings/) · [Recorded simulation replay / 历史仿真回放](/evidence/recorded-replay/)

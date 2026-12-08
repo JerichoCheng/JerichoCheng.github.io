@@ -30,6 +30,12 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
+- G211-MEDIA-STUDIO-OVERVIEW
+- G211-MEDIA-STUDIO-DEVICES
+- G211-MEDIA-STUDIO-CONTROL
+- G211-MEDIA-STUDIO-CAPTURE
+- G211-MEDIA-STUDIO-TRAJECTORY
+- G211-MEDIA-STUDIO-DIAGNOSTICS
 public_evidence:
 - title: Console source and status
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
@@ -73,6 +79,9 @@ related:
 ## Overview {#overview}
 JCHENG Studio brings device workspaces, operator sessions and diagnostic evidence into one console. It sends intent through the System gateway, while System owns execution. The latest addition reads KIC (kinematic-consistency) diagnostic files locally, without a configured gateway.
 
+## Software in view {#software}
+{{< evidence-media "studio-overview" >}}
+
 ## Problem and motivation {#problem}
 Operators need to distinguish requested motion, measured state and the context of a recorded session. A device switch or replay should not leave an old command or stale diagnostic looking current. Studio organizes those concerns around a device workspace rather than a collection of unrelated tools.
 
@@ -103,6 +112,15 @@ I submitted the console-hardening and local KIC-viewer changes. The work include
 
 The historical step used the software and contract versions identified in its report. It is not evidence that today's trajectory builder passes its schema, or that a manipulation task succeeds.
 
+## Workflow screens
+{{< evidence-gallery >}}
+{{< evidence-media "studio-devices" >}}
+{{< evidence-media "studio-control" >}}
+{{< evidence-media "studio-capture" >}}
+{{< evidence-media "studio-trajectory" >}}
+{{< evidence-media "studio-diagnostics" >}}
+{{< /evidence-gallery >}}
+
 ## Failure cases and limitations {#limitations}
 {{< evidence-table "Evidence table 2" >}}
 
@@ -114,7 +132,7 @@ The historical step used the software and contract versions identified in its re
 
 {{< /evidence-table >}}
 
-No current production replay path is claimed. The historical step did not test stop latency, gripper behavior, task success or repeated operation. A public source tag exists, but no approved binary download or real UI screenshot is offered here.
+No current production replay path is claimed. The historical step did not test stop latency, gripper behavior, task success or repeated operation. A public source tag exists; the Mock screenshots on this page are separate from the historical validation. No approved binary download is offered.
 
 ## Next steps {#next-steps}
 Resolve the command-shape decision against the canonical schema, then rerun the complete adapter/mock path before separately authorized hardware evaluation. Extend diagnostic examples only with approved, sanitized files and explicit model/physical scope.
