@@ -1,0 +1,8 @@
+{{ with site.Params.giscus }}
+  {{ if and .repo .repoID .category .categoryID }}
+    <script src="https://giscus.app/client.js" data-repo="{{ .repo }}" data-repo-id="{{ .repoID }}"
+      data-category="{{ .category }}" data-category-id="{{ .categoryID }}" data-mapping="pathname"
+      data-theme="preferred_color_scheme" data-lang="{{ site.Language.Lang }}"
+      crossorigin="anonymous" async></script>
+  {{ end }}
+{{ end }}

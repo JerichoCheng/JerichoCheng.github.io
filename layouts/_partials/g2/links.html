@@ -1,0 +1,9 @@
+<ul class="site-links">
+  {{ range site.Menus.main }}
+    {{ $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}
+    {{ if and (eq .Identifier "projects") (eq $.Section "projects") }}{{ $current = true }}{{ end }}
+    {{ if and (eq .Identifier "writing") (in (slice "posts" "tags" "categories") $.Section) }}{{ $current = true }}{{ end }}
+    {{ if and (eq .Identifier "about") (eq $.Path "/cv") }}{{ $current = true }}{{ end }}
+    <li><a href="{{ .URL }}"{{ if $current }} aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}location{{ end }}"{{ end }}>{{ .Name }}</a></li>
+  {{ end }}
+</ul>

@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ $t := index hugo.Data.home .Language.Lang }}
+<section class="home-hero" aria-labelledby="home-title">
+  <div class="hero-intro">
+    <p class="subject-line">{{ $t.focus }}</p>
+    <h1 id="home-title">{{ $t.name }}</h1>
+    <p class="other-name" lang="{{ $t.secondary_lang }}">{{ $t.secondary_name }}</p>
+    <p class="hero-lede">{{ $t.intro }}</p>
+    <div class="action-group">
+      <a class="action-primary" href="#selected-work">{{ i18n "g2_projects" }} <span aria-hidden="true">↓</span></a>
+      {{ with site.GetPage "/cv" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_cv" }}</a>{{ end }}
+    </div>
+  </div>
+  {{ partial "g2/pick-place.html" (dict "text" $t "link" true) }}
+</section>
+<section id="selected-work" class="home-section" aria-labelledby="work-title">
+  <div class="section-heading">
+    <h2 id="work-title">{{ i18n "g2_projects" }}</h2>
+    {{ with site.GetPage "/projects" }}<a class="action-link" href="{{ .RelPermalink }}">{{ i18n "g2_all_projects" }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </div>
+  {{ partial "g2/project-list.html" (where (where site.RegularPages "Section" "projects") "Params.featured" true).ByWeight }}
+</section>
+<section class="home-section home-feature" aria-labelledby="flagship-title">
+  <div>
+    <p class="subject-line">JCHENG Robotics</p>
+    <h2 id="flagship-title">{{ $t.flagship }}</h2>
+    <p>{{ $t.flagship_text }}</p>
+    {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </div>
+  {{ partial "g2/flow.html" (dict "lang" .Language.Lang "compact" true) }}
+</section>
+<div class="home-section home-notes">
+  <section>
+    <h2>{{ $t.research }}</h2>
+    <p>{{ $t.research_text }}</p>
+    {{ with site.GetPage "/research" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.research_link }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </section>
+  <section>
+    <h2>{{ i18n "g2_writing" }}</h2>
+    {{ $post := site.GetPage "/posts/ros2-arm-overview" }}
+    {{ if not $post }}{{ $post = hugo.Sites.Default.GetPage "/posts/ros2-arm-overview" }}{{ end }}
+    {{ with $post }}
+    <p><a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a>{{ if ne $.Language.Lang .Language.Lang }} <span class="muted">(Chinese, English abstract)</span>{{ end }}</p>
+    {{ end }}
+    {{ with site.GetPage "/posts" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.writing_link }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </section>
+</div>
+<div class="milestone">
+  <h2>{{ i18n "g2_updated" }}</h2>
+  <time datetime="2026-11-28">2026-11-28</time>
+  <a href="https://github.com/JCHENG-Robotics/.github/pull/40">{{ $t.milestone }} <span aria-hidden="true">↗</span></a>
+</div>
+{{ end }}

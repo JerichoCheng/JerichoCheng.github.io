@@ -1,0 +1,28 @@
+en:
+  heading: Intent, execution and evidence
+  lanes:
+    - name: Execution path
+      nodes:
+        - {name: "Studio", detail: "Operator intent", id: studio}
+        - {name: "System", detail: "Validate and arbitrate", id: system}
+        - {name: "Hardware bridge", detail: "Publish and read back", id: system}
+    - name: Offline evidence path
+      nodes:
+        - {name: "Recorded trial", detail: "Dataset digest", id: benchmark}
+        - {name: "Benchmark", detail: "Apply suite", id: benchmark}
+        - {name: "Report", detail: "Result and limits", id: benchmark}
+  caption: Solid arrows show documented paths. The file-based evaluation lane runs separately from the motion path.
+zh:
+  heading: 意图、执行与证据
+  lanes:
+    - name: 执行链路
+      nodes:
+        - {name: Studio, detail: 操作员意图, id: studio}
+        - {name: System, detail: 核验与仲裁, id: system}
+        - {name: 硬件桥接, detail: 发布与读回, id: system}
+    - name: 离线证据链路
+      nodes:
+        - {name: 历史试验, detail: 数据集摘要, id: benchmark}
+        - {name: 基准工具, detail: 按套件评分, id: benchmark}
+        - {name: 报告, detail: 结果与局限, id: benchmark}
+  caption: 实线箭头表示公开资料记录的链路。基于文件的评估链路独立于运动执行。

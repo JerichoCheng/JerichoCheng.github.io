@@ -1,0 +1,26 @@
+{{ define "main" }}
+{{ partial "g2/page-intro.html" . }}
+{{ partial "g2/writing-tools.html" . }}
+{{ $paginator := .Paginate .RegularPages.ByDate.Reverse }}
+{{ $posts := $paginator.Pages }}
+{{ if not $posts }}
+  {{ $posts = hugo.Sites.Default.GetPage "/posts" }}
+  {{ $posts = $posts.RegularPages.ByDate.Reverse }}
+{{ end }}
+<div class="writing-list">
+  {{ range $posts }}
+    <article lang="{{ .Language.Locale }}">
+      <p class="field-label"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></p>
+      <h2><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a></h2>
+      <p>{{ .Summary }}</p>
+      {{ if ne $.Language.Lang .Language.Lang }}<p class="field-label" lang="{{ $.Language.Locale }}">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
+    </article>
+  {{ end }}
+</div>
+{{ if gt $paginator.TotalPages 1 }}
+<nav class="pagination" aria-label="{{ i18n "g2_writing" }}">
+  {{ with $paginator.Prev }}<a class="prev" rel="prev" href="{{ .URL }}">← {{ i18n "prev_page" }}</a>{{ end }}
+  {{ with $paginator.Next }}<a class="next" rel="next" href="{{ .URL }}">{{ i18n "next_page" }} →</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

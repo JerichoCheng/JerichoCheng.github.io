@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="error-page">
+  <p class="subject-line">404</p>
+  <h1>{{ i18n "g2_not_found" }}</h1>
+  <p class="page-lede">{{ i18n "g2_not_found_text" }}</p>
+  <div class="action-group">
+    {{ with site.GetPage "/projects" }}<a class="action-primary" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    {{ with site.GetPage "/search" }}<a class="action-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,16 @@
+<footer class="site-footer g2-container">
+  <div class="footer-inner">
+    <p>© {{ now.Year }} Jericho Cheng</p>
+    <nav aria-label="{{ i18n "g2_footer" }}">
+      {{ with site.GetPage "/cv" }}<a href="{{ .RelPermalink }}">{{ i18n "g2_cv" }}</a>{{ end }}
+      {{ with site.GetPage "/archives" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+      {{ with site.Home.OutputFormats.Get "RSS" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+      <a href="https://github.com/JerichoCheng">GitHub</a>
+      <a href="#top">{{ i18n "g2_top" }} <span aria-hidden="true">↑</span></a>
+    </nav>
+  </div>
+  <p class="site-credit"><a href="https://gohugo.io/">Hugo</a> · <a href="https://github.com/adityatelange/hugo-PaperMod/">PaperMod</a></p>
+</footer>
+{{ if and .IsPage (.Param "ShowCodeCopyButtons") }}
+<script defer src="{{ "js/code-copy.js" | relURL }}" data-copy="{{ i18n "code_copy" | default "Copy" }}" data-copied="{{ i18n "code_copied" | default "Copied" }}" data-failed="{{ i18n "g2_copy_failed" }}"></script>
+{{ end }}

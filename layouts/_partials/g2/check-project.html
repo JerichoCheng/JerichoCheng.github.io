@@ -1,0 +1,27 @@
+{{ $p := .Params }}
+{{ range slice "id" "status" "validation_modes" "role" "period" "last_verified" "public_evidence" "limitations" "summary" }}
+  {{ if not (index $p .) }}{{ errorf "Project %s needs %s" $.Path . }}{{ end }}
+{{ end }}
+{{ if not (and .Title .Description (eq $p.id .File.TranslationBaseName) .IsTranslated (isset $p "featured")) }}
+  {{ errorf "Project %s needs a shared ID, a translation, a featured flag, and localized title and description" .Path }}
+{{ end }}
+{{ if not (in (slice "planned" "in-development" "offline-validated" "simulation-validated" "hardware-validated" "archived") $p.status) }}
+  {{ errorf "Unknown status %q for %s" $p.status .Path }}
+{{ end }}
+{{ range $p.validation_modes }}
+  {{ if not (in (slice "offline" "simulation" "hardware") .) }}{{ errorf "Unknown validation mode %q for %s" . $.Path }}{{ end }}
+{{ end }}
+{{ if not (findRE "^\\d{4}-\\d{2}-\\d{2}$" $p.last_verified) }}
+  {{ errorf "Project %s needs a verification date in YYYY-MM-DD format" .Path }}
+{{ end }}
+{{ range $p.public_evidence }}
+  {{ if not (and .title .kind .scope .pinned_ref (ne (not .url) (not .page))) }}
+    {{ errorf "Project %s needs complete evidence with either a public URL or a site page" $.Path }}
+  {{ end }}
+  {{ with .url }}
+    {{ if ne (urls.Parse .).Scheme "https" }}{{ errorf "Project %s requires HTTPS evidence links" $.Path }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ range $p.media }}
+  {{ if not (and .path .alt .source .rights .mode) }}{{ errorf "Project %s needs complete media provenance" $.Path }}{{ end }}
+{{ end }}

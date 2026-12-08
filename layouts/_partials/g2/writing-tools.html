@@ -1,0 +1,6 @@
+<nav class="writing-tools" aria-label="{{ i18n "g2_writing_tools" }}">
+  {{ with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}">{{ i18n "g2_tags" }}</a>{{ end }}
+  {{ with site.GetPage "/archives" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  {{ with site.GetPage "/search" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  {{ with .OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
+</nav>
