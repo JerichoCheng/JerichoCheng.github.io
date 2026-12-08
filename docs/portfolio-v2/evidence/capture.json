@@ -1,0 +1,1442 @@
+{
+  "browser": "159.0.8154.6",
+  "routes": [
+    "/404.html",
+    "/about/",
+    "/archives/",
+    "/categories/",
+    "/categories/技术复盘/",
+    "/cv/",
+    "/ecosystem/",
+    "/en/404.html",
+    "/en/about/",
+    "/en/archives/",
+    "/en/categories/",
+    "/en/cv/",
+    "/en/ecosystem/",
+    "/en/",
+    "/en/posts/",
+    "/en/projects/",
+    "/en/projects/offline-replay/",
+    "/en/projects/ros2-pick-place/",
+    "/en/research/",
+    "/en/search/",
+    "/en/tags/",
+    "/",
+    "/posts/",
+    "/posts/ros2-arm-overview/",
+    "/projects/",
+    "/projects/offline-replay/",
+    "/projects/ros2-pick-place/",
+    "/research/",
+    "/search/",
+    "/tags/c++/",
+    "/tags/",
+    "/tags/moveit2/",
+    "/tags/robotics/",
+    "/tags/ros2/",
+    "/tags/机械臂/"
+  ],
+  "rows": [
+    {
+      "route": "/404.html",
+      "width": 1440,
+      "status": 200,
+      "title": "404 Page not found | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "status": 200,
+      "title": "关于 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/archives/",
+      "width": 1440,
+      "status": 200,
+      "title": "归档 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/",
+      "width": 1440,
+      "status": 200,
+      "title": "Categories | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "width": 1440,
+      "status": 200,
+      "title": "技术复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/cv/",
+      "width": 1440,
+      "status": 200,
+      "title": "简历与联系 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/ecosystem/",
+      "width": 1440,
+      "status": 200,
+      "title": "JCHENG Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/404.html",
+      "width": 1440,
+      "status": 200,
+      "title": "404 Page not found | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/about/",
+      "width": 1440,
+      "status": 200,
+      "title": "About | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/archives/",
+      "width": 1440,
+      "status": 200,
+      "title": "Archive | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/categories/",
+      "width": 1440,
+      "status": 200,
+      "title": "Categories | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/cv/",
+      "width": 1440,
+      "status": 200,
+      "title": "CV & contact | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/ecosystem/",
+      "width": 1440,
+      "status": 200,
+      "title": "JCHENG Robotics | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/",
+      "width": 1440,
+      "status": 200,
+      "title": "Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/posts/",
+      "width": 1440,
+      "status": 200,
+      "title": "Writing | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/",
+      "width": 1440,
+      "status": 200,
+      "title": "Projects | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "width": 1440,
+      "status": 200,
+      "title": "Auditing an offline robotics replay | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "width": 1440,
+      "status": 200,
+      "title": "Pick-and-place with ROS 2 | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/research/",
+      "width": 1440,
+      "status": 200,
+      "title": "Research | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/search/",
+      "width": 1440,
+      "status": 200,
+      "title": "Search | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/tags/",
+      "width": 1440,
+      "status": 200,
+      "title": "Tags | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "title": "程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/",
+      "width": 1440,
+      "status": 200,
+      "title": "技术写作 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "width": 1440,
+      "status": 200,
+      "title": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/",
+      "width": 1440,
+      "status": 200,
+      "title": "项目 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "width": 1440,
+      "status": 200,
+      "title": "机器人离线回放核验 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "width": 1440,
+      "status": 200,
+      "title": "ROS 2 机械臂抓取与放置 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/research/",
+      "width": 1440,
+      "status": 200,
+      "title": "研究 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/search/",
+      "width": 1440,
+      "status": 200,
+      "title": "搜索 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/c++/",
+      "width": 1440,
+      "status": 200,
+      "title": "C++ | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/",
+      "width": 1440,
+      "status": 200,
+      "title": "Tags | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/moveit2/",
+      "width": 1440,
+      "status": 200,
+      "title": "MoveIt2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/robotics/",
+      "width": 1440,
+      "status": 200,
+      "title": "Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/ros2/",
+      "width": 1440,
+      "status": 200,
+      "title": "ROS2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/机械臂/",
+      "width": 1440,
+      "status": 200,
+      "title": "机械臂 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/404.html",
+      "width": 1024,
+      "status": 200,
+      "title": "404 Page not found | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/about/",
+      "width": 1024,
+      "status": 200,
+      "title": "关于 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/archives/",
+      "width": 1024,
+      "status": 200,
+      "title": "归档 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/",
+      "width": 1024,
+      "status": 200,
+      "title": "Categories | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "width": 1024,
+      "status": 200,
+      "title": "技术复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/cv/",
+      "width": 1024,
+      "status": 200,
+      "title": "简历与联系 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/ecosystem/",
+      "width": 1024,
+      "status": 200,
+      "title": "JCHENG Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/404.html",
+      "width": 1024,
+      "status": 200,
+      "title": "404 Page not found | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/about/",
+      "width": 1024,
+      "status": 200,
+      "title": "About | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/archives/",
+      "width": 1024,
+      "status": 200,
+      "title": "Archive | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/categories/",
+      "width": 1024,
+      "status": 200,
+      "title": "Categories | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/cv/",
+      "width": 1024,
+      "status": 200,
+      "title": "CV & contact | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/ecosystem/",
+      "width": 1024,
+      "status": 200,
+      "title": "JCHENG Robotics | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/",
+      "width": 1024,
+      "status": 200,
+      "title": "Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/posts/",
+      "width": 1024,
+      "status": 200,
+      "title": "Writing | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/",
+      "width": 1024,
+      "status": 200,
+      "title": "Projects | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "width": 1024,
+      "status": 200,
+      "title": "Auditing an offline robotics replay | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "width": 1024,
+      "status": 200,
+      "title": "Pick-and-place with ROS 2 | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/research/",
+      "width": 1024,
+      "status": 200,
+      "title": "Research | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/search/",
+      "width": 1024,
+      "status": 200,
+      "title": "Search | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/tags/",
+      "width": 1024,
+      "status": 200,
+      "title": "Tags | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "status": 200,
+      "title": "程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/",
+      "width": 1024,
+      "status": 200,
+      "title": "技术写作 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "width": 1024,
+      "status": 200,
+      "title": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/",
+      "width": 1024,
+      "status": 200,
+      "title": "项目 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "width": 1024,
+      "status": 200,
+      "title": "机器人离线回放核验 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "width": 1024,
+      "status": 200,
+      "title": "ROS 2 机械臂抓取与放置 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/research/",
+      "width": 1024,
+      "status": 200,
+      "title": "研究 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/search/",
+      "width": 1024,
+      "status": 200,
+      "title": "搜索 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/c++/",
+      "width": 1024,
+      "status": 200,
+      "title": "C++ | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/",
+      "width": 1024,
+      "status": 200,
+      "title": "Tags | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/moveit2/",
+      "width": 1024,
+      "status": 200,
+      "title": "MoveIt2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/robotics/",
+      "width": 1024,
+      "status": 200,
+      "title": "Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/ros2/",
+      "width": 1024,
+      "status": 200,
+      "title": "ROS2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/机械臂/",
+      "width": 1024,
+      "status": 200,
+      "title": "机械臂 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/404.html",
+      "width": 768,
+      "status": 200,
+      "title": "404 Page not found | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "status": 200,
+      "title": "关于 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/archives/",
+      "width": 768,
+      "status": 200,
+      "title": "归档 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/",
+      "width": 768,
+      "status": 200,
+      "title": "Categories | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "width": 768,
+      "status": 200,
+      "title": "技术复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/cv/",
+      "width": 768,
+      "status": 200,
+      "title": "简历与联系 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/ecosystem/",
+      "width": 768,
+      "status": 200,
+      "title": "JCHENG Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/404.html",
+      "width": 768,
+      "status": 200,
+      "title": "404 Page not found | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/about/",
+      "width": 768,
+      "status": 200,
+      "title": "About | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/archives/",
+      "width": 768,
+      "status": 200,
+      "title": "Archive | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/categories/",
+      "width": 768,
+      "status": 200,
+      "title": "Categories | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/cv/",
+      "width": 768,
+      "status": 200,
+      "title": "CV & contact | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/ecosystem/",
+      "width": 768,
+      "status": 200,
+      "title": "JCHENG Robotics | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/",
+      "width": 768,
+      "status": 200,
+      "title": "Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/posts/",
+      "width": 768,
+      "status": 200,
+      "title": "Writing | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/",
+      "width": 768,
+      "status": 200,
+      "title": "Projects | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "width": 768,
+      "status": 200,
+      "title": "Auditing an offline robotics replay | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "width": 768,
+      "status": 200,
+      "title": "Pick-and-place with ROS 2 | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/research/",
+      "width": 768,
+      "status": 200,
+      "title": "Research | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/search/",
+      "width": 768,
+      "status": 200,
+      "title": "Search | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/tags/",
+      "width": 768,
+      "status": 200,
+      "title": "Tags | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "status": 200,
+      "title": "程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/",
+      "width": 768,
+      "status": 200,
+      "title": "技术写作 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "width": 768,
+      "status": 200,
+      "title": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/",
+      "width": 768,
+      "status": 200,
+      "title": "项目 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "width": 768,
+      "status": 200,
+      "title": "机器人离线回放核验 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "width": 768,
+      "status": 200,
+      "title": "ROS 2 机械臂抓取与放置 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/research/",
+      "width": 768,
+      "status": 200,
+      "title": "研究 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/search/",
+      "width": 768,
+      "status": 200,
+      "title": "搜索 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/c++/",
+      "width": 768,
+      "status": 200,
+      "title": "C++ | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/",
+      "width": 768,
+      "status": 200,
+      "title": "Tags | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/moveit2/",
+      "width": 768,
+      "status": 200,
+      "title": "MoveIt2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/robotics/",
+      "width": 768,
+      "status": 200,
+      "title": "Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/ros2/",
+      "width": 768,
+      "status": 200,
+      "title": "ROS2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/机械臂/",
+      "width": 768,
+      "status": 200,
+      "title": "机械臂 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/404.html",
+      "width": 390,
+      "status": 200,
+      "title": "404 Page not found | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/about/",
+      "width": 390,
+      "status": 200,
+      "title": "关于 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/archives/",
+      "width": 390,
+      "status": 200,
+      "title": "归档 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/",
+      "width": 390,
+      "status": 200,
+      "title": "Categories | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "width": 390,
+      "status": 200,
+      "title": "技术复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/cv/",
+      "width": 390,
+      "status": 200,
+      "title": "简历与联系 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/ecosystem/",
+      "width": 390,
+      "status": 200,
+      "title": "JCHENG Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/404.html",
+      "width": 390,
+      "status": 200,
+      "title": "404 Page not found | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/about/",
+      "width": 390,
+      "status": 200,
+      "title": "About | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/archives/",
+      "width": 390,
+      "status": 200,
+      "title": "Archive | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/categories/",
+      "width": 390,
+      "status": 200,
+      "title": "Categories | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/cv/",
+      "width": 390,
+      "status": 200,
+      "title": "CV & contact | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/ecosystem/",
+      "width": 390,
+      "status": 200,
+      "title": "JCHENG Robotics | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/",
+      "width": 390,
+      "status": 200,
+      "title": "Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/posts/",
+      "width": 390,
+      "status": 200,
+      "title": "Writing | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/",
+      "width": 390,
+      "status": 200,
+      "title": "Projects | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "width": 390,
+      "status": 200,
+      "title": "Auditing an offline robotics replay | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "width": 390,
+      "status": 200,
+      "title": "Pick-and-place with ROS 2 | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/research/",
+      "width": 390,
+      "status": 200,
+      "title": "Research | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/search/",
+      "width": 390,
+      "status": 200,
+      "title": "Search | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/tags/",
+      "width": 390,
+      "status": 200,
+      "title": "Tags | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "title": "程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/",
+      "width": 390,
+      "status": 200,
+      "title": "技术写作 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "width": 390,
+      "status": 200,
+      "title": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/",
+      "width": 390,
+      "status": 200,
+      "title": "项目 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "width": 390,
+      "status": 200,
+      "title": "机器人离线回放核验 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "width": 390,
+      "status": 200,
+      "title": "ROS 2 机械臂抓取与放置 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/research/",
+      "width": 390,
+      "status": 200,
+      "title": "研究 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/search/",
+      "width": 390,
+      "status": 200,
+      "title": "搜索 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/c++/",
+      "width": 390,
+      "status": 200,
+      "title": "C++ | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/",
+      "width": 390,
+      "status": 200,
+      "title": "Tags | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/moveit2/",
+      "width": 390,
+      "status": 200,
+      "title": "MoveIt2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/robotics/",
+      "width": 390,
+      "status": 200,
+      "title": "Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/ros2/",
+      "width": 390,
+      "status": 200,
+      "title": "ROS2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/机械臂/",
+      "width": 390,
+      "status": 200,
+      "title": "机械臂 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/404.html",
+      "width": 320,
+      "status": 200,
+      "title": "404 Page not found | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "status": 200,
+      "title": "关于 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/archives/",
+      "width": 320,
+      "status": 200,
+      "title": "归档 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/",
+      "width": 320,
+      "status": 200,
+      "title": "Categories | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/categories/技术复盘/",
+      "width": 320,
+      "status": 200,
+      "title": "技术复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/cv/",
+      "width": 320,
+      "status": 200,
+      "title": "简历与联系 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/ecosystem/",
+      "width": 320,
+      "status": 200,
+      "title": "JCHENG Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/404.html",
+      "width": 320,
+      "status": 200,
+      "title": "404 Page not found | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/about/",
+      "width": 320,
+      "status": 200,
+      "title": "About | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/archives/",
+      "width": 320,
+      "status": 200,
+      "title": "Archive | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/categories/",
+      "width": 320,
+      "status": 200,
+      "title": "Categories | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/cv/",
+      "width": 320,
+      "status": 200,
+      "title": "CV & contact | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/ecosystem/",
+      "width": 320,
+      "status": 200,
+      "title": "JCHENG Robotics | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/",
+      "width": 320,
+      "status": 200,
+      "title": "Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/posts/",
+      "width": 320,
+      "status": 200,
+      "title": "Writing | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/",
+      "width": 320,
+      "status": 200,
+      "title": "Projects | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/offline-replay/",
+      "width": 320,
+      "status": 200,
+      "title": "Auditing an offline robotics replay | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/projects/ros2-pick-place/",
+      "width": 320,
+      "status": 200,
+      "title": "Pick-and-place with ROS 2 | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/research/",
+      "width": 320,
+      "status": 200,
+      "title": "Research | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/search/",
+      "width": 320,
+      "status": 200,
+      "title": "Search | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/en/tags/",
+      "width": 320,
+      "status": 200,
+      "title": "Tags | Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "status": 200,
+      "title": "程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/",
+      "width": 320,
+      "status": 200,
+      "title": "技术写作 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/posts/ros2-arm-overview/",
+      "width": 320,
+      "status": 200,
+      "title": "从零 C++ 到跑通工业机械臂仿真抓取：一次 ROS 2 + MoveIt2 项目复盘 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/",
+      "width": 320,
+      "status": 200,
+      "title": "项目 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/offline-replay/",
+      "width": 320,
+      "status": 200,
+      "title": "机器人离线回放核验 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/projects/ros2-pick-place/",
+      "width": 320,
+      "status": 200,
+      "title": "ROS 2 机械臂抓取与放置 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/research/",
+      "width": 320,
+      "status": 200,
+      "title": "研究 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/search/",
+      "width": 320,
+      "status": 200,
+      "title": "搜索 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/c++/",
+      "width": 320,
+      "status": 200,
+      "title": "C++ | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/",
+      "width": 320,
+      "status": 200,
+      "title": "Tags | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/moveit2/",
+      "width": 320,
+      "status": 200,
+      "title": "MoveIt2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/robotics/",
+      "width": 320,
+      "status": 200,
+      "title": "Robotics | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/ros2/",
+      "width": 320,
+      "status": 200,
+      "title": "ROS2 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/tags/机械臂/",
+      "width": 320,
+      "status": 200,
+      "title": "机械臂 | 程科玮 · Jericho Cheng",
+      "overflow": false,
+      "h1": 1
+    }
+  ]
+}

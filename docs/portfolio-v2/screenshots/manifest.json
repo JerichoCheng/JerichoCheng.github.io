@@ -1,0 +1,226 @@
+[
+  {
+    "stage": "baseline",
+    "page": "home-en",
+    "width": 1440,
+    "file": "baseline-home-en-1440.jpg",
+    "source_sha256": "1baecd3a9f49369f144ad16fd15ae6c9e7f1a4fb2b965a4e3971de422d3b539e"
+  },
+  {
+    "stage": "baseline",
+    "page": "home-en",
+    "width": 390,
+    "file": "baseline-home-en-390.jpg",
+    "source_sha256": "ca082b1444c05e61686319429ed159bbb7e568c1d5956dbfec1b9ed91aba25d3"
+  },
+  {
+    "stage": "baseline",
+    "page": "home-zh",
+    "width": 1440,
+    "file": "baseline-home-zh-1440.jpg",
+    "source_sha256": "f9b70cb512ccc74626c44ab80da2c6bda8b839ac6ba10ed3f770ad77acfe6e05"
+  },
+  {
+    "stage": "baseline",
+    "page": "home-zh",
+    "width": 390,
+    "file": "baseline-home-zh-390.jpg",
+    "source_sha256": "3be86a079754fa3b51281afc7893b0a8b2c5c2fb5a2ff58f21e85dcd892ecfd9"
+  },
+  {
+    "stage": "baseline",
+    "page": "projects",
+    "width": 1440,
+    "file": "baseline-projects-1440.jpg",
+    "source_sha256": "5252ab951c07110cd707a82c4976b94f170e7db6e5d5d2072fa15390db7fc643"
+  },
+  {
+    "stage": "baseline",
+    "page": "projects",
+    "width": 390,
+    "file": "baseline-projects-390.jpg",
+    "source_sha256": "76d784456677a49f7017ee7d310e911b7d36471c811954a2bce40c9c6479296f"
+  },
+  {
+    "stage": "baseline",
+    "page": "simulation",
+    "width": 1440,
+    "file": "baseline-simulation-1440.jpg",
+    "source_sha256": "c074d4ca638ca5411bce9ae27d89c553163e856c81816b5c4cb8431a753be98c"
+  },
+  {
+    "stage": "baseline",
+    "page": "simulation",
+    "width": 390,
+    "file": "baseline-simulation-390.jpg",
+    "source_sha256": "be6f5f6c3c3e181614f23f4fdf3da69a9df6276414d08b2df25f4686aa42c257"
+  },
+  {
+    "stage": "baseline",
+    "page": "replay",
+    "width": 1440,
+    "file": "baseline-replay-1440.jpg",
+    "source_sha256": "4f5bca79a709881bd2bc1bc90edd1fc8ed7827959715ed8d86466929d0f64629"
+  },
+  {
+    "stage": "baseline",
+    "page": "replay",
+    "width": 390,
+    "file": "baseline-replay-390.jpg",
+    "source_sha256": "c458a09c2c25e595acd9ddf642d34c31ef562aa8245b47206c0f9cb6a79c006b"
+  },
+  {
+    "stage": "baseline",
+    "page": "research",
+    "width": 1440,
+    "file": "baseline-research-1440.jpg",
+    "source_sha256": "6840ee3a58080e86ffead94f067cc99d522c4ed5b573ea0d3f95225aec6dd342"
+  },
+  {
+    "stage": "baseline",
+    "page": "research",
+    "width": 390,
+    "file": "baseline-research-390.jpg",
+    "source_sha256": "822c89a89f4e283dd2f0ebf123fcb8002f4e16144e512ebc6687dc3c3b10ef65"
+  },
+  {
+    "stage": "baseline",
+    "page": "ecosystem",
+    "width": 1440,
+    "file": "baseline-ecosystem-1440.jpg",
+    "source_sha256": "5684c62db463d21be77a5dbf97ec009edd35d016810c2fe6853b1c69029596d0"
+  },
+  {
+    "stage": "baseline",
+    "page": "ecosystem",
+    "width": 390,
+    "file": "baseline-ecosystem-390.jpg",
+    "source_sha256": "a9d78c8593182b6f056860fff2ffdee8bd1aac816f2de23ae4a35c937864faaa"
+  },
+  {
+    "stage": "baseline",
+    "page": "cv",
+    "width": 1440,
+    "file": "baseline-cv-1440.jpg",
+    "source_sha256": "65bb6333fce87ad920bf649ec894030aead67defa7aca1b85e27fb4c76e3d6e1"
+  },
+  {
+    "stage": "baseline",
+    "page": "cv",
+    "width": 390,
+    "file": "baseline-cv-390.jpg",
+    "source_sha256": "67d5b9e6e5e675ecec95530fedc09eb7b92dcc94d2a6948b88b8ff8175bd78a3"
+  },
+  {
+    "stage": "final",
+    "page": "home-en",
+    "width": 1440,
+    "file": "final-home-en-1440.jpg",
+    "source_sha256": "a4761f55d0543b3eb0bd0f0d032bb199dedd87c3305fe2267883fcd99b779c66"
+  },
+  {
+    "stage": "final",
+    "page": "home-en",
+    "width": 390,
+    "file": "final-home-en-390.jpg",
+    "source_sha256": "3ccc59a56a11fe66aed0b3388bd23d201b146bdb74e634a16eb9326319a2b476"
+  },
+  {
+    "stage": "final",
+    "page": "home-zh",
+    "width": 1440,
+    "file": "final-home-zh-1440.jpg",
+    "source_sha256": "aa29385c3bc835714531efe4e9b7dec73659c7800d8db1bab9c24ce760f60e8d"
+  },
+  {
+    "stage": "final",
+    "page": "home-zh",
+    "width": 390,
+    "file": "final-home-zh-390.jpg",
+    "source_sha256": "8f67719b85be372bd4392b82f271f4b79c001d689ea49aae50028f1c2e633e84"
+  },
+  {
+    "stage": "final",
+    "page": "projects",
+    "width": 1440,
+    "file": "final-projects-1440.jpg",
+    "source_sha256": "743aa512db565b2ff649a3977447da08a6a2f0c761107fbe090a2dd017238bd4"
+  },
+  {
+    "stage": "final",
+    "page": "projects",
+    "width": 390,
+    "file": "final-projects-390.jpg",
+    "source_sha256": "89ab81d71969159a62baaf07f6f8fa155c618c6e46e7f6df0cefb2fcad521942"
+  },
+  {
+    "stage": "final",
+    "page": "simulation",
+    "width": 1440,
+    "file": "final-simulation-1440.jpg",
+    "source_sha256": "87b22bccf74fcdd66a9994396a6912b3ffe719ebb989de34fd838b0d22f77641"
+  },
+  {
+    "stage": "final",
+    "page": "simulation",
+    "width": 390,
+    "file": "final-simulation-390.jpg",
+    "source_sha256": "351d0e3f6c20ed06d2b6a0ae57f96d839f19ff2e1745ffdb56f00e480b3c4a78"
+  },
+  {
+    "stage": "final",
+    "page": "replay",
+    "width": 1440,
+    "file": "final-replay-1440.jpg",
+    "source_sha256": "495ea99328235f73db204dabe75c4d5e1fd66cac0bc19f1c65c6b565cc07c234"
+  },
+  {
+    "stage": "final",
+    "page": "replay",
+    "width": 390,
+    "file": "final-replay-390.jpg",
+    "source_sha256": "dca94eb15733d766e6836c9d8f791bec545673394c84e20dfae6b1566ed3cca5"
+  },
+  {
+    "stage": "final",
+    "page": "research",
+    "width": 1440,
+    "file": "final-research-1440.jpg",
+    "source_sha256": "eb44a34cd5916eac30fee090e3e1be392e407fa57a64b16659a796ff71aebd0c"
+  },
+  {
+    "stage": "final",
+    "page": "research",
+    "width": 390,
+    "file": "final-research-390.jpg",
+    "source_sha256": "02dacf9cc1e8a0c6a2afb06b9981b5f928b9ec5712f652689f714c91d6dc742b"
+  },
+  {
+    "stage": "final",
+    "page": "ecosystem",
+    "width": 1440,
+    "file": "final-ecosystem-1440.jpg",
+    "source_sha256": "61e32d35ebd6fc2d1efe9983be77399f51da9e4ada156c859b840a1e3994bff1"
+  },
+  {
+    "stage": "final",
+    "page": "ecosystem",
+    "width": 390,
+    "file": "final-ecosystem-390.jpg",
+    "source_sha256": "4062134b6863852fdf8cb4a5cd0ff94d49c0c7b51563efcede666eaa464f270f"
+  },
+  {
+    "stage": "final",
+    "page": "cv",
+    "width": 1440,
+    "file": "final-cv-1440.jpg",
+    "source_sha256": "e5713c64ae37403990da58b50d60cc996d8f56980a5401953faa294813e1bea0"
+  },
+  {
+    "stage": "final",
+    "page": "cv",
+    "width": 390,
+    "file": "final-cv-390.jpg",
+    "source_sha256": "096b25364543e9f0cea0b7495e6958374367b8388f06f9e8ca23293325fda516"
+  }
+]
