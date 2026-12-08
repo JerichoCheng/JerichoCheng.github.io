@@ -50,3 +50,9 @@ The measured home scripts transferred 1,506 bytes combined. The earlier preview-
 - [Offline replay case, desktop, light](screenshots/replay-case-en-desktop-light.png)
 
 The first remote browser run caught a preview-origin mismatch: Hugo server used `localhost` for absolute URLs and the harness monitored `127.0.0.1`. CI now serves a separate minified production build with the test origin explicitly fixed. The `Website checks` run attaches the full browser screenshot matrix and test JSON. Baseline screenshots and third-party reference screenshots are kept in the local evidence folder. Production deployment after a future merge is a separate verification.
+
+## Ecosystem desktop refinement · 2026-12-08 AWST
+
+The bilingual ecosystem pages use a two-column overview from 1024 CSS px, with the engineering question beside the diagram and the module descriptions together below. The shared page edges grow to a 1,440 px maximum. The standard matrix also checks both languages and themes at the reported 2490×1480 desktop viewport.
+
+A separate Chromium comparison checked 20 viewport and theme combinations from 320 px to 2490 px, including the 1023/1024 px transition. Diagram geometry matched at narrow widths. Before/after full-page screenshots of the Chinese page at 375×812 were pixel-identical in both themes. The displayed prose, diagram labels and module anchor links were preserved in both languages.

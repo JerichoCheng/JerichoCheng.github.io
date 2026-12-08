@@ -12,6 +12,7 @@ const sections = [
   '', 'about/', 'projects/', 'projects/ros2-pick-place/', 'projects/offline-replay/',
   'research/', 'ecosystem/', 'posts/', 'cv/', 'search/', 'archives/', 'tags/', '404.html'
 ];
+const ecosystemRoutes = ['/ecosystem/', '/en/ecosystem/'];
 const routes = [...sections.map(route => '/' + route), ...sections.map(route => '/en/' + route), '/posts/ros2-arm-overview/'];
 const viewports = [
   { width: 375, height: 812 }, { width: 768, height: 1024 }, { width: 1440, height: 900 }
@@ -66,6 +67,19 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
   assert.equal(result.lang, route.startsWith('/en/') ? 'en-US' : 'zh-CN', route);
   assert.ok(result.width <= viewport.width, `${route} overflows at ${viewport.width}: ${result.width}`);
   assert.deepEqual(result.brokenImages, [], route);
+  if (ecosystemRoutes.includes(route)) {
+    const question = await page.locator('.ecosystem-question').boundingBox();
+    const architecture = await page.locator('.ecosystem-architecture').boundingBox();
+    if (viewport.width >= 1024) {
+      const diagram = await page.locator('.ecosystem-architecture .flow-sheet').boundingBox();
+      assert.equal(question.y, architecture.y, `${route}: desktop sections should share a row`);
+      assert.ok(question.x + question.width < architecture.x, `${route}: desktop sections overlap`);
+      assert.ok(diagram.y + diagram.height < viewport.height, `${route}: diagram should fit the first viewport`);
+    } else {
+      assert.equal(question.x, architecture.x, `${route}: narrow sections should share an edge`);
+      assert.ok(question.y + question.height <= architecture.y, `${route}: narrow sections should stack`);
+    }
+  }
   report.layout.push({ route, viewport, colorScheme, ...result });
 
   if (runAxe) {
@@ -80,7 +94,8 @@ async function inspect(page, route, viewport, colorScheme, runAxe) {
     serious.push(...violations.filter(v => ['serious', 'critical'].includes(v.impact)).map(v => ({ route, colorScheme, ...v })));
   }
 
-  if (output && (viewport.width === 1440 || (viewport.width === 375 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
+  const isLargeEcosystem = viewport.width === 2490 && ecosystemRoutes.includes(route);
+  if (output && (isLargeEcosystem || viewport.width === 1440 || (viewport.width === 375 && ['/','/en/','/en/ecosystem/','/en/projects/ros2-pick-place/'].includes(route)))) {
     const name = route === '/' ? 'home-zh' : route === '/en/' ? 'home-en' : route.slice(1).replace(/[^\w-]+/g, '-').replace(/-$/, '');
     await page.screenshot({ path: join(output, `${name}-${viewport.width}-${colorScheme}.png`), fullPage: true, animations: 'disabled' });
   }
@@ -209,6 +224,11 @@ try {
       if (viewport.width === 375) {
         await page.setViewportSize({ width: 320, height: 720 });
         for (const route of ['/', '/en/']) await inspect(page, route, { width: 320, height: 720 }, colorScheme, false);
+      }
+      if (viewport.width === 1440) {
+        const wide = { width: 2490, height: 1480 };
+        await page.setViewportSize(wide);
+        for (const route of ecosystemRoutes) await inspect(page, route, wide, colorScheme, false);
       }
       await page.close();
     }

@@ -2,15 +2,28 @@
 title: JCHENG Robotics
 subject: 旗舰项目
 description: 通过清晰的接口契约和统一的执行边界组织机器人操作，使用独立工具评估历史记录。
-layout: dossier
+layout: ecosystem
 ---
+<div class="ecosystem-overview">
+<div class="ecosystem-question">
+
 ## 工程问题
 
 各模块独立演进之后，能否追溯一次试验使用的配置、执行链路和结果？JCHENG Robotics 将接口定义、执行、操作工具与评估分开。我提交了已合并的 [Baseline 1 冻结记录](https://github.com/JCHENG-Robotics/.github/pull/40)，记录离线集成基线的覆盖范围。
 
+</div>
+<div class="ecosystem-architecture">
+
 ## 系统架构
 
 {{< ecosystem-flow >}}
+
+</div>
+</div>
+
+<div class="ecosystem-modules">
+
+<div class="ecosystem-module">
 
 ### Studio {#studio}
 
@@ -18,17 +31,29 @@ layout: dossier
 
 **验证。** 公开快照记录了 mock 验证和真实网关的只读校验，也记录了回放执行受接口契约限制的情况。[固定版本的 Studio 源码与范围](https://github.com/JCHENG-Robotics/jcheng-studio/tree/217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c)。
 
+</div>
+
+<div class="ecosystem-module">
+
 ### System 与接口契约 {#system}
 
 **职责与输入输出。** 公共接口定义请求与状态结构。System 接收意图、检查租约和安全条件并仲裁执行。硬件桥接负责发布已接受的运动指令并返回读回状态。这里描述的是上游系统架构。
 
 **验证。** 冻结记录确认了一个离线集成基线。组织主页另列出了适用特定平台的实机观测及各自局限。[固定版本的架构与证据](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture)。
 
+</div>
+
+<div class="ecosystem-module">
+
 ### Benchmark {#benchmark}
 
 **职责与输入输出。** 基准工具读取已声明的测试套件和 JSONL 历史记录，输出含数据来源、指标、阈值与适用范围的报告。
 
 **验证。** 一次历史试验的离线回放检查了分类保留情况。[固定版本的基准工具与限制](https://github.com/JCHENG-Robotics/jcheng-benchmark/tree/d671a9122fe44fca5ac318cdba86a86c28b1ff33) · [案例与记录]({{< relref "/projects/offline-replay" >}})。
+
+</div>
+
+</div>
 
 ## 证据边界
 
