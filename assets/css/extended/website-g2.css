@@ -417,3 +417,6 @@ a, summary, button, select { touch-action: manipulation; }
 @media (max-width: 460px) {
   .archive-entries li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
+
+.site-header { position: relative; z-index: 1; }
+.mobile-navigation::details-content { overflow: visible; transition: none; }

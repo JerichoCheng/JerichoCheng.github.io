@@ -8,8 +8,11 @@
   {{ if $posts }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
 {{ end }}
 {{ range $posts.GroupByPublishDate "2006" }}
+{{ $year := .Key }}
 <section class="archive-year" aria-labelledby="{{ .Key }}">
   <h2 class="archive-year-header" id="{{ .Key }}">{{ .Key }}</h2>
+  {{ range .Pages.GroupByDate "January" }}
+  <h3 id="{{ $year }}-{{ .Key }}">{{ .Key }}</h3>
   <ul class="archive-entries">
     {{ range .Pages }}
     <li>
@@ -18,6 +21,7 @@
     </li>
     {{ end }}
   </ul>
+  {{ end }}
 </section>
 {{ end }}
 {{ end }}
