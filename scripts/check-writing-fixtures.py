@@ -35,7 +35,16 @@ def run(directory):
         '.git', 'node_modules', 'public', 'resources', '.hugo_build.lock', 'qa-output', '__pycache__'))
     posts = source / 'content/posts'
     approvals = source / 'data/writing_approvals.json'
-    directory_files = gate.load(approvals)['directory_files']
+    # Start the synthetic cases from the historical article and root catalogs.
+    # The real release corpus goes through the separate production source and build checks.
+    for section in (posts, source / 'content/series'):
+        for bundle in section.iterdir():
+            if bundle.is_dir():
+                shutil.rmtree(bundle)
+    directory_files = {
+        path: digest for path, digest in gate.load(approvals)['directory_files'].items()
+        if (source / 'content' / path).is_file()
+    }
     claims_path = source / 'docs/portfolio-g2-1/evidence-register.json'
     media_path = source / 'data/media.json'
     datasets_path = source / 'data/datasets.json'

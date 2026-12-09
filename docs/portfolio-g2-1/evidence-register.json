@@ -1655,6 +1655,2676 @@
       "permission_status": "PUBLIC_LIMITED",
       "decision": "PUBLIC_LIMITED",
       "reason": "Owner authorized the reviewed data statistics and collection excerpt."
+    },
+    {
+      "candidate_page": "/posts/from-ros2-demo-to-robotics-ecosystem/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-001.c01",
+      "claim_en": "The historical Panda node uses a callback executor, two MoveIt groups and fixed pick/place targets; it does not independently check the arm execute return values.",
+      "claim_zh": "历史 Panda 源码用独立回调执行器、两个 MoveIt 规划组和固定抓放目标；执行返回值未独立检查。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/eb08b9b5ad29a2ac44a49fc1d9f6c6ef67f68f59/ros2_ws/src/arm_moveit_demo/src/pick_place_demo.cpp#L13-L101",
+      "pinned_ref": "eb08b9b5ad29a2ac44a49fc1d9f6c6ef67f68f59",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Historical Panda MoveIt 2 demonstration source",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/from-ros2-demo-to-robotics-ecosystem/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-001.c02",
+      "claim_en": "Frozen ArmPi v1.0.0 is a project-specific baseline with a manifest tying components to evidence.",
+      "claim_zh": "冻结的 ArmPi v1.0.0 是单独的项目基线，清单绑定组件和证据。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/b3411e43ad31c09f396cdd2db0fdfda8f09853dd/release/manifest.json",
+      "pinned_ref": "b3411e43ad31c09f396cdd2db0fdfda8f09853dd",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Immutable v1.0.0 project release records",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "2a1ebc95089b53668521933585fa5745c3302d8a684f3606adc97fe709ca996d"
+    },
+    {
+      "candidate_page": "/posts/from-ros2-demo-to-robotics-ecosystem/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-001.c03",
+      "claim_en": "The initial Baseline 1 report records development and offline integration ready while baseline completion awaited approval.",
+      "claim_zh": "最初的 Baseline 1 报告同时记录开发和离线集成就绪，以及基线完成仍待审批。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/docs/baseline1/41-baseline1-final-acceptance.md#L3-L36",
+      "pinned_ref": "9111e27910a632040270ef58234272fad71cd74f",
+      "source_date": "2026-11-28",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Initial 2026-11-28 candidate report; incomplete before ratification",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "9896e72066d637ebe2f08fadba45f6c05fdef1327402eccf201d93c008dbb769"
+    },
+    {
+      "candidate_page": "/posts/from-ros2-demo-to-robotics-ecosystem/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-001.c05",
+      "claim_en": "Ratified offline acceptance covered eight mock classifications, an inconclusive observed benchmark and no Gazebo runtime verification.",
+      "claim_zh": "经批准的离线验证覆盖八种 Mock 分类，观测基准结果 inconclusive，Gazebo 运行时未验证。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/docs/baseline1/ratification/05-acceptance-report.md#L1-L35",
+      "pinned_ref": "9111e27910a632040270ef58234272fad71cd74f",
+      "source_date": "2026-11-28",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Ratified acceptance conclusions, with mock and offline scopes",
+      "metric_definition": "classification cases / 8 mock classifications; distinct observed benchmark",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/from-ros2-demo-to-robotics-ecosystem/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-001.c06",
+      "claim_en": "The release candidate manifest records partial verification and limits the scope of hardware evidence.",
+      "claim_zh": "候选清单标注部分验证并限制硬件证据的适用范围。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/releases/ecosystem-0.3.0-rc.1.json#L447-L455",
+      "pinned_ref": "9111e27910a632040270ef58234272fad71cd74f",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Dated manifest, separate evidence flags and caveats",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b11b76f10915ccad1c79d2fcf024c49988c6959262d47bd68f651171f1b71dcb"
+    },
+    {
+      "candidate_page": "/posts/why-separate-execution-from-ui/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-002.c02",
+      "claim_en": "Preflight checks authority, lease and measured start state; per-frame checks enforce an execution-time policy.",
+      "claim_zh": "执行前权限、租约和实测起点检查与执行中逐帧检查职责不同。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/docs/PIPER-EXECUTOR.md#L31-L54",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Historical executor preflight and per-frame policy",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "3865a712816458a8216a9ff0fa1b374bcab87ba4c22579e6f6288afa65f1b2c0"
+    },
+    {
+      "candidate_page": "/posts/why-separate-execution-from-ui/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-002.c03",
+      "claim_en": "Mock tests assert that a lease does not survive stop and reset while renewal preserves its bound generation.",
+      "claim_zh": "Mock 测试断言已发租约不能跨停机与重置复用，续租保留原代际。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/tests/test_generation_leases.py#L130-L169",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "MockStack tests including separate renewal regression.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "23af1918e4469db3e020e34cc3b0622b1172e97c615f47f6ead1cc582ff0f349"
+    },
+    {
+      "candidate_page": "/posts/why-separate-execution-from-ui/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-002.c04",
+      "claim_en": "The application checks contract, safety and lease state; an indeterminate result terminates subsequent task steps.",
+      "claim_zh": "应用程序以契约、状态和租约为准入条件，未确定结果终止后续任务步骤。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/runner.py#L175-L265",
+      "pinned_ref": "e8604c17cfc584b68e85f7bb81a06b3ae51d171f",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Read-only source review of application orchestration",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "91d7c416443674221f1c97cf2370e3c5bd23c72fd034761d0c571e24b965f006"
+    },
+    {
+      "candidate_page": "/posts/why-separate-execution-from-ui/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-002.c05",
+      "claim_en": "The degraded UI shows state age and admits no new intent.",
+      "claim_zh": "降级界面展示状态年龄，并拒绝新的意图。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/ac14599197c8de4169868ba3d4bdcbffe218f967/docs/ARCHITECTURE.md#L132-L166",
+      "pinned_ref": "ac14599197c8de4169868ba3d4bdcbffe218f967",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Read-only presentation and no new intent on degraded state",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b9af85bf7200a4c3154bfd8b92b24d57778a94ab2418857182ad367404df09b5"
+    },
+    {
+      "candidate_page": "/posts/designing-contracts-across-robot-devices/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-003.c01",
+      "claim_en": "The old ArmMove degree convention does not migrate by directly renaming it into the new contract.",
+      "claim_zh": "旧 ArmMove 的角度单位和新契约语义不能通过直接更名兼容。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-interfaces/blob/cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975/docs/COMPATIBILITY.md#L6-L34",
+      "pinned_ref": "cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Historical migration decisions and breaking changes",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "a95d1904a9dcf4b96ba81f30158faf29cf9d0df7b93cb50c915043de9503f9f7"
+    },
+    {
+      "candidate_page": "/posts/designing-contracts-across-robot-devices/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-003.c02",
+      "claim_en": "The parity test checks message-definition and field-name sets, without proving units or runtime behaviour.",
+      "claim_zh": "字段对照测试检查消息定义集合和字段名称集合，不覆盖单位和运行行为。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-interfaces/blob/cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975/tests/test_idl_parity.py#L9-L24",
+      "pinned_ref": "cb786d3bdc57bd6d6e4f10cd7d36931e8fd93975",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Message definition and field-name set comparisons",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "6c78ade3337f88d944119060e359553e29a35032501e1c5750f2341a45227ce1"
+    },
+    {
+      "candidate_page": "/posts/designing-contracts-across-robot-devices/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-003.c03",
+      "claim_en": "The accepted data contract, the v0.9.0 tag, and repository pins are distinct facts.",
+      "claim_zh": "已批准的数据契约、v0.9.0 标签和各仓固定值需分别验证。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/profile/README.md#L35-L52",
+      "pinned_ref": "9111e27910a632040270ef58234272fad71cd74f",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Organisation status after the 2026-12-08 inventory",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "5a0790d9948e48c088bf9bc5f28e0fef2d950487ae40ad5b9a0be56649fff248"
+    },
+    {
+      "candidate_page": "/posts/designing-contracts-across-robot-devices/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-003.c05",
+      "claim_en": "Required specifies key presence; it does not require a non-empty array.",
+      "claim_zh": "required 表示键存在，不保证列表非空。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/operations/ST-23-CONTRACT-DECISION.md#L23-L34",
+      "pinned_ref": "4313f7b35a4f9db631c623b8c38c6319324ca29a",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Key presence and examples at the fixed revision",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/studio-workspaces-sessions-and-diagnostics/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-004.c02",
+      "claim_en": "In single-device mode the workspace picker does not change the backend binding; router mode switches logical consoles subject to busy-state checks.",
+      "claim_zh": "单设备模式中选择工作区不改变后端绑定；路由模式以逻辑控制台切换并受忙碌状态限制。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/ac14599197c8de4169868ba3d4bdcbffe218f967/docs/DEVICE_WORKSPACES.md#L145-L186",
+      "pinned_ref": "ac14599197c8de4169868ba3d4bdcbffe218f967",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Single device fallback, router isolation, console-busy rejection",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "871c4e5c5b1ad5f242de5639d1b91c185f3ca34baf297fb1f5ecfef3e00c2249"
+    },
+    {
+      "candidate_page": "/posts/studio-workspaces-sessions-and-diagnostics/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-004.c06",
+      "claim_en": "The real-builder regression test permits a read-only contract lookup and excludes lease writes and motion calls.",
+      "claim_zh": "源码中的真实构造器回归测试允许只读契约查询，排除租约写入与运动调用。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/ac14599197c8de4169868ba3d4bdcbffe218f967/backend/tests/test_piper_replay.py#L1204-L1279",
+      "pinned_ref": "ac14599197c8de4169868ba3d4bdcbffe218f967",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Read-only lookup permitted; lease writes and motion requests absent from fake-gateway trace",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "96576bd76c3b3791786395da6681bfedbcea026f83c5413a753dee8665c59422"
+    },
+    {
+      "candidate_page": "/posts/completed-versus-tray-seating/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-005.c03",
+      "claim_en": "The earlier failed pick recorded UNKNOWN for the lift but emitted completed with return code 0.",
+      "claim_zh": "较早失败抓取的举升为 UNKNOWN，但日志报告 completed，返回码为 0。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/session_pick.json",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "Session record from failed pick within retry series.",
+      "metric_definition": "execution state and process status / stage / 1",
+      "n_trials": null,
+      "n_samples": 1,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "This is not a seating trial; executor patch was not used in this captured result."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "3ac42259f4e5a8c2e7f5327fe7d1b1aa1f18560fdb8cd2d7129ede1101e85c67"
+    },
+    {
+      "candidate_page": "/posts/inverse-transform-piper-x/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-006.c02",
+      "claim_en": "Across ten hovers the mean bus-FK discrepancy to the commanded target was 0.399 mm.",
+      "claim_zh": "十次悬停中，总线 FK 端点相对已计划目标的平均误差为 0.399 mm。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/inverse-transform-piper-x/#evidence-disclosure",
+      "pinned_ref": "e5f1fffa5aa7fb85465fc0aadd177f9744ccded5",
+      "source_date": "2026-12-01",
+      "evidence_mode": [
+        "hardware-execution"
+      ],
+      "validation_scope": "One static board/session; planned target had a mapping bias.",
+      "metric_definition": "arithmetic mean of the documented endpoint error / mm / 10",
+      "n_trials": null,
+      "n_samples": 10,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Static-board estimate and bus FK are not independent Cartesian ground truth."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "a0b60325b697b730e2b64066715976f2f64d84cccc49e01a630eacce1398f079"
+    },
+    {
+      "candidate_page": "/posts/fixed-grasp-to-visual-feedback/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-007.c02",
+      "claim_en": "The early top/wrist pair disagreed by about 0.25 m. The wrist saw a nearby fixture, and the consistency gate rejected the pair.",
+      "claim_zh": "早期顶视与腕视候选相差约 0.25 m；腕视实际看到附近夹具，交叉一致性检查拒绝该对。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/SERVO_TARGET.md#L78-L97",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Two-camera bring-up in a supervised teach configuration.",
+      "metric_definition": "one explained bad association / m / 1",
+      "n_trials": null,
+      "n_samples": 1,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "A single association failure, not a calibration-error statistic."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "9625e42d52e98f8f7aa0af8c27a8ee630091c6dbcaac461e7e097661abf47a3a"
+    },
+    {
+      "candidate_page": "/posts/fixed-grasp-to-visual-feedback/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-007.c03",
+      "claim_en": "The static-tray shadow stream logged 51 records with 40 measured and 11 coasted, including three initial measured records on a different bright object.",
+      "claim_zh": "静态托盘影子流有 51 条记录，其中 40 条 measured、11 条 coasted；初始 3 条 measured 锁到其他亮物。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/evidence/servo_shadow_20261202/fused_10hz/metrics.json",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Teach setup and static object; no commanded arm movement in this record.",
+      "metric_definition": "record status counts in one static shadow stream / records / 51",
+      "n_trials": null,
+      "n_samples": 51,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Counts describe one log, not independent labelled detection accuracy or controller reliability."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "bc468d43115f0a3d7753f55af7c3652f7c5f186aee0e477f0f487aa7923c9676"
+    },
+    {
+      "candidate_page": "/posts/grasp-success-versus-insertion/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-008.c02",
+      "claim_en": "All six historical friction/closure settings registered contact, while five lifted the tray.",
+      "claim_zh": "历史六组摩擦与闭合设定均检测到接触，其中五组抓起。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/grasp-success-versus-insertion/#evidence-disclosure",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "MuJoCo model with swept friction and closure commands; not repeated physical trials.",
+      "metric_definition": "five lifted cases among six configured cases / parameter cases / 6",
+      "n_trials": null,
+      "n_samples": 6,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No statistical reliability, gripping-force calibration or contact-material validation."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "2d6e804d1918d654bf2a1f6c2bfa9f82ece715862ef909d802291ca70baaf133"
+    },
+    {
+      "candidate_page": "/posts/grasp-success-versus-insertion/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-008.c03",
+      "claim_en": "Historical C4 tray transport error was 7.117 mm and C5 remained unseated. A −3 mm arm correction changed the measured tray error from 3.416 mm to 3.421 mm.",
+      "claim_zh": "历史 C4 托盘搬运误差 7.117 mm，C5 记录为未就位；末端 −3 mm 修正令托盘误差从 3.416 mm 变为 3.421 mm。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/grasp-success-versus-insertion/#evidence-disclosure",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "One historical parameter setting of this contact model.",
+      "metric_definition": "nominal transport and recovery sequence / mm / 1",
+      "n_trials": null,
+      "n_samples": 1,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Association is failure evidence, not a unique proof of friction or slip mechanisms. The corrected harness has not re-established force or clearance numbers."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "59c5326cb7db76b8903cd4cb330e760bcaa61833f56dc1a1753e237447753674"
+    },
+    {
+      "candidate_page": "/posts/finger-pads-and-dynamic-object-drift/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-009.c01",
+      "claim_en": "The GSH report distinguishes early transient displacement from static hold, and does not identify continuing static creep as the main cause in the tested model.",
+      "claim_zh": "GSH 报告区分移动初段位移和静态维持，在所测模型下未将静中持续滑移作为主因。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-GRASP-STABILITY.md#L18-L26",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Modelled pad contacts and revised movement comparison.",
+      "metric_definition": "phase-resolved model result",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No direct force, coefficient, or static-hold proof on hardware."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "885c7d691ae557cd1247a72e8d7a76536368ad7db89379cbf50cd567a0714275"
+    },
+    {
+      "candidate_page": "/posts/finger-pads-and-dynamic-object-drift/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-009.c02",
+      "claim_en": "In the H2 block B0 and B8 each cover 16 scenarios, with median transport errors of 7.3638 and 1.0757 mm. B8 still had no cases meeting the 0.4 mm level.",
+      "claim_zh": "H2 块 B0 与 B8 各对 16 个情景进行仿真，中位搬运误差分别为 7.3638 和 1.0757 mm，B8 的 0.4 mm 档通过数仍为零。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_gsh/H2_confirmatory_block2/H2_confirmatory.json",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Same model scenario set; B8 uses smooth trajectories.",
+      "metric_definition": "per-variant medians; matched median difference −5.8174 mm / mm / 16",
+      "n_trials": null,
+      "n_samples": 16,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Neither inference to hardware nor evidence of full insertion. Scenario statistics are conditional."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "c31f23a5a3652463f66b0c2d399ba15bb0ce3d44175f816028b8328997aaaa89"
+    },
+    {
+      "candidate_page": "/posts/finger-pads-and-dynamic-object-drift/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-009.c03",
+      "claim_en": "Across 16 H2 scenarios the logged association between pre-grasp offset and residual under smoothing is 0.9984.",
+      "claim_zh": "同一 H2 块的预抓偏心与平滑搬运残差相关系数为 0.9984，基于 16 个情景。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_gsh/H2_confirmatory_block2/H2_confirmatory.json",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Conditioned on the chosen model and preserved scenario design.",
+      "metric_definition": "reported correlation / dimensionless / 16",
+      "n_trials": null,
+      "n_samples": 16,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Correlation is not a causal or general error estimate."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "c31f23a5a3652463f66b0c2d399ba15bb0ce3d44175f816028b8328997aaaa89"
+    },
+    {
+      "candidate_page": "/posts/finger-pads-and-dynamic-object-drift/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-009.c04",
+      "claim_en": "On the same 16 scenarios, B9 median error was 2.4392 mm and 0/16 met the 0.4 mm level. B10 used simulator truth, with 0.0281 mm median and 16/16 cases.",
+      "claim_zh": "同 16 情景中 B9 中位误差 2.4392 mm，0.4 mm 档 0/16。使用仿真真值的 B10 中位数 0.0281 mm，16/16。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_gsh/H2_confirmatory_block2/H2_confirmatory.json",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Frozen 16 scenarios. B10 has simulator truth and is not an available deployable physical policy.",
+      "metric_definition": "medians and model-level counts / mm / 16",
+      "n_trials": null,
+      "n_samples": 16,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Neither inference to hardware nor evidence of full insertion. Scenario statistics are conditional."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "c31f23a5a3652463f66b0c2d399ba15bb0ce3d44175f816028b8328997aaaa89"
+    },
+    {
+      "candidate_page": "/posts/object-centric-relative-pose-control/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-010.c01",
+      "claim_en": "A paired tray and fixture pose from one camera cancels their common camera extrinsic in the relative transform.",
+      "claim_zh": "同一相机配对的两个位姿在构造槽到物体的相对位姿时，可以消去共同的相机外参。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-VIEW-HANDOVER-VALIDATION.md#L5-L11",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Same pairing and same extrinsic mapping; fixed fixture reference for absolute command geometry.",
+      "metric_definition": "rigid-transform cancellation applied to same-camera reconstruction",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Does not eliminate intrinsics, depth scale, timestamp or observation fit error."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "ffbba15a9c3f60cbdd7ae4e6a7c0184bde19204ff02cdae14d4215279c6ab1f3"
+    },
+    {
+      "candidate_page": "/posts/object-centric-relative-pose-control/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-010.c02",
+      "claim_en": "The secondary camera handled 11 subsequent command windows in each of three primary-camera fault paths in MuJoCo. None of the 15 runs issued insertion commands.",
+      "claim_zh": "三条主相机失效的 MuJoCo 无接触路径中，副相机各接管 11 个后续窗口；批内 15 次均未发插入指令。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-VIEW-HANDOVER-VALIDATION.md#L13-L27",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Modelled fault injection, paired rendered RGB-D, fixed referenced fixture, air approach.",
+      "metric_definition": "three chosen handovers, within 15 simulated test runs / test runs and windows / 15",
+      "n_trials": null,
+      "n_samples": 15,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "This is not physical execution, actual camera reliability, asynchronous field validation, or insertion."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "ffbba15a9c3f60cbdd7ae4e6a7c0184bde19204ff02cdae14d4215279c6ab1f3"
+    },
+    {
+      "candidate_page": "/posts/auditable-robot-teleoperation-collection/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-011.c01",
+      "claim_en": "Teleop separates input, intent, command, observation and event streams; the Mock CLI leaves the observation file empty.",
+      "claim_zh": "Teleop 以五种流分别记录输入、意图、命令、观测和事件；Mock CLI 观测文件可为空。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/docs/DATA_COLLECTION.md#L13-L110",
+      "pinned_ref": "904d11b3bbaa1d65627248314677c26b67cdd473",
+      "source_date": "2026-11-26",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "mock CLI and scripted ROS simulation are separate paths",
+      "metric_definition": "schema and implementation scope / stream / five capture streams",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Camera rows and an authorized hardware capture path were not implemented in the cited slice."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "3e586480cf8ab7c8e2dea946505155aac03a4a30e1a745c0b10eb1667ab327c5"
+    },
+    {
+      "candidate_page": "/posts/auditable-robot-teleoperation-collection/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-011.c02",
+      "claim_en": "Capture packages are sealed with a manifest and SHA-256 inventory; environment and source are independent fields and replay is rejected as fresh capture.",
+      "claim_zh": "采集包以清单和 SHA-256 文件清单封存，来源类别与环境类别独立记录，回放不能登记为新采集。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/docs/DATA_COLLECTION.md#L13-L110",
+      "pinned_ref": "904d11b3bbaa1d65627248314677c26b67cdd473",
+      "source_date": "2026-11-26",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "teleop-local capture contract; learning conversion separately owned",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Valid structure does not prove physical truth, operator authorization or redistribution rights."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "3e586480cf8ab7c8e2dea946505155aac03a4a30e1a745c0b10eb1667ab327c5"
+    },
+    {
+      "candidate_page": "/posts/auditable-robot-teleoperation-collection/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-011.c04",
+      "claim_en": "The published historical views belong to one episode; camera names do not establish physical arm identity, control provenance or independent camera clocks.",
+      "claim_zh": "已发布的历史相机视角来自一个回合；相机命名未独立确认实体机械臂、控制来源或相机时钟。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/evidence/piper-recordings.en.md#L11-L15",
+      "pinned_ref": "64dec597230346d68dcdb8943b8feb706d72d48e",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "historical separate 14-D episode; no new acquisition",
+      "metric_definition": "published media scope / views; episodes / three separate views, one episode",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Presentation keeps recorded timing but does not validate hardware synchronization."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "5aff148c3e081b13b64ce403a5fbd1170c1449cc0e6bc08360858ab6de908975"
+    },
+    {
+      "candidate_page": "/posts/retail-manipulation-conversion-audit/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-012.c02",
+      "claim_en": "Each of six active native quality reports lists 53 checks and six skipped; the data card reports no errors, warnings or inconclusive checks.",
+      "claim_zh": "六份活跃原生质量报告各有 53 项检查、6 项跳过，数据卡报告零错误、警告或不确定项。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/datasets.en.md#L58-L75",
+      "pinned_ref": "64dec597230346d68dcdb8943b8feb706d72d48e",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "conversion quality review, not mapped one-to-one to the five LeRobot batches",
+      "metric_definition": "reported QC status counts / checks / six active native reports, 53 listed checks each",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The public record does not establish all skip reasons, granular coverage or robot task success."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "efbd3e0cf5c450b8872fdf0c9c2638f5e1562c2aa5da7903c1655c4623977a5f"
+    },
+    {
+      "candidate_page": "/posts/retail-manipulation-conversion-audit/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-012.c03",
+      "claim_en": "Task categories are 321 Coke-labelled and 39 Sprite-labelled episodes, with 16-D state and action each.",
+      "claim_zh": "记录的任务类别为 321 条可口可乐标签与 39 条雪碧标签，且 state 与 action 各为 16 维。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/data/datasets.json#L89-L132",
+      "pinned_ref": "64dec597230346d68dcdb8943b8feb706d72d48e",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "retail lineage distinct from 7-D and 14-D reference families",
+      "metric_definition": "label counts and schema dimensions / episodes; vector coordinates / 360 episodes",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "These are label counts, not per-class outcome counts."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "a3ccd385428d4aac147834282e909c13bdaa6b7a31b0623cebb35141d6c7fd4c"
+    },
+    {
+      "candidate_page": "/posts/piper-frame-lineage-what-was-lost/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-013.c04",
+      "claim_en": "A decoded-pixel hash match in either view against the last retained row drops the candidate; only retained rows update the reference.",
+      "claim_zh": "任一摄像头与上一条保留记录的已解码像素哈希相同，就丢弃该行；保留记录更新比较参考。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/scripts/kic_image_dedup_audit.py#L111-L225",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "top and left-wrist views, per-episode state reset",
+      "metric_definition": "rule traced directly in code",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Audit used OpenCV and the importer used PyAV; the direct image check sampled a single top image per episode."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "4955368e07634ca0ea816fad6324dbea75dfbe6823b0a94c7c93fdd6fb459c75"
+    },
+    {
+      "candidate_page": "/posts/piper-frame-lineage-what-was-lost/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-013.c05",
+      "claim_en": "The top view triggered 381 times and the left-wrist view 242 times; five omitted rows with no retained state key straddled the audit’s gripper-change threshold.",
+      "claim_zh": "顶部视角命中 381 次，左腕命中 242 次；5 条被省略且无保留状态键的记录跨越了审计定义的夹爪变化阈值。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/evidence/20261208_kic_g12/image_dedup_audit.json",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "per-view counts overlap; indicator derived from neighboring recorded state values",
+      "metric_definition": "per-camera counts and gripper span >=5 recorder units across adjacent retained rows / frames; recorder gripper units / 586 drops; 94 drops absent from retained state keys",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The five cases are not independent grasp events and do not establish physical displacement."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "89a91558647d5f50c069c4b24ca7060c94afb3949249125d84c9d68df7ca9080"
+    },
+    {
+      "candidate_page": "/posts/piper-frame-lineage-what-was-lost/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-013.c06",
+      "claim_en": "The benchmark counted 586/586 exported records as meeting the lineage attribution criterion.",
+      "claim_zh": "benchmark 将 586 条导出记录按谱系归因规则计为 586/586 合格。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/evidence/benchmark_20261208_kic_g12/image-lineage.json#L15-L80",
+      "pinned_ref": "4c39c7f422de80a726ede59e060c0e7b6b5155e4",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "stored benchmark threshold on the same audit lineage",
+      "metric_definition": "lineage_attribution.rate = 1 / ratio / 586 exported records",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Not an independent capture or policy evaluation."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "37060898a55ce0e76e6c3d1a95c813dc4db78f3d366699cf3aae86464f98e7ed"
+    },
+    {
+      "candidate_page": "/posts/historical-robot-log-unit-sign-zero-audit/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-014.c01",
+      "claim_en": "The repository-local candidate contract keeps units, sign, scale, zero and each limit layer explicit.",
+      "claim_zh": "仓库本地候选契约把关节量纲、符号、尺度和零位及不同限位层分别表示。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/docs/KIC-CANONICAL-KINEMATIC-CONTRACT.md#L15-L94",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "candidate v1 schema, not a published cross-repository interface",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "A representable calibration parameter is not a physically identified parameter."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "93ec7d177ce7cf11e3fd634fb3601a8fe5b6259b62fcf59b18304e272337f796"
+    },
+    {
+      "candidate_page": "/posts/historical-robot-log-unit-sign-zero-audit/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-014.c03",
+      "claim_en": "A −5° J4 offset would remove 63 URDF limit violations, showing how a candidate can fit a model limit without identifying the physical offset.",
+      "claim_zh": "J4 减 5° 可移除 63 条 URDF 限位违规，这只说明该候选更符合模型限位。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L7-L90",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "model-limit-fitting explanation retained as noncanonical",
+      "metric_definition": "historical counterfactual offset vs zero offset / degrees; joint-limit violations / URDF-limit violations in the historical audit",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Does not independently identify physical joint zero; not part of the candidate contract."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "61564fa3675908d9255bfc5edfe188a1ba85d064cbac278f208623a7d0c25fa9"
+    },
+    {
+      "candidate_page": "/posts/kinematic-consistency-urdf-gazebo-mujoco/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-015.c01",
+      "claim_en": "MuJoCo compared 2,672 link poses across 334 configurations, with maxima 4.74e−7 m and 8.89e−7 rad.",
+      "claim_zh": "MuJoCo 用 334 个配置做了 2672 个连杆比较，最大误差量为 4.74e−7 m 与 8.89e−7 rad。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/kinematic-consistency-urdf-gazebo-mujoco/#evidence-disclosure",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "MJCF and URDF reference use common geometry; common joint-limit range",
+      "metric_definition": "Maximum link pose differences / m / rad / 334",
+      "n_trials": null,
+      "n_samples": 334,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Offline FK consistency only."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "2a8193a96f65ea9b82387c278d7f62473cf0b88b4fe77afd784e7273c0f63fe4"
+    },
+    {
+      "candidate_page": "/posts/kinematic-consistency-urdf-gazebo-mujoco/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-015.c02",
+      "claim_en": "A standalone Gazebo probe sets and reads back 34 states.",
+      "claim_zh": "另一个 Gazebo 探针直接设置并回读 34 个状态。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-GAZEBO-RUNTIME-STATES.md#L1-L35",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Gazebo 8.15.0 Bullet, gravity-free, gripper followers explicitly set",
+      "metric_definition": "Maximum errors on physics snapshot joint/pose readbacks / m / rad / 34",
+      "n_trials": null,
+      "n_samples": 34,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No controller tracking, native mimic or physical calibration."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "04a4c9aee5941c458c29b18abae8e103e0b2e462cc7e69b784c62354ddf50de7"
+    },
+    {
+      "candidate_page": "/posts/kinematic-consistency-urdf-gazebo-mujoco/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-015.c03",
+      "claim_en": "The seven leader-only gripper cases pass in Bullet and fail in DART.",
+      "claim_zh": "七个只驱动主动夹爪的状态在 Bullet 通过、DART 失败。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-GAZEBO-NATIVE-MIMIC.md#L1-L39",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Same converted SDF, unloaded fixed arm",
+      "metric_definition": "Peak follower tracking relation error / m / 7",
+      "n_trials": null,
+      "n_samples": 7,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No grasp force, physical gap or hardware motion checked."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "fc844f5c0c8738cad5d1667a7a2ac41394a72b7e4588b135723d0f9682667746"
+    },
+    {
+      "candidate_page": "/posts/audit-historical-smolvla-offline-training/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-016.c02",
+      "claim_en": "Training used 8,000 micro-batches and 1,000 optimizer updates; the training and validation splits contain 25,153 and 388 frames.",
+      "claim_zh": "训练包含 8,000 个微批次与 1,000 次优化器更新；训练和留出帧数分别为 25,153 与 388。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/audit-historical-smolvla-offline-training/#evidence-disclosure",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-11-30",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "accumulate eight micro-batches of size eight",
+      "metric_definition": "structured run and split counts / micro-batches; optimizer updates; frames / 50 train episodes, one validation episode",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Micro-batch draws are not unique frames or independent trial repetitions."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "68a9c6e235e57d01d0448882ce382349a656417316bfc7dc1da18f5062262cc6"
+    },
+    {
+      "candidate_page": "/posts/audit-historical-smolvla-offline-training/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-016.c03",
+      "claim_en": "The rerun comparison records identical weight hashes with an expected run-metadata difference in the training configuration file.",
+      "claim_zh": "复跑比对记录了权重哈希相同，而训练配置文件的运行元数据不同。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/evidence/20261130_m2-acceptance/reproducibility.json",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-11-30",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "recorded fixed settings, same datasets and split; recorded executions both dirty",
+      "metric_definition": "artifact hashes and normalized record equality / runs / one original and one seed-0 rerun",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Published comparison is not an independently rerun training job, proof of cross-environment determinism, or an assertion of equal entire checkpoint trees."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "f8fa5e900110227c6af74c58dd27334189092d5ed05bc8e2aa65248760c90b6d"
+    },
+    {
+      "candidate_page": "/posts/evaluating-pure-vla-visual-servoing-and-hybrid-vla/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-017.c01",
+      "claim_en": "The local hybrid route report documents a study design and desk reanalysis.",
+      "claim_zh": "本地混合路线报告是设计与复算。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/reports/20261125-glovla-hybrid-factorization-eval.md#L22-L69",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-11-25",
+      "evidence_mode": [
+        "planned"
+      ],
+      "validation_scope": "JCHENG geometry/local-policy decomposition",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No matched local three-arm trial was reported."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b8b1749d24c18dfd20edee11c00f63f99556e58fbc5c5a4bd1cbf9051692ac5b"
+    },
+    {
+      "candidate_page": "/posts/evaluating-pure-vla-visual-servoing-and-hybrid-vla/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-017.c04",
+      "claim_en": "The training record establishes training and its holdout split.",
+      "claim_zh": "训练记录只能确认训练和留出划分。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/evaluating-pure-vla-visual-servoing-and-hybrid-vla/#evidence-disclosure",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-11-30",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Recorded data, one holdout episode",
+      "metric_definition": "50 training and one holdout episode / episode / 51",
+      "n_trials": null,
+      "n_samples": 51,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The mixed-unit metric does not admit a policy comparison."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "68a9c6e235e57d01d0448882ce382349a656417316bfc7dc1da18f5062262cc6"
+    },
+    {
+      "candidate_page": "/posts/mixed-unit-robot-policy-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-018.c01",
+      "claim_en": "The historical aggregate is labelled in radians but combines six arm-joint radians with a gripper coordinate in metres, and v1 declared no threshold.",
+      "claim_zh": "早期留出报告的聚合字段标为弧度，但复核发现七维聚合跨越关节弧度与夹爪米；v1 记录无事前阈值。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/mixed-unit-robot-policy-error/#evidence-disclosure",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-11-30",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "one offline teacher-forced recorded episode; historical labels retained as archival",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Do not interpret the aggregate as joint-only angular error."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "bd7fd2ffbd3854089198b9381d7c5790b8040db6dc8bd2e38c7e076b38ad164e"
+    },
+    {
+      "candidate_page": "/posts/mixed-unit-robot-policy-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-018.c03",
+      "claim_en": "The runner raises on legacy_mixed before scoring the samples.",
+      "claim_zh": "运行器在读样本打分前遇到 legacy_mixed 就报错。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/src/jcheng_benchmark/runner.py#L177-L183",
+      "pinned_ref": "4c39c7f422de80a726ede59e060c0e7b6b5155e4",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "pinned evaluator loop",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Matching source-unit metadata is necessary, but independently correct upstream values still matter."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "02ac2d45cf54690f148e2ce511007bc3ee156401e81864226305f353d1dbaf09"
+    },
+    {
+      "candidate_page": "/posts/reproducible-offline-robot-replay-evaluation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-019.c02",
+      "claim_en": "The suite applies a fixed threshold to adapted classification preservation.",
+      "claim_zh": "套件以固定阈值评估适配后的分类保留。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/evidence/benchmark_20261206_sgc_e2e_r2/report.json",
+      "pinned_ref": "4c39c7f422de80a726ede59e060c0e7b6b5155e4",
+      "source_date": "2026-12-06",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Approved scope in benchmark report",
+      "metric_definition": "classification_match >= 1.0 / ratio / 4",
+      "n_trials": null,
+      "n_samples": 4,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "A source digest identifies bytes; the original capture is outside the rerun."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "eb1c136cce52342f29484b1cf68e1c0b17da7ae0580fd4c9566743da8069eb32"
+    },
+    {
+      "candidate_page": "/posts/reproducible-offline-robot-replay-evaluation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-019.c03",
+      "claim_en": "The runner keeps admission, validation and reductions in the offline pipeline.",
+      "claim_zh": "运行器将检查、转换与统计留在离线流程内。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/src/jcheng_benchmark/runner.py",
+      "pinned_ref": "4c39c7f422de80a726ede59e060c0e7b6b5155e4",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Pinned benchmark code",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Source inspection, not a reproduction of this dataset in TW-G1."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "02ac2d45cf54690f148e2ce511007bc3ee156401e81864226305f353d1dbaf09"
+    },
+    {
+      "candidate_page": "/posts/evidence-attribution-and-governance/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-020.c01",
+      "claim_en": "Tasks, attempts, repository delivery and verification are distinct; a declared agent identity is not authentication.",
+      "claim_zh": "任务、尝试、逐仓交付和验证是独立对象，声明身份不等于认证。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/AGENT_ACTIVITY.md#L11-L62",
+      "pinned_ref": "850030d241065a92db7e6db1cf01de6c945ae84c",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Task, run, verification and delivery recorded separately",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "cbfcf4250fc0843a1bbe887b1a4f15761e7bbde04dd87f0dd8fc348949ce9742"
+    },
+    {
+      "candidate_page": "/posts/evidence-attribution-and-governance/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-020.c02",
+      "claim_en": "The index is rebuilt from immutable events, and conflicting duplicates are reported.",
+      "claim_zh": "索引由不可变事件重建，内容不一致的重复事件被报告。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/engineering/activity/state.py#L145-L241",
+      "pinned_ref": "850030d241065a92db7e6db1cf01de6c945ae84c",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Ordered fold, conflicting duplicate and orphan-event handling",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "6021fcb8d36ffc3eb8fc29d5c092c969e0c9da408190d85176e954b478fe08d5"
+    },
+    {
+      "candidate_page": "/posts/evidence-attribution-and-governance/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-020.c03",
+      "claim_en": "An inaccessible remote remains unknown; heartbeat age describes freshness without ending the run.",
+      "claim_zh": "不可访问远端保留 unknown，心跳过期不等于执行终止。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/AGENT_ACTIVITY.md#L64-L126",
+      "pinned_ref": "850030d241065a92db7e6db1cf01de6c945ae84c",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Field whitelist, explicit publish, unknown remote visibility and staleness",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "cbfcf4250fc0843a1bbe887b1a4f15761e7bbde04dd87f0dd8fc348949ce9742"
+    },
+    {
+      "candidate_page": "/posts/evidence-attribution-and-governance/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-020.c04",
+      "claim_en": "The pilot reports eight independent remediation QA rounds, 11 confirmed debt items, ten authorised offline acceptances, and no debt closures.",
+      "claim_zh": "治理试点记录 8 轮修复独立 QA、11 条确认债务、10 条授权离线验收、0 条债务关闭。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L20-L36",
+      "pinned_ref": "850030d241065a92db7e6db1cf01de6c945ae84c",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Historical acceptance, QA and debt scope",
+      "metric_definition": "pilot retrospective counts / items and QA rounds / 11 confirmed debt items; independent count of 8 QA rounds",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "725eb73ebb71e4a97b485108716d13239b47b5b51f988ae349c66545cf577378"
+    },
+    {
+      "candidate_page": "/posts/evidence-attribution-and-governance/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-020.c05",
+      "claim_en": "Early queued merges bypassed the intended review binding; later waves used Owner-only merges and explicit head binding.",
+      "claim_zh": "早期排队合并越过审核绑定；后续采用 Owner-only 合并和明确的 head 绑定。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L105-L149",
+      "pinned_ref": "850030d241065a92db7e6db1cf01de6c945ae84c",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Historically observed merges, later procedure and recommendations",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "725eb73ebb71e4a97b485108716d13239b47b5b51f988ae349c66545cf577378"
+    },
+    {
+      "candidate_page": "/posts/armpi-error-budget-and-repeatability/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-021.c01",
+      "claim_en": "The translation budget uses a conservative 6 mm opening-axis limit from the 46-grasp sweep.",
+      "claim_zh": "平移预算采用 46 次容差扫描的最保守开口轴单侧限值 6 mm。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase3/ERROR_BUDGET.md#L120-L228",
+      "pinned_ref": "8bd58f23dea03c689ddf17761d075d7eca70d072",
+      "source_date": "2026-11-20",
+      "evidence_mode": [
+        "hardware-task-evaluation"
+      ],
+      "validation_scope": "ArmPi cube fixture and declared axis perturbations",
+      "metric_definition": "Conservative worst-side value / mm / 46",
+      "n_trials": null,
+      "n_samples": 46,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Scope is the tested cube, task and fixture."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "bcfbd4ced80e5bcbe6aaf3f47c9d518a3ff8f15a58cd74ad111636a63725a10f"
+    },
+    {
+      "candidate_page": "/posts/armpi-error-budget-and-repeatability/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-021.c02",
+      "claim_en": "The complete pipeline reports 13.325 mm translation RSS, 24.014 mm linear sum, 1.858° rotation RSS and 3.322° linear sum.",
+      "claim_zh": "完整链路平移 RSS 13.325 mm 最坏和 24.014 mm；旋转 RSS 1.858° 最坏和 3.322°。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase3/ERROR_BUDGET.md#L120-L228",
+      "pinned_ref": "8bd58f23dea03c689ddf17761d075d7eca70d072",
+      "source_date": "2026-11-20",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Declared complete pipeline excluding the fixture nuisance term",
+      "metric_definition": "RSS and linear sum, separately by unit / mm / degree",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Bounds from heterogeneous measurements cannot be treated as sample variance."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "bcfbd4ced80e5bcbe6aaf3f47c9d518a3ff8f15a58cd74ad111636a63725a10f"
+    },
+    {
+      "candidate_page": "/posts/armpi-error-budget-and-repeatability/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-021.c03",
+      "claim_en": "The report records 20 held-and-returned grasps and separate execution-error statistics.",
+      "claim_zh": "原始报告记录 20 次持有和放回，另有执行位置误差统计。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/evidence/phase3/onsite_20261120/trial_report.md#L1-L30",
+      "pinned_ref": "8bd58f23dea03c689ddf17761d075d7eca70d072",
+      "source_date": "2026-11-20",
+      "evidence_mode": [
+        "hardware-task-evaluation"
+      ],
+      "validation_scope": "One ArmPi session",
+      "metric_definition": "declared held and returned count / trial / 20",
+      "n_trials": null,
+      "n_samples": 20,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Result cannot establish placement repeatability across sessions."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "d3f9ecec61af6326ec335003ef1440f3977f2d7d65368791a1c59e3247aa784c"
+    },
+    {
+      "candidate_page": "/posts/world-x-feedback-tray-seating/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-022.c02",
+      "claim_en": "The negative-edge group has 24 scenarios per observation condition. Baseline and treatment were 18/24 vs 24/24 unshifted and 14/24 vs 24/24 at +0.010 mm bias.",
+      "claim_zh": "负向边缘组每个观察条件 24 情景；原反馈与增加项在无偏条件为 18/24 与 24/24，在 +0.010 mm 条件为 14/24 与 24/24。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-C5-SEATING-REVIEW.md#L25-L39",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Separate zero-bias and synthetic +0.010 mm arrival observation error on the same frozen design.",
+      "metric_definition": "paired case counts within each condition / cases / 24",
+      "n_trials": null,
+      "n_samples": 24,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Do not pool biases or scenarios as independent physical trials; pose error is injected, not measured from a sensor."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "6b19e82cde3e9a31e1a55553fd3314b603a96abce85d73ba8c29a9d46bc63a7c"
+    },
+    {
+      "candidate_page": "/posts/world-x-feedback-tray-seating/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-022.c03",
+      "claim_en": "The challenged negative-edge group had a 0.01282 mm minimum treated lateral margin, and six central or positive pairs lost margin by at most 0.00450 mm.",
+      "claim_zh": "受扰动负向边缘组最小处理后横向余量为 0.01282 mm；六个中间或正侧配对中余量减少，最大下降 0.00450 mm。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-C5-SEATING-REVIEW.md#L27-L39",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Margin equals 0.40 mm minus the worse of recorded pre-release and post-retreat lateral errors.",
+      "metric_definition": "minimum of per-case margins for one treatment group; maximum reduction over six affected other comparisons / mm / 24",
+      "n_trials": null,
+      "n_samples": 24,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The limit and object/fixture geometry are from the model. Narrow residual margin is not a validated physical tolerance."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "6b19e82cde3e9a31e1a55553fd3314b603a96abce85d73ba8c29a9d46bc63a7c"
+    },
+    {
+      "candidate_page": "/posts/camera-time-qualification-for-robot-fusion/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-023.c01",
+      "claim_en": "The perception clock registry distinguishes robot, external_affine and receipt_only.",
+      "claim_zh": "感知时钟注册表区分 robot、external_affine、receipt_only。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/TIME_QUALITY.md#L19-L65",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Time-quality policy",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Cannot establish cross-host physical synchronization."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "7204b2da7541c016888455349e8c5e1d22309c176e27b93d3585bbb992a60b27"
+    },
+    {
+      "candidate_page": "/posts/camera-time-qualification-for-robot-fusion/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-023.c02",
+      "claim_en": "Affine mapping applies anchor offset and drift and carries bounds for residual plus drift distance.",
+      "claim_zh": "仿射映射在锚点应用偏移、漂移，并附加残差与漂移的界。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/ros2_ws/src/jcheng_perception_core/jcheng_perception_core/clock_quality.py#L94-L123",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Clocks registered under the declared policy",
+      "metric_definition": "worst-scope additive bound / ns",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Calibration residual is not a standard deviation."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "781d4e6580efaa17690b27a5d2cbecc199b80b331c81e599c7a3f7a9a7823635"
+    },
+    {
+      "candidate_page": "/posts/camera-time-qualification-for-robot-fusion/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-023.c03",
+      "claim_en": "The 20 ms uncertainty and 1,000 ppm drift defaults are design limits.",
+      "claim_zh": "20 ms 默认不确定度和 1,000 ppm 漂移是设计上限。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/TIME_QUALITY.md#L19-L65",
+      "pinned_ref": "d64470b971099464701899d964f20a0d912223ce",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Documented default registry policy",
+      "metric_definition": "configured maximum / ms / ppm",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Design limits are distinct from sensor measurements."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "7204b2da7541c016888455349e8c5e1d22309c176e27b93d3585bbb992a60b27"
+    },
+    {
+      "candidate_page": "/posts/clearance-and-observation-reserve/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-024.c02",
+      "claim_en": "The model has 0.50 mm nominal per-side clearance and a 0.727–0.738 mm observation reserve, leaving a deficit of 0.227–0.238 mm even when centred and level.",
+      "claim_zh": "模型单侧名义余隙 0.50 mm，小于原观测预算 0.727–0.738 mm，居中水平条件下有 0.227–0.238 mm 的预算短缺。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-C5-GEOMETRY-BUDGET.md#L9-L33",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Slot 129 × 87 mm, tray footprint 128 × 86 mm; model yaw and roll are zero in the ideal centred calculation.",
+      "metric_definition": "centred analytic clearance and reserve range across recorded endpoints / mm / 8",
+      "n_trials": null,
+      "n_samples": 8,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Reserve from this gate is not a field uncertainty specification or independent hardware measurement."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b32eee5a078a2a9e02c8285cdc94dad0b590c791dbaab1140511e742063b986f"
+    },
+    {
+      "candidate_page": "/posts/clearance-and-observation-reserve/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-024.c03",
+      "claim_en": "Open PR #45 reports 278 usable estimates from 400 frozen-frame perturbation replays. Separate +1 mm depth bias and one-pixel depth registration shift tests exceeded the bound in 5/40 and 8/40 usable frames respectively, all at the 80 mm station. No usable estimate had positive margins on both axes under the original reserve.",
+      "claim_zh": "开放 PR #45 报告 400 次冻结帧扰动复放中有 278 次可用估计；+1 mm 零偏和深度相对 RGB 右移一像素是独立扰动，分别超界 5/40 和 8/40，均在 80 mm 站。原预算下无双轴正余量。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/3eeb53ab8764abee73ea2a76b31de3d03ca12f87/docs/OCM-C5-SENSOR-BUDGET-VALIDATION.md#L7-L28",
+      "pinned_ref": "3eeb53ab8764abee73ea2a76b31de3d03ca12f87",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Candidate comparison on repeated rendered RGB-D views from five simulated approaches; PR state confirmed open at audit.",
+      "metric_definition": "278 usable over ten groups of 40 replay evaluations; 5/40 and 8/40 exceed the prior bound in the separate bias and registration-shift groups / replay evaluations / 400",
+      "n_trials": null,
+      "n_samples": 400,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Not merged, not new hardware, not independent 400 observations. Exceedance of an empirical bound differs from passing the command gate."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/clearance-and-observation-reserve/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-024.c04",
+      "claim_en": "Hypothetically widening both full slot dimensions by 1.00 mm leaves 2/8 endpoints positive on both axes under the original reserve and 0/8 with a 0.10° angular bound added.",
+      "claim_zh": "槽口每轴总尺寸假想增加 1.00 mm 后，按原预算 2/8 双轴有正余量，再加入 0.10° 角度界后变为 0/8。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-C5-GEOMETRY-BUDGET.md#L27-L33",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Sensitivity projection at fixed observed poses, not a new fixture or measured deformation.",
+      "metric_definition": "counts of frozen endpoints positive on both axes / mm / 8",
+      "n_trials": null,
+      "n_samples": 8,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Reserve from this gate is not a field uncertainty specification or independent hardware measurement."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b32eee5a078a2a9e02c8285cdc94dad0b590c791dbaab1140511e742063b986f"
+    },
+    {
+      "candidate_page": "/posts/keeping-robot-identity-stable/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-025.c01",
+      "claim_en": "Two units of one device model can belong to a bimanual platform, distinguished by roles without a fabricated second device model.",
+      "claim_zh": "同一设备型号可参与双臂组合，使用角色区分，不凭空分配第二种设备型号。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/docs/DEVICE_IDENTITY_MAPPING.md#L45-L76",
+      "pinned_ref": "846f47b1588a25a194addf8fa3511f5cdf76ec4d",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Model identity and role declarations are not measured deployment binding",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b89c37b5fb9ec9b7e4d70f04360f445075e1fe090c8936af4858281fa1d482ab"
+    },
+    {
+      "candidate_page": "/posts/keeping-robot-identity-stable/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-025.c02",
+      "claim_en": "Resolution tries ecosystem ID, registry ID and then alias, with empty values, shadowing and unknown entries rejected.",
+      "claim_zh": "名称解析依序尝试生态 ID、注册表 ID、别名，并拒绝空值、遮蔽与未知条目。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/src/jcheng_devices/identity.py#L485-L538",
+      "pinned_ref": "846f47b1588a25a194addf8fa3511f5cdf76ec4d",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Alias shadowing rejection, coverage and explicit failure",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "45e01cdbf14020af0bd3118ef60938dcd0726ceb9c6fa17f38485dbc9ed87308"
+    },
+    {
+      "candidate_page": "/posts/keeping-robot-identity-stable/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-025.c03",
+      "claim_en": "Canonical hashes identify configuration snapshots, while runtime mapping and measured limits come from the deployment profile.",
+      "claim_zh": "规范化内容哈希用于追踪配置快照，而运行时映射和实测限制来自部署侧配置。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/docs/SOURCE_OF_TRUTH.md#L29-L66",
+      "pinned_ref": "846f47b1588a25a194addf8fa3511f5cdf76ec4d",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Model versus deployment profile; canonical hashes",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "5bbdb2801a3025150b31869b6d08c71862bebdf92ca6ceb2a7b28a4eb580733d"
+    },
+    {
+      "candidate_page": "/posts/keeping-robot-identity-stable/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-025.c04",
+      "claim_en": "Profiles require a distinction between supported verification, partial verification and unknown fields.",
+      "claim_zh": "配置文件要求区分有证据的验证范围、部分核验和未知。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/docs/PROFILE_SCHEMA.md#L113-L165",
+      "pinned_ref": "846f47b1588a25a194addf8fa3511f5cdf76ec4d",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Evidence links, scope and unknown fields",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "432bfa1b495d11f79128daaa8a3ffa4d02a8d2718b1b350a1a882d4da56d8659"
+    },
+    {
+      "candidate_page": "/posts/scenario-skill-and-task-orchestration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-026.c01",
+      "claim_en": "Scenario files declare metrics and thresholds; benchmark reports emit results without changing thresholds.",
+      "claim_zh": "场景文件声明指标和门槛，基准报告写结果而不改阈值。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-scenarios/blob/aa2d2114a082b7ca4e1c9f665a1d7b65614485f5/docs/EVALUATION_MODEL.md#L1-L30",
+      "pinned_ref": "aa2d2114a082b7ca4e1c9f665a1d7b65614485f5",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Defines metrics and verification tiers independent from outcomes",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "189b76fc3ab088b1d194ddda069785deb364ce4e62c575cecdd60e6310990a8b"
+    },
+    {
+      "candidate_page": "/posts/scenario-skill-and-task-orchestration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-026.c02",
+      "claim_en": "A threshold change needs a new evaluation version; intervention and unknown do not count as autonomous success.",
+      "claim_zh": "阈值改变需要新评估版本，干预和未知不能作为自主成功。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-scenarios/blob/aa2d2114a082b7ca4e1c9f665a1d7b65614485f5/docs/EVALUATION_MODEL.md#L63-L84",
+      "pinned_ref": "aa2d2114a082b7ca4e1c9f665a1d7b65614485f5",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Versioned thresholds and explicit unknown or intervened cases",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "189b76fc3ab088b1d194ddda069785deb364ce4e62c575cecdd60e6310990a8b"
+    },
+    {
+      "candidate_page": "/posts/scenario-skill-and-task-orchestration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-026.c04",
+      "claim_en": "Skill design separates execution completion, physical verification and simulated results.",
+      "claim_zh": "技能设计区分执行完成、物理核验和模拟结果。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-skills/blob/8aede8a8d476a71d5bbd8d4eaa47c13ff7fb397a/docs/APPLICATIONS_INTEGRATION.md#L10-L75",
+      "pinned_ref": "8aede8a8d476a71d5bbd8d4eaa47c13ff7fb397a",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Local mock consumer scope and execution/verification separation",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "d187cad68591e1445b037996463f045d6c82cfd9eb76eaabc3a0af1363c29add"
+    },
+    {
+      "candidate_page": "/posts/scenario-skill-and-task-orchestration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-026.c05",
+      "claim_en": "The OCU D1 mock report separates timeout from known pre-motion rejection and tests a new recovery run without resubmitting the failed motion.",
+      "claim_zh": "OCU D1 Mock 报告区分执行超时与已知执行前拒绝，测试新恢复运行而不重发失败动作。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/docs/ocu/D1-OFFLINE-TASK.md#L30-L87",
+      "pinned_ref": "e8604c17cfc584b68e85f7bb81a06b3ae51d171f",
+      "source_date": "2026-12-06",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Historical scripted mock study",
+      "metric_definition": "reported classifications / one timeout case and one positive recovery control among published mock cases",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b83b03657ef142babd50dfad6f9f3cfeb2cbc5893104a56ecfffc0d40beeae8f"
+    },
+    {
+      "candidate_page": "/posts/recorded-replay-versus-policy-evaluation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-027.c04",
+      "claim_en": "The separate policy baseline has 48 distinct home episodes repeated twice for 96 rows; under recorded-observation input, reached, picked and placed are all zero.",
+      "claim_zh": "单独的策略基准有 48 个不同回合各重跑两次，共 96 行；记录输入条件下 reached、picked、placed 都为 0。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/evidence/recorded-replay.en.md#L16-L35",
+      "pinned_ref": "64dec597230346d68dcdb8943b8feb706d72d48e",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "recorded real_v1 observation input, independent policy evaluation protocol",
+      "metric_definition": "observed counts under the reported baseline / rows; distinct home episodes / 48 repeated home episodes / 96 evaluation rows",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Input source label does not establish physical execution or causal performance comparison."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "ef9e875f989f5d503cd8fe829268121c4aa5df8e18526fe6bc14a2362720884f"
+    },
+    {
+      "candidate_page": "/posts/stationary-base-navigation-evidence/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-029.c01",
+      "claim_en": "The 30 s stationary report logged scans and ICP odometry at 9.99 Hz, with x/y standard deviations of 0.46 and 0.58 mm.",
+      "claim_zh": "在 30 s 静止报告中扫描和 ICP 里程计皆为 9.99 Hz，x、y 标准差分别为 0.46、0.58 mm。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/evidence/20261203_orin_static/README.md#L27-L41",
+      "pinned_ref": "589527bba1feabb4a1ff048b6710a3c815aacb7e",
+      "source_date": "2026-12-03",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Reported 30-second stationary hardware observation",
+      "metric_definition": "reported frequencies and standard deviations / s; Hz; mm / one 30 s stationary session",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "89731a059de5666803e4394d1e9592d317812eecb765f407ee6205e4537c63e4"
+    },
+    {
+      "candidate_page": "/posts/stationary-base-navigation-evidence/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-029.c02",
+      "claim_en": "The configured transform matched the measured geometry in the later static check, and planner-only returned a path that was not executed.",
+      "claim_zh": "实测几何应用后与发布变换一致，规划返回路径但没有执行。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/evidence/20261203_orin_static/README.md#L43-L84",
+      "pinned_ref": "589527bba1feabb4a1ff048b6710a3c815aacb7e",
+      "source_date": "2026-12-03",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Measured mount, loaded transforms, planning and self-occlusion",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "89731a059de5666803e4394d1e9592d317812eecb765f407ee6205e4537c63e4"
+    },
+    {
+      "candidate_page": "/posts/stationary-base-navigation-evidence/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-029.c03",
+      "claim_en": "Planner-only returned SUCCEEDED while the collision monitor reported STOP under self-occlusion. Navigation in motion was unverified.",
+      "claim_zh": "规划返回 SUCCEEDED，碰撞监视器仍因自身遮挡报告 STOP，未验证导航运动。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/evidence/20261203_orin_static/README.md#L43-L84",
+      "pinned_ref": "589527bba1feabb4a1ff048b6710a3c815aacb7e",
+      "source_date": "2026-12-03",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "Measured mount, loaded transforms, planning and self-occlusion",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "89731a059de5666803e4394d1e9592d317812eecb765f407ee6205e4537c63e4"
+    },
+    {
+      "candidate_page": "/posts/stationary-base-navigation-evidence/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-029.c04",
+      "claim_en": "The intent mapper rejects out-of-envelope input without clipping and requires a strictly increasing sequence.",
+      "claim_zh": "意图映射拒绝超界值而不裁剪，序列须单调递增。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/ros2_ws/src/jcheng_mobile_bringup/jcheng_mobile_bringup/intent.py#L138-L200",
+      "pinned_ref": "589527bba1feabb4a1ff048b6710a3c815aacb7e",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Source-level validation of finite values, ordering and range",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "7382c3ff44e17d61516d8d32a2872f95ae175b881458fc30003af4d6af9ba510"
+    },
+    {
+      "candidate_page": "/posts/smolvla-tensorrt-precision-denoising-trade-offs/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-030.c01",
+      "claim_en": "The old ten-step engine measures 105.61/105.43 ms p50, the new ten-step engine 99.41 ms in both fixtures, and the five-step engine 82.93/82.80 ms.",
+      "claim_zh": "旧 10 步引擎的 p50 为 105.61/105.43 ms；新 10 步为两个 99.41 ms，5 步为 82.93/82.80 ms。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/smolvla-tensorrt-precision-denoising-trade-offs/#evidence-disclosure",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-11-29",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "single AGX Orin TensorRT experimental setup",
+      "metric_definition": "median latency by engine and fixture / ms / two fixed archived inputs, 50 iterations per timing fixture in the reported benchmark",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No inference distribution across tasks or control-loop period claimed."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "0e5c01498fc7cc793ce8ea520c26bc8713276d5d89dc9da48345ce659df9a420"
+    },
+    {
+      "candidate_page": "/posts/smolvla-tensorrt-precision-denoising-trade-offs/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-030.c02",
+      "claim_en": "The patch moves the attention path to FP16 while retaining FP32 positional RoPE trigonometry before casting to the tensor dtype for rotation.",
+      "claim_zh": "补丁将注意力关键路径移至 FP16，同时保留 RoPE 位置三角函数的 FP32 计算，再转到张量 dtype 旋转。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261129-smolvla-trt/scripts/fp16_attn_patch.py#L27-L125",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-11-29",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "software patch in archived export work, not a blanket conversion",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Other projections and selected normalization operations retain separate precision treatment."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "247be73f0a3a8c3f9572e06d9eff87de72ad2e61ff7d1320044ea589d2999149"
+    },
+    {
+      "candidate_page": "/posts/smolvla-tensorrt-precision-denoising-trade-offs/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-030.c03",
+      "claim_en": "The same-weight eager five-versus-ten-step comparison yields max absolute output differences 0.13651/0.11988; the five-step engine was built without replacing ten steps as default.",
+      "claim_zh": "同权重 eager 5 步与 10 步的最大绝对输出差为 0.13651/0.11988，5 步构建但未替换默认 10 步。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/smolvla-tensorrt-precision-denoising-trade-offs/#evidence-disclosure",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-11-29",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "same weights, different denoising schedule",
+      "metric_definition": "maximum absolute output difference / output-coordinate scalar / two fixed inputs, max across output coordinates",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "These are numeric output drifts, not centimetres, radians, task errors or observed safety outcomes."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "0e5c01498fc7cc793ce8ea520c26bc8713276d5d89dc9da48345ce659df9a420"
+    },
+    {
+      "candidate_page": "/posts/smolvla-tensorrt-precision-denoising-trade-offs/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-030.c04",
+      "claim_en": "Reported whole-graph graph and no-graph medians are near 99.42 and 99.41 ms, and fixture two's ten-step reference is old FP16.",
+      "claim_zh": "两次整图 CUDA graph 与非 graph 的 p50 接近 99.42 和 99.41 ms；第二夹具的 10 步参考为旧 FP16。",
+      "source_kind": "Owner-authorized summary of a restricted-locator record",
+      "public_url": "https://jerichocheng.github.io/posts/smolvla-tensorrt-precision-denoising-trade-offs/#evidence-disclosure",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-11-29",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "graph timing paths use different harnesses; numerical reference meaning follows detailed fixture note",
+      "metric_definition": "median timings and documented reference correction / ms / two reported timing modes; two fixture reference types",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No broad claim about graph scheduling, production runtime, or second-fixture BF16 equivalence."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "0e5c01498fc7cc793ce8ea520c26bc8713276d5d89dc9da48345ce659df9a420"
+    },
+    {
+      "candidate_page": "/posts/cross-session-action-learning-constant-velocity/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-031.c01",
+      "claim_en": "The 16-D action predictor uses ten prior commands with no visual or same-time command-cache input; primary split has 269 train, 102 validation and 181 test episodes, plus two extra held-out sessions.",
+      "claim_zh": "16 维命令预测使用此前 10 个动作，无视觉或同步 command-cache 输入；主划分为 269 训练、102 验证、181 测试回合，另有两个额外留出会话。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/ACTION_LEARNING_REPORT.md#L3-L65",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "episode windows stay in one session by dataset split; normalization from training sessions",
+      "metric_definition": "protocol specification / episodes; history samples / primary splits plus distinct named extra sessions",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No independent measured-state, physical transfer or action-effect evidence."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "a52733b9000daa10ae8bb5f0590adbb7c00005ce775f2c7c9347758f723c3a8c"
+    },
+    {
+      "candidate_page": "/posts/cross-session-action-learning-constant-velocity/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-031.c02",
+      "claim_en": "The recorded horizon 1/8 table gives 0.00133/0.01774 for constant velocity, 0.00347/0.02077 for residual TCN and 0.00553/0.02432 for the eight-step Transformer.",
+      "claim_zh": "排序表中常速度第 1/8 步为 0.00133/0.01774，Residual TCN 为 0.00347/0.02077，8 步 Transformer 为 0.00553/0.02432。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/data/leaderboard.csv#L1-L15",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "all channels combined; matching step and reported protocol",
+      "metric_definition": "absolute coordinate error averaged at each step / recorded aggregate coordinate MAE, not clean physical accuracy / ordered windows from named primary test sessions; CV and residual capped at 40,000; some standard learned runs capped at 30,000",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Stronger causal ranking requires matched test indices. Reported units are not isolated physical joint errors."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "853dfcca32c327fd03106582127c5d4b5f21988dd5efb5242a9b433b05bb02ae"
+    },
+    {
+      "candidate_page": "/posts/cross-session-action-learning-constant-velocity/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-031.c03",
+      "claim_en": "In the separate 100-step autoregressive evaluation, constant velocity, non-residual TCN-C8 and zero-order hold have step-100 errors about 0.344, 0.314 and 0.280, respectively.",
+      "claim_zh": "单独的 100 步自回归中，常速度、普通 TCN-C8、零阶保持在第 100 步分别约为 0.344、0.314、0.280。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/data/action_learning.json",
+      "pinned_ref": "9af4af2b640e8db07491e9affaa6d3af2d397466",
+      "source_date": "2026-12-02",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "feedback of predicted first-step commands into input context; no plant dynamics",
+      "metric_definition": "open-loop teacher-free output command discrepancy at step 100 / recorded aggregate coordinate MAE / rollout protocol starts drawn from up to 30 test episodes; short episodes skipped",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The TCN here is not the residual TCN in the short-horizon table; none is a validated physical closed-loop policy."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "34e570f5d1739fa7d54979e7e3caa0d1f169d6a702fd0917ecdb9a964125086e"
+    },
+    {
+      "candidate_page": "/posts/what-cross-device-mock-transfer-verifies/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-032.c01",
+      "claim_en": "Four device-by-layout groups ran ten normal cases each, yielding 40/40 accepted; seven special conditions per group gave 28/28 expected classifications.",
+      "claim_zh": "四个设备×布局组各运行 10 个常规用例，40/40 通过；7 种特殊情况每组各试一次，28/28 分类匹配。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L1-L48",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Reported 2026-12-07 offline mock only",
+      "metric_definition": "agreement with frozen expected results / task runs/classifications / 4 groups × 10 normal; 4 × 7 special",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "48f6c7c940616e28f6df426819aec9301a0ded18e9f3378b4c1687e40c98e966"
+    },
+    {
+      "candidate_page": "/posts/what-cross-device-mock-transfer-verifies/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-032.c02",
+      "claim_en": "All 12 catalogue references resolved; the runner did not invoke a skill, and mock declaration was separate from hardware admission.",
+      "claim_zh": "校验 12/12 技能目录引用，运行过程没有调用技能，Mock 声明与实机准入分开。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L132-L180",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Experiment builder, declarative scene and mock gateway",
+      "metric_definition": "exact resolutions / catalogue triples / 12 skill/version/binding checks",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "48f6c7c940616e28f6df426819aec9301a0ded18e9f3378b4c1687e40c98e966"
+    },
+    {
+      "candidate_page": "/posts/what-cross-device-mock-transfer-verifies/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-032.c03",
+      "claim_en": "The two layouts used the same recipe hash for each device; geometry informed preflight and acceptance state, not motion generation.",
+      "claim_zh": "相同设备的两种布局使用相同 recipe SHA；布局只用于预检和接受状态。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L79-L130",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Normal cases, special classifications, repeated recipe hashes and threshold absence",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "48f6c7c940616e28f6df426819aec9301a0ded18e9f3378b4c1687e40c98e966"
+    },
+    {
+      "candidate_page": "/posts/what-cross-device-mock-transfer-verifies/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-032.c04",
+      "claim_en": "The 80 mm boundary was classified according to each mock declaration; four benchmark groups reported 1.0 but no threshold was registered, so it was inconclusive.",
+      "claim_zh": "80 mm 边界在两个模拟设备中按各自声明分类；四组基准均为 1.0，但无阈值，结论 inconclusive。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L79-L130",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Normal cases, special classifications, repeated recipe hashes and threshold absence",
+      "metric_definition": "grouped mock success fraction / mm; fraction / 10 normal trials per benchmark group",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Article audit read existing source and records without executing a robot, simulation or model."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "48f6c7c940616e28f6df426819aec9301a0ded18e9f3378b4c1687e40c98e966"
+    },
+    {
+      "candidate_page": "/posts/defining-blind-tray-seating-evaluation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-033.c02",
+      "claim_en": "Two regression negatives and two historical pilot cases were recorded separately.",
+      "claim_zh": "两个回归负例与两个历史先导病例单独登记。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-piper-tray-acceptance/result.md#L89-L151",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Two-axis acceptance; one pilot imported, one rejected",
+      "metric_definition": "two records per reported diagnostic partition / trial / 2",
+      "n_trials": null,
+      "n_samples": 2,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Regression false positives do not estimate formal field rates."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "ea1b7a02754924889808794c53461e54f8f83f8937fa28ad1b5ff5d6d59896a5"
+    },
+    {
+      "candidate_page": "/posts/defining-blind-tray-seating-evaluation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-033.c03",
+      "claim_en": "The protocol predeclares post-release evidence, clock/calibration and independently assigned labels.",
+      "claim_zh": "预先要求释放后证据、时钟与标定、独立标签。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-piper-tray-acceptance/result.md#L89-L151",
+      "pinned_ref": "d5eb1dcbcddec88d7025740a4416aba23ec9e17a",
+      "source_date": "2026-12-07",
+      "evidence_mode": [
+        "planned"
+      ],
+      "validation_scope": "Prospective blind sampling and exclusion rules",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Physical acquisition remains pending."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "ea1b7a02754924889808794c53461e54f8f83f8937fa28ad1b5ff5d6d59896a5"
+    },
+    {
+      "candidate_page": "/posts/fourteen-poses-armpi-hand-eye-calibration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-035.c01",
+      "claim_en": "Fourteen accepted samples from a 15-pose session supplied a mean board estimate.",
+      "claim_zh": "15 个录制配置中有 14 个通过，板位姿用通过项的均值。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase2/CALIBRATION_POSES.md#L1-L67",
+      "pinned_ref": "8bd58f23dea03c689ddf17761d075d7eca70d072",
+      "source_date": "2026-11-17",
+      "evidence_mode": [
+        "hardware-readonly"
+      ],
+      "validation_scope": "ArmPi link4-mounted camera and checkerboard estimate; package preparation uses historic captures",
+      "metric_definition": "Fourteen accepted samples / pose / 15",
+      "n_trials": null,
+      "n_samples": 15,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "About 3 mm and 0.4° source uncertainty does not validate new poses."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "9d493ace6f32b8b0d5c87cf624ed342e6def4e2ce2f7241b0ca1fa416339499f"
+    },
+    {
+      "candidate_page": "/posts/fourteen-poses-armpi-hand-eye-calibration/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-035.c02",
+      "claim_en": "An offline selector evaluated 14,176 configurations, retained 3,093 candidates after model filtering and selected 24.",
+      "claim_zh": "离线选择器评估了 14,176 个配置，留下 3,093 个通过模型筛选的候选，从中选出 24 个。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/evidence/calibration/20261117/pose_selection/README.md#L20-L49",
+      "pinned_ref": "8bd58f23dea03c689ddf17761d075d7eca70d072",
+      "source_date": "2026-11-17",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Nominal board estimate and existing mount transform; predicted visibility and weighted view diversity with provisional joint bounds; no collision checking.",
+      "metric_definition": "3,093 passed model filtering; 24 selected. / pose / 14176",
+      "n_trials": null,
+      "n_samples": 14176,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Candidate 24 poses were not physically executed in this selection."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "b329e683a014a9e6a146e3a13487d9c0cc2e7459dc16328085d2bb037888e861"
+    },
+    {
+      "candidate_page": "/posts/debugging-empty-simulation-contact-stream/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-036.c02",
+      "claim_en": "The Gazebo 8.15.0 record reports that the contact plugin loaded but the observed channel had no publisher in both the task scene and a minimal drop example.",
+      "claim_zh": "Gazebo 8.15.0 记录报告接触插件加载但无接触发布者；工作场景和最小跌落实验均出现该症状。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L11-L24",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Task simulation and minimal drop world; observed topic inspection and intentional contact.",
+      "metric_definition": "recorded diagnostic symptom in two configurations / test scenes / 2",
+      "n_trials": null,
+      "n_samples": 2,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The absent stream is not evidence of physical or simulated collision absence. No generalized Gazebo defect established."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "80a900695a41a67d9db5aa866aad39b13df942f7e1494f857a70b67fb6f946b8"
+    },
+    {
+      "candidate_page": "/posts/debugging-empty-simulation-contact-stream/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-036.c03",
+      "claim_en": "In the historical comparison, Gazebo acknowledged six actions but logged no contact and no lift; the corresponding historical MuJoCo run recorded contacts and lifted.",
+      "claim_zh": "匹配意图的历史运行中，Gazebo 六段动作均成功回读但没有接触记录且没有提升；MuJoCo 历史配对出现接触并提升。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L221-L260",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Same intended sequence and tray; differing collision geometry, stiffness/friction and observation paths. Gazebo file gazebo_c2c3_joint6zero.json and MuJoCo nominal archive cross-checked.",
+      "metric_definition": "qualitative comparison of archived task outcomes / engine-condition pair / 1",
+      "n_trials": null,
+      "n_samples": 1,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Observed engine disagreement; no ranking of accuracy, and amended harness values require remeasurement."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "80a900695a41a67d9db5aa866aad39b13df942f7e1494f857a70b67fb6f946b8"
+    },
+    {
+      "candidate_page": "/posts/kinematic-identifiability-despite-small-fit-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-038.c01",
+      "claim_en": "Sixteen of 64 sign masks meet firmware/base conditions; 26 single-joint zero-offset alternatives remain plausible.",
+      "claim_zh": "64 个符号掩码中 16 个通过固件与底面约束，26 个单关节零位候选仍可行。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L6-L123",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Historical reconstructed inputs and simplified gates",
+      "metric_definition": "Admissible signs under two data-derived constraints / hypothesis / 64",
+      "n_trials": null,
+      "n_samples": 64,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "No independently labelled physical poses in that record."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "61564fa3675908d9255bfc5edfe188a1ba85d064cbac278f208623a7d0c25fa9"
+    },
+    {
+      "candidate_page": "/posts/kinematic-identifiability-despite-small-fit-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-038.c02",
+      "claim_en": "Synthetic fixed-pose and full-orientation cases yield ranks 6 and 12.",
+      "claim_zh": "合成固定姿态与完整方向组分别得到秩 6 和 12。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/KIC-G1.2-REPORT.md#L159-L189",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Twelve base/TCP parameters under synthetic case definitions",
+      "metric_definition": "Numerical rank of the solver system / rank / 12",
+      "n_trials": null,
+      "n_samples": 12,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Jacobian scaling and constraints are setup-specific."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "bf6b8f7594e034fc37ec6e516db516cd610b1ce6b904c6764738e95c3c310eda"
+    },
+    {
+      "candidate_page": "/posts/kinematic-identifiability-despite-small-fit-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-038.c03",
+      "claim_en": "One-degree and quarter-degree perturbation assumptions correspond to 20.6 and 5.1 mm p95 simulated TCP displacement.",
+      "claim_zh": "零位 1° 与 0.25° 假设对应 20.6 和 5.1 mm 的模型 TCP p95 位移。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L6-L123",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "offline"
+      ],
+      "validation_scope": "Sensitivity over historical states, model propagation",
+      "metric_definition": "p95 sensitivity, conditional on declared perturbation / mm",
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Not calibrated error probabilities."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "61564fa3675908d9255bfc5edfe188a1ba85d064cbac278f208623a7d0c25fa9"
+    },
+    {
+      "candidate_page": "/posts/kinematic-identifiability-despite-small-fit-error/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-038.c04",
+      "claim_en": "Independent 6D observations and held-out hardware validation were still missing.",
+      "claim_zh": "独立6D观测与留出硬件验证仍缺。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-G2-READINESS-UPDATE.md#L20-L58",
+      "pinned_ref": "4086ebc098e6b3e7b157d8bd23fb25153563833c",
+      "source_date": "2026-12-08",
+      "evidence_mode": [
+        "planned"
+      ],
+      "validation_scope": "G2 readiness audit",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Synthetic validation does not admit hardware calibration."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "aa1464341d04617f64d43eb92ee5673b3c117d7de0b2c038b8609f550a0375e7"
+    },
+    {
+      "candidate_page": "/posts/historical-ros2-translation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-042.c01",
+      "claim_en": "The original documents an eight-week project, its author’s learning process and three debugging cases.",
+      "claim_zh": "原文记录 8 周项目、个人学习过程和三个调试案例。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/JerichoCheng.github.io/blob/3471efd3841ea2eade393364bd729ff65314b9c1/content/posts/ros2-arm-overview.zh.md",
+      "pinned_ref": "3471efd3841ea2eade393364bd729ff65314b9c1",
+      "source_date": "2026-09-15",
+      "evidence_mode": [
+        "simulation"
+      ],
+      "validation_scope": "Author’s historical published account; ROS 2 Jazzy and simulated Panda demo",
+      "metric_definition": "Source-reported duration / week / 8",
+      "n_trials": null,
+      "n_samples": 8,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Personal motivations and observed outcomes are attribution to the published author, not newly verified interviews."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved.",
+      "source_sha256": "6c0589bd13e45f9c0b079cb467d13295fb9eb8553e6d3812876d33d54288267c"
+    },
+    {
+      "candidate_page": "/posts/historical-ros2-translation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-042.c02",
+      "claim_en": "The final example uses the Panda configuration, fixed goals and four stages.",
+      "claim_zh": "最终示例使用 Panda 配置、固定目标和四阶段流程。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/eb08b9b5ad29a2ac44a49fc1d9f6c6ef67f68f59/ros2_ws/src/arm_moveit_demo/src/pick_place_demo.cpp",
+      "pinned_ref": "eb08b9b5ad29a2ac44a49fc1d9f6c6ef67f68f59",
+      "source_date": "2026-09-14",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Pinned host and source example",
+      "metric_definition": "Source sequence stages / stage / 4",
+      "n_trials": null,
+      "n_samples": 4,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "The arm execute return values are not checked; no independent object outcome asserted."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/historical-ros2-translation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-042.c03",
+      "claim_en": "Planning Scene supports collision and constraint checking; optimization depends on configured planning pipeline.",
+      "claim_zh": "Planning Scene 支持按碰撞场景与约束检查，不存在通用最短轨迹保证。",
+      "source_kind": "Pinned upstream documentation",
+      "public_url": "https://github.com/moveit/moveit2_tutorials/blob/23140e1a6cc0a55bd7326b29ba9600985e4cda45/doc/examples/planning_scene/planning_scene_tutorial.rst",
+      "pinned_ref": "23140e1a6cc0a55bd7326b29ba9600985e4cda45",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Current upstream behavior used for clarification",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Exact historical optimizer and planning scene contents unknown."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/posts/historical-ros2-translation/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "TW-042.c04",
+      "claim_en": "Upstream component docs support the Gazebo plugin role and Jazzy ParallelGripperCommand.",
+      "claim_zh": "上游组件文档支持 Gazebo 插件与 Jazzy ParallelGripperCommand 的机制。",
+      "source_kind": "Pinned upstream documentation",
+      "public_url": "https://github.com/ros-controls/ros2_controllers/blob/bf44820dcca609507a1e29c1af02b31e03f8c39a/parallel_gripper_controller/doc/userdoc.rst",
+      "pinned_ref": "bf44820dcca609507a1e29c1af02b31e03f8c39a",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Upstream Jazzy documentation with historical article and own launch file",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Exact earlier upstream checkout and KDL trace pending."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "candidate_page": "/cv/",
+      "verified_at": "2026-12-09",
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "claim_id": "CV-CPU-01",
+      "claim_en": "The C CPU scheduling simulator separates scheduling strategy from its main loop and registers Priority Round Robin, Round Robin, SJF and SRTF.",
+      "claim_zh": "C 语言 CPU 调度模拟器将调度策略与主循环分离，注册了优先级时间片轮转、时间片轮转、SJF 和 SRTF。",
+      "source_kind": "Pinned public engineering record",
+      "public_url": "https://github.com/JerichoCheng/cpu-scheduler-sim/blob/6853e63c3910a16806523caa2b8e61132fbbe864/src/scheduler.c#L65-L137",
+      "pinned_ref": "6853e63c3910a16806523caa2b8e61132fbbe864",
+      "source_date": "Undated source at pinned reference",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "The four policies and strategy dispatch are visible in the pinned C implementation.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "The referenced record supports the technical account. It provides the basis for any specifically attributed work.",
+      "limitations": [
+        "Scope is the published simulation code and its listed policies."
+      ],
+      "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
     }
   ],
   "additional_sources": [
