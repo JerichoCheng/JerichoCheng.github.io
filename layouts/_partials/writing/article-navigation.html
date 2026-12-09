@@ -1,0 +1,56 @@
+{{ $current := . }}
+{{ $all := partial "writing/pages.html" . }}
+{{ range .GetTerms "series" }}
+  {{ if ge (len .RegularPages) 2 }}
+    {{ $members := .RegularPages.ByParam "series_order" }}
+    <nav class="writing-series-nav" aria-label="{{ i18n "tw_series" }}">
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <ul class="writing-links">
+        {{ range $index, $page := $members }}
+          {{ if eq $page $current }}
+            {{ if gt $index 0 }}{{ with index $members (sub $index 1) }}<li><a rel="prev" href="{{ .RelPermalink }}">{{ i18n "tw_previous" }} {{ .Title }}</a></li>{{ end }}{{ end }}
+            {{ if lt (add $index 1) (len $members) }}{{ with index $members (add $index 1) }}<li><a rel="next" href="{{ .RelPermalink }}">{{ i18n "tw_next" }} {{ .Title }}</a></li>{{ end }}{{ end }}
+          {{ end }}
+        {{ end }}
+      </ul>
+    </nav>
+  {{ end }}
+{{ end }}
+
+{{ $related := slice }}
+{{ range .Params.related_article_ids }}
+  {{ $id := . }}
+  {{ with index (where $all "Params.id" $id) 0 }}{{ $related = $related | append . }}{{ end }}
+{{ end }}
+{{ if not $related }}
+  {{ $topic := partial "writing/topic-id.html" . }}
+  {{ range $all }}
+    {{ if and (ne . $current) (eq (partial "writing/topic-id.html" .) $topic) }}
+      {{ $related = $related | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if or $related .Params.related_project_ids .Params.related_research_anchors }}
+<section class="writing-related" aria-labelledby="writing-related">
+  <h2 id="writing-related">{{ i18n "tw_related" }}</h2>
+  <ul class="writing-links">
+    {{ range first 4 $related }}<li><a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}">{{ .Title }}</a>{{ if ne .Language.Lang site.Language.Lang }} <span class="muted">{{ i18n "g2_writing_fallback" }}</span>{{ end }}</li>{{ end }}
+    {{ range .Params.related_project_ids }}
+      {{ with site.GetPage (printf "/projects/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}
+    {{ end }}
+    {{ $research := site.GetPage "/research" }}
+    {{ with $research }}
+      {{ $url := .RelPermalink }}
+      {{ $headings := .Fragments.HeadingsMap }}
+      {{ range $current.Params.related_research_anchors }}
+        {{ with index $headings . }}<li><a href="{{ $url }}#{{ .ID }}">{{ .Title | plainify }}</a></li>{{ end }}
+      {{ end }}
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ with .GetTerms "tags" }}
+<ul class="post-tags">
+  {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+</ul>
+{{ end }}

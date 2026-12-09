@@ -1,0 +1,6 @@
+{{ $pages := (site.GetPage "/posts").RegularPages }}
+{{ if ne site.Language.Lang hugo.Sites.Default.Language.Lang }}
+  {{ $originals := where (hugo.Sites.Default.GetPage "/posts").RegularPages "IsTranslated" false }}
+  {{ $pages = $pages | append $originals }}
+{{ end }}
+{{ return $pages.ByDate.Reverse }}

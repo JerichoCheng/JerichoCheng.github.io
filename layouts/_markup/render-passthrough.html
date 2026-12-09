@@ -1,0 +1,7 @@
+{{- if eq .Page.Layout "writing" -}}
+  {{- $display := eq .Type "block" -}}
+  {{- $math := transform.ToMath .Inner (dict "displayMode" $display "output" "mathml") -}}
+  {{- if $display -}}<div class="writing-equation">{{ $math }}</div>{{- else -}}{{ $math }}{{- end -}}
+{{- else -}}
+  {{- if eq .Type "block" -}}{{ printf "$$%s$$" .Inner }}{{- else -}}{{ printf "$%s$" .Inner }}{{- end -}}
+{{- end -}}

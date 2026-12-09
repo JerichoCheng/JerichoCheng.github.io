@@ -7,7 +7,7 @@
 </head>
 <body id="top" class="{{ if .IsHome }}g2-home{{ end }}">
   {{ partial "g2/header.html" . }}
-  <main id="main-content" class="{{ if .IsHome }}g2-container{{ else }}main{{ if in (slice "term" "taxonomy") .Kind }} main-taxonomy{{ end }}{{ end }}" tabindex="-1">
+  <main id="main-content" class="{{ if .IsHome }}g2-container{{ else }}main{{ if and (in (slice "term" "taxonomy") .Kind) (ne .Section "series") }} main-taxonomy{{ end }}{{ end }}" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "g2/footer.html" . }}

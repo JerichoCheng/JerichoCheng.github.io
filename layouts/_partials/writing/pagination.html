@@ -1,0 +1,6 @@
+{{ if gt .TotalPages 1 }}
+<nav class="pagination" aria-label="{{ i18n "tw_pagination" }}">
+  {{ with .Prev }}<a class="prev" rel="prev" href="{{ .URL }}">{{ i18n "prev_page" }}</a>{{ end }}
+  {{ with .Next }}<a class="next" rel="next" href="{{ .URL }}">{{ i18n "next_page" }}</a>{{ end }}
+</nav>
+{{ end }}

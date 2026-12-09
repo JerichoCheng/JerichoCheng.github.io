@@ -1,31 +1,48 @@
 {{ define "main" }}
-<div class="desktop-spread">
+{{ $pages := partial "writing/pages.html" . }}
+{{ $paginator := .Paginate $pages }}
+{{ $firstPage := eq $paginator.PageNumber 1 }}
+{{ $featured := first 3 (where $pages "Params.featured" true) }}
+{{ if and (not $featured) (eq (len $pages) 1) }}{{ $featured = $pages }}{{ end }}
+{{ $series := slice }}
+{{ range site.Taxonomies.series }}
+  {{ if ge (len .Pages) 2 }}{{ $series = $series | append .Page }}{{ end }}
+{{ end }}
+
+<div class="desktop-spread writing-page">
   <div class="spread-heading">
     {{ partial "g2/page-intro.html" . }}
     {{ partial "g2/writing-tools.html" . }}
   </div>
   <div class="spread-body">
-    {{ $paginator := .Paginate .RegularPages.ByDate.Reverse }}
-    {{ $posts := $paginator.Pages }}
-    {{ if not $posts }}
-      {{ $posts = hugo.Sites.Default.GetPage "/posts" }}
-      {{ $posts = $posts.RegularPages.ByDate.Reverse }}
-    {{ end }}
-    <div class="writing-list">
-      {{ range $posts }}
-        <article lang="{{ .Language.Locale }}">
-          <p class="field-label"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></p>
-          <h2><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a></h2>
-          <p>{{ .Summary }}</p>
-          {{ if ne $.Language.Lang .Language.Lang }}<p class="field-label" lang="{{ $.Language.Locale }}">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
-        </article>
+    {{ if $firstPage }}
+      {{ with $featured }}
+      <section aria-labelledby="writing-featured">
+        <h2 id="writing-featured">{{ i18n "tw_featured" }}</h2>
+        <div class="writing-list">
+        {{ range . }}{{ partial "writing/article-row.html" (dict "page" . "heading" 3) }}{{ end }}
+        </div>
+      </section>
       {{ end }}
-    </div>
-    {{ if gt $paginator.TotalPages 1 }}
-    <nav class="pagination" aria-label="{{ i18n "g2_writing" }}">
-      {{ with $paginator.Prev }}<a class="prev" rel="prev" href="{{ .URL }}">← {{ i18n "prev_page" }}</a>{{ end }}
-      {{ with $paginator.Next }}<a class="next" rel="next" href="{{ .URL }}">{{ i18n "next_page" }} →</a>{{ end }}
-    </nav>
+      <section aria-labelledby="writing-topics">
+        <h2 id="writing-topics"><a href="{{ (site.GetPage "/topics").RelPermalink }}">{{ i18n "tw_topics" }}</a></h2>
+        {{ partial "writing/topics.html" . }}
+      </section>
+      {{ with $series }}
+      <section aria-labelledby="writing-series">
+        <h2 id="writing-series"><a href="{{ (site.GetPage "/series").RelPermalink }}">{{ i18n "tw_series" }}</a></h2>
+        <ul class="writing-links">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+      </section>
+      {{ end }}
+    {{ end }}
+    {{ if or (gt (len $pages) 1) (not $featured) }}
+    <section aria-labelledby="writing-all">
+      <h2 id="writing-all">{{ i18n "tw_all" }}</h2>
+      <div class="writing-list">
+        {{ range $paginator.Pages }}{{ partial "writing/article-row.html" (dict "page" . "heading" 3) }}{{ end }}
+      </div>
+      {{ partial "writing/pagination.html" $paginator }}
+    </section>
     {{ end }}
   </div>
 </div>

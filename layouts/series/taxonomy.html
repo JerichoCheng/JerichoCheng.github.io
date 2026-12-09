@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="desktop-spread writing-page">
+  <div class="spread-heading">
+    {{ partial "g2/page-intro.html" . }}
+    {{ partial "g2/writing-tools.html" (site.GetPage "/posts") }}
+  </div>
+  <div class="spread-body">
+    {{ $groups := slice }}
+    {{ range .Pages }}
+      {{ if ge (len .RegularPages) 2 }}{{ $groups = $groups | append . }}{{ end }}
+    {{ end }}
+    {{ if $groups }}
+      <ul class="writing-links">{{ range $groups }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    {{ else }}
+      <p><a href="{{ (site.GetPage "/posts").RelPermalink }}">{{ i18n "tw_browse_writing" }}</a></p>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

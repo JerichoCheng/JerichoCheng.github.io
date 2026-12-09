@@ -1,4 +1,4 @@
 ---
 title: Writing
-description: Technical notes on robot models, motion planning, and debugging simulation.
+description: Engineering cases, data audits and research methods for robotics.
 ---

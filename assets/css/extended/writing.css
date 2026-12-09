@@ -1,0 +1,108 @@
+.writing-page .spread-body > section + section {
+  margin-block-start: clamp(28px, 4vw, 52px);
+}
+
+.writing-page .spread-body > section > h2,
+.writing-article-footer h2 {
+  color: var(--primary);
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 500;
+  margin-block-end: 12px;
+}
+
+.writing-page h2 a,
+.writing-topics a,
+.writing-links a,
+.technical-article .post-meta a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.writing-list h3 {
+  font-family: var(--display);
+  font-size: clamp(1.32rem, 2.35vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.32;
+}
+
+.writing-list h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.writing-topics > div {
+  border-block-start: 1px solid var(--border);
+  padding-block: 14px;
+}
+
+.writing-topics dt {
+  color: var(--primary);
+  font-weight: 650;
+  margin-block-end: 3px;
+}
+
+.writing-topics dd {
+  color: var(--secondary);
+  margin-inline-start: 0;
+}
+
+.writing-evidence-modes {
+  color: var(--secondary);
+  margin-block-start: 0.75rem;
+}
+
+.writing-evidence-modes span {
+  margin-inline-start: 0.65rem;
+}
+
+.writing-article-footer {
+  border-block-start: 1px solid var(--border);
+  padding-block-start: 18px;
+}
+
+.writing-article-footer > * + * {
+  margin-block-start: 24px;
+}
+
+.writing-links,
+.writing-series-order {
+  padding-inline-start: 1.3em;
+}
+
+.writing-links li + li {
+  margin-block-start: 7px;
+}
+
+.technical-article .writing-equation {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  padding-block: 6px;
+}
+
+.technical-article .post-content {
+  min-inline-size: 0;
+  overflow-wrap: break-word;
+}
+
+.technical-article .post-content img {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+.technical-article .writing-table {
+  margin-block: 1rem;
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+
+.technical-article .writing-table table {
+  display: table;
+  margin: 0;
+  min-inline-size: 30rem;
+  overflow: visible;
+}
+
+.technical-article .writing-table .align-center { text-align: center; }
+.technical-article .writing-table .align-right { text-align: right; }

@@ -1,0 +1,4 @@
+{{ $topic := "" }}
+{{ with .Params.topics }}{{ $topic = index . 0 }}{{ end }}
+{{ if and (not $topic) (eq .Path "/posts/ros2-arm-overview") }}{{ $topic = "systems" }}{{ end }}
+{{ return $topic }}
