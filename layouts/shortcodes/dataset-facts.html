@@ -1,5 +1,5 @@
 {{ $id := .Get 0 }}{{ $d := index hugo.Data.datasets $id }}
-{{ if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
+{{- if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
   {{ if not (in (.Page.Params.dataset_ids | default slice) $id) }}{{ errorf "%s uses undeclared writing dataset %s" .Page.Path $id }}{{ end }}
 {{ end }}
 {{ if not $d }}{{ errorf "Unknown dataset %s" $id }}{{ end }}
