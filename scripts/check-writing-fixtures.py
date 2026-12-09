@@ -35,6 +35,7 @@ def run(directory):
         '.git', 'node_modules', 'public', 'resources', '.hugo_build.lock', 'qa-output', '__pycache__'))
     posts = source / 'content/posts'
     approvals = source / 'data/writing_approvals.json'
+    directory_files = gate.load(approvals)['directory_files']
     claims_path = source / 'docs/portfolio-g2-1/evidence-register.json'
     media_path = source / 'data/media.json'
     register, media = gate.load(claims_path), gate.load(media_path)
@@ -87,7 +88,7 @@ def run(directory):
         return key, binding
 
     def save_articles(*pairs):
-        write_json(approvals, {'schema': 1, 'articles': dict(pairs)})
+        write_json(approvals, {'schema': 1, 'directory_files': directory_files, 'articles': dict(pairs)})
 
     source_check = ['python3', str(ROOT / 'scripts/check-writing.py'), str(source)]
     build = ['hugo', '--source', str(source), '--destination', str(public), '--cleanDestinationDir']
@@ -169,6 +170,17 @@ def run(directory):
     invoke(source_check, 'Unapproved or missing writing files')
     private.unlink()
     print('Writing source negative passed: extra private file')
+    private_topic = source / 'content/topics/private-fixture.en.md'
+    private_topic.write_text(MARKER)
+    invoke(source_check, 'Unreviewed or missing topic/series source files')
+    private_topic.unlink()
+    print('Writing source negative passed: extra private topic')
+    topic = source / 'content/topics/systems.en.md'
+    good_topic = topic.read_bytes()
+    topic.write_bytes(good_topic + b'\nUnreviewed topic prose.')
+    invoke(source_check, 'approved source digest mismatch')
+    topic.write_bytes(good_topic)
+    print('Writing source negative passed: changed topic prose')
     save_articles(pair(1, fragment='Private path: /home/synthetic/fixture.'), pair(2))
     invoke(source_check, 'private locator')
     print('Writing source negative passed: private source locator')
@@ -195,6 +207,8 @@ def run(directory):
     folder.mkdir(parents=True)
     (folder / '_index.en.md').write_text('---\ntitle: Private series fixture\n---\n\n' + MARKER)
     save_articles(pair(1), pair(2))
+    invoke(source_check, 'Unreviewed or missing topic/series source files')
+    print('Writing source negative passed: extra private series file')
     invoke(build, 'needs at least two approved writing members')
     shutil.rmtree(folder)
     print('Writing Hugo negative passed: private or sparse series metadata')

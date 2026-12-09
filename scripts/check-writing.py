@@ -65,6 +65,30 @@ def compare_file(root, path, sha):
         require(not PRIVATE.search(content.decode('utf-8')), f'{path}: private locator')
 
 
+def source_paths(directory):
+    require(directory.is_dir() and not directory.is_symlink(), f'{directory.name}: expected a real directory')
+    files = set()
+    for path in directory.rglob('*'):
+        require(not path.is_symlink(), f'{directory.name}: symlink in writing sources')
+        if path.is_file():
+            files.add(path.relative_to(directory).as_posix())
+    return files
+
+
+def check_directories(content, files):
+    permitted = r'(?:topics/(?:_index|learning|manipulation|reproducibility|simulation|systems)|'
+    permitted += r'series/(?:_index|[a-z0-9]+(?:-[a-z0-9]+)*/_index))\.(?:en|zh)\.md'
+    actual = {
+        f'{section}/{relative}'
+        for section in ('topics', 'series')
+        for relative in source_paths(content / section)
+    }
+    require(actual == set(files), 'Unreviewed or missing topic/series source files')
+    for path, sha in files.items():
+        require(re.fullmatch(permitted, path), 'unsupported topic/series source path')
+        compare_file(content, path, sha)
+
+
 def check(root):
     approval = load(root / 'data/writing_approvals.json')
     require(approval['schema'] == 1, 'unsupported writing approvals schema')
@@ -72,13 +96,11 @@ def check(root):
     claims = {claim['claim_id']: claim for claim in register}
     require(len(claims) == len(register), 'duplicate claim ID')
     media = load(root / 'data/media.json')
-    posts = root / 'content/posts'
-    require(posts.is_dir() and not posts.is_symlink(), 'content/posts must be a real directory')
-    actual = set()
-    for path in posts.rglob('*'):
-        require(not path.is_symlink(), 'symlink in content/posts')
-        if path.is_file():
-            actual.add(path.relative_to(posts).as_posix())
+    content = root / 'content'
+    require(not content.is_symlink(), 'content must be a real directory')
+    check_directories(content, approval['directory_files'])
+    posts = content / 'posts'
+    actual = source_paths(posts)
     expected = set(LEGACY)
     for key, entry in approval['articles'].items():
         require(re.fullmatch(r'tw-\d{3,}', key), f'{key}: invalid article ID')
@@ -125,7 +147,7 @@ def check(root):
     require(actual == expected, f'Unapproved or missing writing files: {", ".join(sorted(actual ^ expected))}')
     for path, sha in LEGACY.items():
         require(digest_bytes((posts / path).read_bytes()) == sha, f'{path}: inherited source changed')
-    print(f'Writing approvals passed: {len(approval["articles"])} approved pairs, {len(actual)} source files')
+    print(f'Writing approvals passed: {len(approval["articles"])} approved pairs, {len(actual)} post source files, {len(approval["directory_files"])} directory source files')
 
 
 if __name__ == '__main__':
