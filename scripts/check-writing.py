@@ -95,7 +95,10 @@ def check(root):
     register = load(root / 'docs/portfolio-g2-1/evidence-register.json')['claims']
     claims = {claim['claim_id']: claim for claim in register}
     require(len(claims) == len(register), 'duplicate claim ID')
-    media = load(root / 'data/media.json')
+    evidence_assets = {
+        'media': (load(root / 'data/media.json'), {'PUBLIC_APPROVED', 'PUBLIC_LIMITED'}),
+        'datasets': (load(root / 'data/datasets.json'), {'METADATA_ONLY'}),
+    }
     content = root / 'content'
     require(not content.is_symlink(), 'content must be a real directory')
     check_directories(content, approval['directory_files'])
@@ -138,12 +141,14 @@ def check(root):
             require(PIN.fullmatch(claim.get('pinned_ref', '')), f'{key}: claim {claim_id} needs immutable evidence')
             require(not PRIVATE.search(json.dumps(claim, ensure_ascii=False)), f'{key}: private claim locator')
             compare_record(claim_id, sha, claim)
-        for media_id, sha in entry['media'].items():
-            asset = media.get(media_id)
-            require(asset is not None, f'{key}: unknown media {media_id}')
-            require(asset.get('permission_status') in {'PUBLIC_APPROVED', 'PUBLIC_LIMITED'},
-                    f'{key}: unapproved media {media_id}')
-            compare_record(media_id, sha, asset)
+        for category, (assets, statuses) in evidence_assets.items():
+            for asset_id, sha in entry[category].items():
+                asset = assets.get(asset_id)
+                require(asset is not None, f'{key}: unknown {category} {asset_id}')
+                require(asset.get('permission_status') in statuses, f'{key}: unapproved {category} {asset_id}')
+                require(set(asset['claim_ids']) <= set(entry['claims']),
+                        f'{key}: indirect claims for {asset_id} need writing approval')
+                compare_record(asset_id, sha, asset)
     require(actual == expected, f'Unapproved or missing writing files: {", ".join(sorted(actual ^ expected))}')
     for path, sha in LEGACY.items():
         require(digest_bytes((posts / path).read_bytes()) == sha, f'{path}: inherited source changed')

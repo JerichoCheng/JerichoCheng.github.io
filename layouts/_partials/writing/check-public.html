@@ -44,7 +44,7 @@
                      (eq (len $topics) 1) (in (slice "systems" "manipulation" "learning" "simulation" "reproducibility") (index ($topics | append "" ) 0))) }}
         {{ errorf "%s requires a writing type, an evidence mode and one canonical topic" .Path }}
       {{ end }}
-      {{ range $binding := slice (dict "field" "claim_ids" "records" $entry.claims) (dict "field" "media_ids" "records" $entry.media) }}
+      {{ range $binding := slice (dict "field" "claim_ids" "records" $entry.claims) (dict "field" "media_ids" "records" $entry.media) (dict "field" "dataset_ids" "records" $entry.datasets) }}
         {{ $expected := slice }}
         {{ range $key, $value := $binding.records }}{{ $expected = $expected | append $key }}{{ end }}
         {{ if ne (jsonify (sort ((index $p.Params $binding.field) | default slice))) (jsonify (sort $expected)) }}

@@ -1,3 +1,6 @@
+{{ if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
+  {{ errorf "%s must use a reviewed fixed figure or link to the evidence page for this diagram or timeline" .Page.Path }}
+{{ end }}
 {{ $id := .Get 0 }}
 {{ $flows := index hugo.Data.case_flows $id }}
 {{ if not $flows }}{{ errorf "Unknown case flow %q" $id }}{{ end }}
