@@ -35,3 +35,17 @@ The historical ROS 2 repository URL redirects to the same upstream as `jcheng-ma
 - Approved retail material is limited to published metadata and the authorized derivative. Raw capture, model weights, private linked evidence and ownership questions remain outside the public source and delivery.
 
 [Phase 00 baseline](baseline.md) · [Current execution status](execution-log.md)
+
+## Phase 03 · Editorial disposition
+
+The local catalog defines 42 candidates, comprising the 20 seed topics and 22 additional findings or explicitly examined alternatives. The evidence review admitted 36 to dossier preparation, including a separate local review of the historical article's English translation and corrections. Three overlapping candidates reference a canonical article. Two candidates lack the physical evidence needed for their stated question. One raw-data analysis is outside the current access and publication scope.
+
+| Topic | Eligible |
+| --- | ---: |
+| Robotics Systems Engineering | 9 |
+| Robotic Manipulation | 10 |
+| Robot Learning & VLA | 7 |
+| Simulation & Digital Twins | 5 |
+| Research & Reproducibility | 5 |
+
+Each eligible row gives a distinct technical question, its reader benefit, supporting sources, evidence boundaries and owner questions. Blocked candidates have recovery conditions in the private ledger. References from the organization inventory were checked against the candidate set to surface additional subjects including the ArmPi error budget, simulated seating controls, timing quality, device identity, mock transfer, deployment boundaries and inference-runtime trade-offs.
