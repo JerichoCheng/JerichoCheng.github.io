@@ -3,6 +3,7 @@
 import copy
 import importlib.util
 import json
+import re
 import shutil
 import subprocess
 import tempfile
@@ -99,7 +100,16 @@ def run(directory):
                      'en/sitemap.xml'):
         page = (public / relative).read_text(encoding='utf-8')
         assert 'writing-gate-example' in page, relative
-    print('Positive writing fixtures: bilingual articles, topic, series, RSS, search, archive and sitemap')
+    for locale, prefix in (('en', 'en/'), ('zh', '')):
+        page = (public / f'{prefix}posts/writing-gate-example/index.html').read_text(encoding='utf-8')
+        schemas = [json.loads(block) for block in re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>', page, flags=re.S)]
+        posting = next(schema for schema in schemas if schema['@type'] == 'BlogPosting')
+        assert posting['inLanguage'] == locale
+        assert posting['datePublished'].startswith('2020-01-01') and posting['dateModified'].startswith('2020-01-02')
+        assert posting['author']['name'] and MARKER in posting['articleBody']
+        assert 'rel="canonical"' in page and 'hreflang="en-US"' in page and 'hreflang="zh-CN"' in page
+    print('Positive writing fixtures: bilingual articles, topic, series, RSS, search, archive, sitemap and SEO')
     save_articles(*(pair(number) for number in range(1, 13)))
     invoke(source_check)
     invoke(build)
