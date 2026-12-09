@@ -78,5 +78,3 @@ Mock 回归先取得旧代际的租约，再触发受控停止和重置。停止
 - [Renewal generation invariant](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/tests/test_generation_leases.py#L206-L212)
 - [TaskRunner preflight and terminal states](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/runner.py#L175-L265)
 - [执行器如何把提交异常标为结果不明](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/core/executor.py#L41-L57)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

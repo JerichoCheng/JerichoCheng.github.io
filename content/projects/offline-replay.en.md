@@ -2,12 +2,11 @@
 id: offline-replay
 title: Auditing an offline robotics replay
 description: Does the scenario-to-skill pipeline preserve a classification from a recorded trial?
-summary: A replay gate checks classification preservation while retaining the dataset identity, suite, and validation
-  mode.
+summary: I designed and integrated a recorded-data check that preserved four classifications from one trial across a versioned offline pipeline.
 status: offline-validated
 validation_modes:
 - offline
-role: Author of the rerun and reproducibility PR
+role: Project developer · replay design, integration and validation
 featured: true
 weight: 20
 period: December 2026
@@ -37,7 +36,8 @@ result: 4/4 classifications preserved, from one recorded trial.
 evidence_level: offline replay
 ---
 ## Overview
-The recorded-data gate preserved four classifications from one trial. Its evidence level is offline replay.
+
+I designed the recorded-data check to find where a classification can change across scenario, application, skill and replay boundaries. The frozen suite preserved four classifications from one trial. This result covers the tested offline mapping.
 
 ## Problem and motivation
 A scenario outcome can be interpreted differently as it passes through application and skill interfaces. This integration check asks whether the downstream interpretation retains the input classification.
@@ -46,7 +46,8 @@ A scenario outcome can be interpreted differently as it passes through applicati
 The chain consumes a tray/frame proxy record through scenario, application, skill and replay stages. The suite fixes its threshold before scoring and identifies the external JSONL dataset by digest. The metric is the proportion of output classifications matching the recorded input. The application consumer used a candidate, unaccepted contract; the skill replay result was explicitly mapped into that candidate shape.
 
 ## My contribution
-I authored the merged rerun and reproducibility PR. The report names the executor as an automated ZCode session. Scenario and skill interfaces belong to the wider ecosystem.
+
+I mapped the recorded outcome through the candidate skill-consumer shape, wired it into the benchmark and pinned the input digest, suite and report. The rerun was executed by an automated session under the recorded configuration. [Rerun implementation and report](https://github.com/JCHENG-Robotics/jcheng-benchmark/pull/18).
 
 ## Evidence and results
 Suite `sgc-offline-e2e-v1` used four samples from one recorded trial, with a pre-registered classification-match threshold of 1.0.

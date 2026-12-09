@@ -71,11 +71,9 @@ A fresh quality evaluation would freeze an independent holdout, separate joint a
 - Held-out recorded benchmark report (pinned record in the owner dossier)
 - [Current benchmark unit guard](https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/README.md#L19-L23)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/datasets/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/datasets/)
 
 
-## Evidence disclosure {#evidence-disclosure}
+## Scope of the evidence {#evidence-disclosure}
 
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

@@ -66,16 +66,14 @@ The original authorized site displays a front-camera derivative of one episode f
 
 ## Evidence and sources
 
-- [Approved retail data card and batch table](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/datasets.en.md#L58-L75)
+- [Retail data card and batch table](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/datasets.en.md#L58-L75)
 - [Versioned site dataset facts](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/data/datasets.json#L89-L132)
 - [Published excerpt evidence and lineage](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/evidence/sources.en.md#L233-L246)
 - [Authorized original data card and excerpt](https://jerichocheng.github.io/en/datasets/#retail-hardware-collection)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 
 ## Evidence media {#approved-media}
 
-This approved excerpt shows one historical recording. Conversion quality and physical success rate are separate outcomes.
+This excerpt shows one historical recording. Conversion quality and physical success rate are separate outcomes.
 
 {{< evidence-media "retail-0811-ep001-front" >}}

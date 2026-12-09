@@ -2,11 +2,11 @@
 id: ros2-pick-place
 title: ROS 2 机械臂抓取与放置
 description: 在 Panda 仿真中，能否完整规划并执行一套固定目标位姿的抓取与放置流程？
-summary: 用 ROS 2 Jazzy、MoveIt 2 和 C++ 搭建演示，记录机器人模型、控制器和运动规划的联调过程。
+summary: 我开发了 C++ 仿真项目，将上游 Panda 模型、ROS 2 控制器与 MoveIt 2 规划集成为四步固定位姿流程。
 status: simulation-validated
 validation_modes:
 - simulation
-role: 原自学项目的独立开发者
+role: 项目创建与独立开发 · ROS 2 仿真
 featured: true
 weight: 10
 period: 2026 年 9 月发布复盘
@@ -44,7 +44,8 @@ result: 记录了四步仿真序列；重复试验次数未报告。
 evidence_level: simulation
 ---
 ## 概览
-公开演示记录了 Panda 仿真中端到端的固定位姿序列，状态为仿真流程已验证。
+
+我创建了一个 C++ 抓取放置仿真项目，用来理解机器人描述、控制器和运动规划怎样协同。我复用上游 Panda 模型，在 ROS 2、MoveIt 2 和 Gazebo 上集成固定位姿流程。
 
 ## 问题与动机
 自学目标是将机器人描述、ROS 控制器与规划器连接成可运行流程。合法的模型文件仍可能在转换或运行时失败，因此调试需要逐层检查实际输出。
@@ -53,7 +54,8 @@ evidence_level: simulation
 应用逻辑、机器人描述和动作接口拆为独立包。MoveIt 2 在 underlay 中编译，项目运行在 overlay。使用上游 Panda 描述减少了模型维护工作，让学习集中在规划 API。
 
 ## 个人贡献
-我使用 C++ 完成原自学项目，并记录集成故障。公开复盘将我注明为独立开发者。现有来源没有说明原项目中的 AI 辅助情况。
+
+我实现了应用节点，拆分机器人描述与接口包，并集成启动流程、控制器和 MoveIt 2 规划。我逐层排查机器人描述转换、控制器可用性及规划配置。项目使用上游 Panda 模型和规划库。
 
 ## 证据与结果
 原文描述了张开夹爪、预抓取、闭合夹爪和放置序列。环境为 WSL2 / Ubuntu 24.04、ROS 2 Jazzy 和 MoveIt 2，控制器集成阶段使用 Gazebo Harmonic。

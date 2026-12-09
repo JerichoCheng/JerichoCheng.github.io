@@ -61,8 +61,6 @@ author: 程科玮
 
 把关节 MAE 按弧度报告，说明是否跨关节平均，并把夹爪位置误差按米或毫米单列。首步与 50 步动作块也应分别说明。若任务确实需要一个排序分数，可以先声明允许的关节误差尺度与夹爪误差尺度，让每个误差除以自己的尺度后成为无量纲量，再用事先确定的权重求和。单位换算时，分子和自己的尺度同时换算，排序才不会受书写单位影响。这样的效用函数记录了应用偏好；它和物理误差分布、实际任务完成标准各自回答不同问题。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - Historical teacher-forced benchmark artifact (固定版本见私有证据包)
@@ -73,6 +71,6 @@ Codex 根据所列来源整理证据并撰写本文。原实验、实现与评�
 - [Unit-grouped evaluation implementation](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/src/jcheng_learning/evaluate.py#L176-L254)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

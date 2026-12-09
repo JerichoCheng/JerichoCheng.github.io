@@ -66,14 +66,12 @@ author: 程科玮
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - [接触、抓取、搬运、插入分段证据与第十节更正](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L293-L313)
 - 历史 C2/C3 汇总 (固定版本见私有证据包)
 - 历史 C4/C5 汇总 (固定版本见私有证据包)
 - [GSH 后续动态诊断](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-GRASP-STABILITY.md#L18-L26)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

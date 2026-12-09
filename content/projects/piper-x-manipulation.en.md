@@ -2,7 +2,7 @@
 id: piper-x-manipulation
 title: PiPER X tray manipulation
 description: Connecting cell-frame targets, supervised motion and physical task outcomes.
-summary: A supervised tray task and its transform/outcome corrections.
+summary: I built the cell-frame transport and execution path. The tray records show one supervised seating observation and a later unseated retry.
 status: in-development
 validation_modes:
 - hardware
@@ -10,7 +10,7 @@ validation_modes:
 evidence_modes:
 - hardware-execution
 - implementation
-role: Transport/outcome corrections and task-record analysis
+role: Creator and developer · transport and execution integration
 featured: false
 weight: 5
 period: December 2026
@@ -61,7 +61,8 @@ related:
 - /research
 ---
 ## Overview {#overview}
-A PiPER X tray task connected cell-frame targets, supervised motion and physical seating observations. One early session recorded a seated tray; a later retry did not seat. The engineering work corrected both coordinate mapping and the way execution outcomes were reported.
+
+I built the PiPER X transport path that converts cell-frame targets and dispatches them through System’s supervised execution interface. I corrected the inverse mapping and made the calling stage propagate a non-completed motion. The result record distinguishes an early supervised seating observation from a later unseated retry.
 
 ## Problem and motivation {#problem}
 A motion can reach its commanded endpoint while the object remains misaligned. The tray task exposed two different questions: whether the target was expressed in the correct frame, and whether the reported motion outcome matched the physical task.
@@ -74,7 +75,8 @@ The setup used a PiPER X, a 128 × 86 mm tray and a printed receiving frame. Tar
 The transport correction maps cell-frame targets into base coordinates using the inverse of the stored `T_cell_base` transform. A separate change makes a non-`COMPLETED` motion result fail its stage. Physical seating still needs its own observation after the command.
 
 ## My contribution {#contribution}
-I submitted the transform correction with its regression target, the stage-outcome fix and the corrected task record. The later failure report incorporates the on-site operator's confirmation. These contributions are visible in the linked code and record changes.
+
+I integrated cell targets with the runtime and separated an accepted command, an executed motion and the tray’s observed position. The inverse-transform correction addresses the direction of the cell-to-base conversion. The stage-result check preserves a failed or interrupted motion in the outer task report. [Transform change](https://github.com/JCHENG-Robotics/jcheng-system/pull/75) · [Stage-result change](https://github.com/JCHENG-Robotics/jcheng-system/pull/88).
 
 ## Evidence and results {#results}
 The records below are separate sessions and checks; they do not form a pooled success rate.

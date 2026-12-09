@@ -65,8 +65,6 @@ The formal blind partition had zero scoreable trials. For independently labelled
 
 A prospective trial set needs the frozen threshold, complete raw observations under authorization, blind labels and an independently recorded outcome before its false-positive and recall estimates become interpretable. The historical finding and the candidate scorer have useful diagnostic roles in advance of that physical evidence.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [Tray acceptance result · round 3](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-piper-tray-acceptance/result.md#L12-L64)

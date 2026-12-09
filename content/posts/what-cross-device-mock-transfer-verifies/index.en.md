@@ -61,5 +61,3 @@ The grouped benchmark gave 1.0 for each group of ten normal runs. It lacked a re
 - [Independent denominators and benchmark](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L79-L130)
 - [Reuse gaps and deterministic outcome model](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L132-L180)
 - [TaskRunner preflight and terminal states](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/runner.py#L175-L241)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.

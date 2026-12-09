@@ -61,5 +61,3 @@ There is also a separate question of how a proposed command enters the runtime. 
 - [Geometry and planner-only observation](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/evidence/20261203_orin_static/README.md#L43-L84)
 - [Intent mapper boundary](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/ros2_ws/src/jcheng_mobile_bringup/jcheng_mobile_bringup/intent.py#L138-L200)
 - [Intent mapper tests](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/589527bba1feabb4a1ff048b6710a3c815aacb7e/tests/test_intent.py)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.

@@ -67,12 +67,10 @@ A comparative experiment would freeze initial states, observation history, envir
 ## Evidence and sources
 
 - [Published replay and separate policy baseline](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/evidence/recorded-replay.en.md#L16-L35)
-- [Approved visualization inputs and interpretation](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/docs/portfolio-g2-1-1/research/README.md#L3-L22)
+- [Visualization inputs and interpretation](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/docs/portfolio-g2-1-1/research/README.md#L3-L22)
 - [Sanitized replay summary](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/docs/portfolio-g2-1-1/research/replay-summary.json)
 - [Two stored model-frame box trajectories](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/docs/portfolio-g2-1-1/research/replay-trajectories.csv)
 - [Original authorized MuJoCo replay evidence and figures](https://jerichocheng.github.io/en/evidence/recorded-replay/)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
 
 
 ## Evidence media {#approved-media}

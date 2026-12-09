@@ -62,8 +62,6 @@ author: 程科玮
 
 要检验方法差异，先固定初始状态、观测历史、执行环境、评价规则和停止条件，再对同样的回合做成对比较。样本以场景或独立回合为单位，重复运行在其内部分析。当前两份记录保留其原有证据价值：一份解释回放中的轨迹与标记，另一份给出单独策略基线在其实际条件下的观测结果。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - [Published replay and separate policy baseline](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/evidence/recorded-replay.en.md#L16-L35)

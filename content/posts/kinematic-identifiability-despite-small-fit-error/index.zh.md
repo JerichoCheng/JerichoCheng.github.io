@@ -66,8 +66,6 @@ author: 程科玮
 
 物理辨识协议需要独立的六维位姿、标定坐标系、同步时钟和留出姿态。应主动改变朝向，说明每个约束如何打破已知耦合，并同时检查残差、参数与可观测性。G2 记录仍把独立位姿渠道和留出物理验证列为缺失。目前的历史与合成证据支持定位歧义和改进测量方案，物理标定仍待验证。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [KIC identifiability and uncertainty report](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L6-L123)

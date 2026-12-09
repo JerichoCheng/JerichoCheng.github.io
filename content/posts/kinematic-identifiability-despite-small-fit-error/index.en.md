@@ -67,8 +67,6 @@ The same record reports 20.6 mm p95 tool-centre displacement at a declared joint
 
 A physical identification protocol needs independently observed six-dimensional poses, calibrated frames, synchronized timestamps and held-out poses. Vary orientation deliberately and record why each constraint breaks a known coupling. Pair estimator residuals with parameter and observability diagnostics. The G2 evidence record lists the independent pose channel and held-out physical validation as missing. Current historical and synthetic records support the diagnosis of ambiguity and design of a better measurement, while physical calibration remains unresolved.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [KIC identifiability and uncertainty report](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L6-L123)

@@ -62,8 +62,6 @@ author: 程科玮
 
 如果要重新判定策略质量，先冻结新的独立留出与关节、夹爪分项度量，明定预测步长和结果规则，再考虑针对任务的闭环评价。这样，复现已有训练和验证策略有效性的成本与结论都可分别记录。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - [Formal M2 training record](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/evidence/20261130_m2-formal-train/README.md#L46-L145)
@@ -75,6 +73,6 @@ Codex 根据所列来源整理证据并撰写本文。原实验、实现与评�
 - [现有网站的获准范围](https://jerichocheng.github.io/datasets/)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

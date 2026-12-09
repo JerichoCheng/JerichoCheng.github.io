@@ -87,9 +87,7 @@ This article used existing source, the single-step record and regression tests. 
 - [Legacy route retirement](https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/engineering/T12-B-LEGACY-MOTION-RETIREMENT.md#L3-L18)
 - [Targeted hardening PR #53](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53)
 - [KIC diagnostics PR #54](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54)
-- [Approved Studio overview · Mock mode](https://jerichocheng.github.io/en/evidence/sources/#studio-overview)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
+- [Studio overview · Mock mode](https://jerichocheng.github.io/en/evidence/sources/#studio-overview)
 
 
 ## Evidence media {#approved-media}

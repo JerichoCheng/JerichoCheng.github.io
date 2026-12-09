@@ -69,5 +69,3 @@ Keep zero-order hold and constant velocity as controls, separate joint and gripp
 - [Residual TCN offline comparison](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/scripts/phase3_residual.py#L95-L117)
 - [Structured historical action-learning results](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/data/action_learning.json)
 - [Historical corpus summary](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/data/dataset_quality_report.json)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.

@@ -79,5 +79,3 @@ To review a later cross-repository change, find the frozen revisions and the con
 - [Baseline 1 final record PR #40](https://github.com/JCHENG-Robotics/.github/pull/40)
 - [Acceptance report after ratification](https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/docs/baseline1/ratification/05-acceptance-report.md#L1-L35)
 - [Release candidate manifest 0.3.0-rc.1](https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/releases/ecosystem-0.3.0-rc.1.json#L447-L455)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.

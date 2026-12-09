@@ -2,7 +2,7 @@
 id: tw-003
 translationKey: tw-003
 title: 跨设备契约如何演进
-summary: 从旧动作接口、ROS 与 JSON 校验及已批准的技能数据契约追踪兼容性的含义。
+summary: 从旧动作接口、ROS 与 JSON 校验及已生效的技能数据契约追踪兼容性的含义。
 locale: zh
 article_type: design-note
 topics:
@@ -65,5 +65,3 @@ v0.9.0 的轨迹点案例更细。回放决策记录指出，速度和加速度�
 - [Accepted skill-consumer data schema](https://github.com/JCHENG-Robotics/jcheng-interfaces/blob/0dc7f730924fd0a92d8033868240e20337dced95/schemas/skill-consumer.v1.schema.json)
 - [Trajectory schema compatibility decision](https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/operations/ST-23-CONTRACT-DECISION.md#L23-L34)
 - [Manifest and locking policy](https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/docs/compatibility-matrix.md#L73-L80)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

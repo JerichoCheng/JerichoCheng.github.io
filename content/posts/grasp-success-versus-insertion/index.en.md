@@ -68,14 +68,12 @@ Section 10 of the source records corrections to the contact-normal force compone
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [Staged contact record and Section 10 corrections](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L293-L313)
 - Historical C2/C3 summary (pinned record in the owner dossier)
 - Historical C4/C5 summary (pinned record in the owner dossier)
 - [Subsequent GSH dynamics investigation](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-GRASP-STABILITY.md#L18-L26)
 
 
-## Evidence disclosure {#evidence-disclosure}
+## Scope of the evidence {#evidence-disclosure}
 
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

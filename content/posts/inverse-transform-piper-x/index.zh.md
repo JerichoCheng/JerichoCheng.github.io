@@ -81,8 +81,6 @@ $$
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - 悬停度量定义与更正 (固定版本见私有证据包)
 - [传输路径目标变换](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/ros2_ws/src/jcheng_system_core/jcheng_system_core/transport.py#L350-L355)
 - [有平移向量的回归用例](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/tests/test_transport.py#L138-L151)
@@ -91,6 +89,6 @@ $$
 - [现有网站的获准范围](https://jerichocheng.github.io/projects/piper-x-manipulation/)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

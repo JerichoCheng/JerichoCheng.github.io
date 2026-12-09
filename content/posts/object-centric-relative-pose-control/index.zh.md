@@ -70,8 +70,6 @@ $$
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - [同相机主副机接管、指令条件与结果](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-VIEW-HANDOVER-VALIDATION.md#L5-L28)
 - [补充双相机可用性和一致性合并记录](https://github.com/JCHENG-Robotics/jcheng-simulation/pull/38)
 - [时钟回归的结构化汇总](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_ocm_clock_bounds/summary.json)

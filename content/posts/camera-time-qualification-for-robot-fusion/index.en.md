@@ -58,8 +58,6 @@ The documented registry defaults allow up to 20 ms uncertainty and a configured 
 
 When auditing an existing fusion run, retain the original domain, anchor, mapping revision, residual, system-time sample, decision code and age budget. Then distinguish whether the run used a qualified capture timestamp, a mapping, or only receipts. This describes implemented policy and recorded tests. Independent synchronization and task-specific latency limits need their own measurements.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [Clock domains and time quality](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/TIME_QUALITY.md#L19-L65)

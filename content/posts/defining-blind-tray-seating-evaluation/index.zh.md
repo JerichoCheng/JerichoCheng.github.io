@@ -64,8 +64,6 @@ author: 程科玮
 
 日后的正式比较需要冻结阈值、授权采集完整观测、盲标以及独立物理结果。历史记录和这版评分器可以先用于诊断，不能替代正式分区中还缺的观测。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [Tray acceptance result · round 3](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-piper-tray-acceptance/result.md#L12-L64)

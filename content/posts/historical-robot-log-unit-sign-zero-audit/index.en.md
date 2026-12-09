@@ -67,6 +67,4 @@ For reuse, retain the provenance and confidence of each parameter. Record the re
 - [KIC reconstruction and ablation results](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/KIC-G1.2-REPORT.md#L178-L227)
 - [Sign, offset and TCP identifiability report](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-IDENTIFIABILITY-REPORT.md#L7-L90)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/datasets/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/datasets/)

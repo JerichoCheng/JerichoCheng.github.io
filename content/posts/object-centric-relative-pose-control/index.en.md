@@ -72,8 +72,6 @@ None of the 15 handover runs issued an insertion command. A later pocket audit u
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [Same-camera handover conditions and outcomes](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-VIEW-HANDOVER-VALIDATION.md#L5-L28)
 - [Merged independent RGB-D coverage review](https://github.com/JCHENG-Robotics/jcheng-simulation/pull/38)
 - [Structured clock-validation summary](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_ocm_clock_bounds/summary.json)

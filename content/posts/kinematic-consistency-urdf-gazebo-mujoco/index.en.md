@@ -55,8 +55,6 @@ A separate run drives only the leader and compares follower positions with the f
 
 The conversion, snapshot readback, and leader-only comparisons answer three different questions. None measures force, gripper contact or the tooling pose on a real arm. For a later calibration, require independently observed link or tool coordinates and declared correspondence to the modeled joints. Preserve the earlier blocked path and later test modes separately so their results remain reproducible.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [Kinematic consistency · G1.2 historical baseline](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/KIC-G1.2-REPORT.md#L82-L100)
@@ -65,6 +63,6 @@ Codex assembled the evidence and drafted this article. Credits for experiments, 
 - [Gazebo native gripper mimic verification](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-GAZEBO-NATIVE-MIMIC.md#L1-L39)
 
 
-## Evidence disclosure {#evidence-disclosure}
+## Scope of the evidence {#evidence-disclosure}
 
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

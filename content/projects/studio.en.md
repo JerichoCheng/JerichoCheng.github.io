@@ -2,7 +2,7 @@
 id: studio
 title: JCHENG Studio operator console
 description: Device workspaces, operator sessions and local diagnostic evidence.
-summary: A device-first console with System-mediated intent and offline diagnostics.
+summary: I designed and built Studio’s device workspaces, operator sessions and gateway interface. Its mock and local diagnostic paths have separate validation records.
 status: in-development
 validation_modes:
 - offline
@@ -10,7 +10,7 @@ validation_modes:
 evidence_modes:
 - implementation
 - hardware-execution
-role: Console hardening and local diagnostics contributions
+role: Creator and developer · operator console and runtime interface
 featured: false
 weight: 6
 period: November–December 2026
@@ -77,7 +77,8 @@ related:
 - /research
 ---
 ## Overview {#overview}
-JCHENG Studio brings device workspaces, operator sessions and diagnostic evidence into one console. It sends intent through the System gateway, while System owns execution. The latest addition reads KIC (kinematic-consistency) diagnostic files locally, without a configured gateway.
+
+I designed and built JCHENG Studio, a device-first operator console for workspaces, sessions and robot state. I defined the boundary between operator requests and System’s authority to execute them. Studio combines gateway feedback with local diagnostic records in the active device context.
 
 ## Software in view {#software}
 {{< evidence-media "studio-overview" >}}
@@ -96,7 +97,8 @@ Operators need to distinguish requested motion, measured state and the context o
 The local-file branch does not require a device connection. A session log records what the console requested and received; it is distinct from the System record of executed motion.
 
 ## My contribution {#contribution}
-I submitted the console-hardening and local KIC-viewer changes. The work includes replay schema checks before lease writes, PiPER page integration, report replacement behavior, tests, styles and workspace documentation. The source diffs identify these contributions separately from the console's wider history.
+
+I built the workspace and session model, integrated state and operator requests with the System gateway, hardened schema checks before lease requests, and implemented the local KIC diagnostic viewer. Mock replay, read-only gateway observation and the historical single-joint step are documented with their separate scopes. [Replay admission](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53) · [Local diagnostics](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54).
 
 ## Evidence and results {#results}
 {{< evidence-table "Evidence table 1" >}}

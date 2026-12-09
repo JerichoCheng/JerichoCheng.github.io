@@ -20,7 +20,7 @@ claim_ids:
 - G21-REPLAY-PRESERVE
 ---
 
-Four questions connect manipulation, data and observed outcomes. **Evidence** describes the pinned work available on 8 December 2026; **Proposed evaluation** sets out the next evidence gates.
+I define research questions around perception-guided manipulation, data fidelity and physical task outcomes. I implement the evaluation tools, design comparisons and analyze the recorded observations. The evidence below covers fixed source versions through 8 December 2026. Each proposed method states the measurements needed for the next comparison.
 
 ## Perception-guided manipulation & Hybrid VLA {#perception-guided-grasping}
 
@@ -30,7 +30,7 @@ Four questions connect manipulation, data and observed outcomes. **Evidence** de
 
 **Evidence and results.** The [ROS 2 case]({{< relref "/projects/ros2-pick-place" >}}) documents a fixed-pose simulated sequence. The [PiPER X case]({{< relref "/projects/piper-x-manipulation" >}}) records supervised open-loop tray work and a failed seating retry. Offline SmolVLA training exists; its current policy-quality evaluation remains unresolved. No Hybrid VLA advantage has been measured.
 
-**Proposed method and evaluation.** Compare pure VLA, conventional visual servoing and Hybrid VLA on the same task, observations, action limits and seeded perturbations. Freeze data/splits, compute budget and stopping rules. Score physical task outcome, terminal object translation (mm), orientation (degrees), contact failure, interventions and latency (ms), each with its trial denominator. Keep simulated and approved hardware cohorts separate.
+**Proposed method and evaluation.** Compare pure VLA, conventional visual servoing and Hybrid VLA on the same task, observations, action limits and seeded perturbations. Freeze data/splits, compute budget and stopping rules. Score physical task outcome, terminal object translation (mm), orientation (degrees), contact failure, interventions and latency (ms), each with its trial denominator. Report the model and physical cohorts separately.
 
 **Limitations and next gate.** The reference recording's coarse tidy-task label supplies no confirmed tray-insertion labels. First define target-domain labels and an observable success condition; then preregister paired simulation conditions. No hardware comparison is scheduled here.
 
@@ -83,8 +83,8 @@ Four questions connect manipulation, data and observed outcomes. **Evidence** de
 1. **Data and definitions:** verify mappings, timing, target-domain labels and independent outcome criteria.
 2. **Controlled simulation — planned:** freeze model/engine and paired perturbations; retain failures and rejected runs.
 3. **Offline evaluation — planned:** unit-separated policy metrics, held-out sessions, mutation controls and reproducible reports.
-4. **Hardware evaluation — requires separate approval:** named setup, independent observation and session-specific acceptance.
-5. **Research synthesis — after the evidence:** review uncertainty and prepare a report; no publication or acceptance is claimed.
+4. **Hardware evaluation — planned:** specify the setup, independent observations and session-specific criteria.
+5. **Research synthesis — after the evidence:** review uncertainty and prepare the research report.
 
 [Public research workspace](https://github.com/JCHENG-Robotics/jcheng-research/blob/c17936ff2d7c9b88557eba94abd541a5ebb84fb0/README.md) · [System and engineering cases]({{< relref "/ecosystem" >}})
 

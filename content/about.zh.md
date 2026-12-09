@@ -1,6 +1,6 @@
 ---
 title: 关于
-description: 程科玮——机器人操作、运动规划与系统工程。
+description: 程科玮，独立机器人系统开发者，JCHENG Robotics 创建者与架构设计者。
 layout: dossier
 claim_ids:
 - G21-CV-01
@@ -9,11 +9,21 @@ claim_ids:
 - G21-STU-08
 - G21-ECO-01
 ---
-我是程科玮。我关注机器人操作、运动规划与系统工程，记录开发过程中的设计取舍与故障分析。
 
-公开工作涵盖 ROS 2 自学仿真、PiPER X 搬运与任务结果修正，以及 JCHENG Studio 操作台。我在 JCHENG Robotics 提交了坐标变换、回放准入和本地诊断展示等具体改动。[项目目录]({{< relref "/projects" >}})将这些贡献与方法和原始记录连接起来。
+我是程科玮，独立机器人系统开发者，也是 JCHENG Robotics 的创建者与架构设计者。我把操作工具、规划和评估与执行运行时分开，让这些模块可以独立演进，同时把运动权限集中在系统执行层。
 
-[2026 年 9 月复盘]({{< relref "/posts/ros2-arm-overview" >}})记录了我在西澳大学攻读计算机科学本科的情况。目前兴趣围绕视觉引导操作、数据质量和可复现机器人系统展开；[研究页]({{< relref "/research" >}})区分已有观察与后续实验。
+## 从仿真项目到机器人生态 {#engineering-work}
 
-## 简历与联系
-[HTML 简历]({{< relref "/cv" >}})汇总教育、代表性贡献和写作。公开联系入口为 [GitHub](https://github.com/JerichoCheng)。
+我从一个自学 C++ 项目起步，把 Panda 模型、MoveIt 2 和 ROS 控制集成为 Gazebo 抓取放置流程。创建 JCHENG Robotics 后，我定义了设备与接口的职责边界，开发 Studio 操作台，并把工位坐标系中的目标接入 PiPER X 执行链路。我也建立了分别记录运动返回状态与实际任务结果的验证方法。[工程案例]({{< relref "/projects" >}})列出了具体实现、技术取舍和验证记录。
+
+## 教育与研究兴趣 {#education}
+
+我在西澳大学学习计算机科学。[2026 年 9 月项目复盘]({{< relref "/posts/ros2-arm-overview" >}})记录了第一个仿真项目的起点。[研究方向]({{< relref "/research" >}})聚焦视觉引导操作、数据质量以及如何独立观察任务结果。
+
+## 编辑说明 {#editorial-note}
+
+我在开发、编辑和翻译中使用 AI 工具。各案例所引的工程记录说明具体实现、验证范围及个人贡献。
+
+## 简历与联系 {#contact}
+
+[网页简历]({{< relref "/cv" >}})汇总教育经历、项目与写作。可以通过 [GitHub](https://github.com/JerichoCheng) 联系我。

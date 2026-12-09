@@ -1,7 +1,7 @@
 ---
 title: JCHENG Robotics
-subject: 旗舰项目
-description: 通过清晰的接口契约和统一的执行边界组织机器人操作，使用独立工具评估历史记录。
+subject: 创建者与架构设计者
+description: 程科玮创建并负责总体架构的机器人系统生态，连接操作工具、受控执行和历史数据评估。
 layout: ecosystem
 locale: zh
 claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
@@ -13,7 +13,7 @@ dataset_ids: [piper-reference]
 
 ## 工程问题
 
-各模块独立演进之后，能否追溯一次试验使用的配置、执行链路和结果？JCHENG Robotics 将接口定义、执行、操作工具与评估分开。我提交了[最终整理 Baseline 1 冻结记录的 PR](https://github.com/JCHENG-Robotics/.github/pull/40)，记录离线集成基线的覆盖范围。
+我创建了 JCHENG Robotics 并负责总体架构。我定义各仓库的职责、请求和观测的流向，以及试验结果如何追溯到固定版本。我把运动权限集中在 System，操作台、工具和评估通过各自的接口接入。[Baseline 1 冻结记录](https://github.com/JCHENG-Robotics/.github/pull/40)列出了这些接口完成的具体离线集成。
 
 </div>
 <div class="ecosystem-architecture">
@@ -41,7 +41,7 @@ dataset_ids: [piper-reference]
 
 ### System 与接口契约 {#system}
 
-**职责与输入输出。** 公共接口定义请求与状态结构。System 接收意图、检查租约和安全条件并仲裁执行。硬件桥接负责发布已接受的运动指令并返回读回状态。这里描述的是上游系统架构。
+**职责与输入输出。** 公共接口定义请求与状态结构。System 接收意图、检查租约和安全条件并仲裁执行。硬件桥接负责发布已接受的运动指令并返回读回状态。
 
 **验证。** 冻结记录确认了一个离线集成基线。组织主页另列出了适用特定平台的实机观测及各自局限。[固定版本的架构与证据](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture)。
 
@@ -73,9 +73,11 @@ dataset_ids: [piper-reference]
 
 ## 仓库导航
 
-- **接口与执行。** [契约](https://github.com/JCHENG-Robotics/jcheng-interfaces)和 [System](https://github.com/JCHENG-Robotics/jcheng-system)。
-- **操作工具。** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio)。
-- **历史证据。** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark)，固定报告见上方案例。
+- **接口、设备与执行**。定义数据结构和设备事实，由运行时检查授权并执行运动。 [Interfaces](https://github.com/JCHENG-Robotics/jcheng-interfaces) · [Devices](https://github.com/JCHENG-Robotics/jcheng-devices) · [System](https://github.com/JCHENG-Robotics/jcheng-system)
+- **感知与操作工具**。产生观测与受约束的意图，并为操作人员提供会话和诊断上下文。 [Perception](https://github.com/JCHENG-Robotics/jcheng-perception) · [Studio](https://github.com/JCHENG-Robotics/jcheng-studio) · [Teleop](https://github.com/JCHENG-Robotics/jcheng-teleop) · [Mobile](https://github.com/JCHENG-Robotics/jcheng-mobile)
+- **任务与技能集成**。定义任务要求、编排应用步骤，并将技能绑定到设备能力。 [Scenarios](https://github.com/JCHENG-Robotics/jcheng-scenarios) · [Applications](https://github.com/JCHENG-Robotics/jcheng-applications) · [Skills](https://github.com/JCHENG-Robotics/jcheng-skills)
+- **模型、数据与回放**。开发操作方法和模型与数据工具，并使用历史输入评估结果。 [Manipulation](https://github.com/JCHENG-Robotics/jcheng-manipulation) · [Simulation](https://github.com/JCHENG-Robotics/jcheng-simulation) · [Learning](https://github.com/JCHENG-Robotics/jcheng-learning) · [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark) · [Research](https://github.com/JCHENG-Robotics/jcheng-research)
+- **跨仓集成**。维护兼容关系、版本边界和集成检查覆盖记录。 [Ops](https://github.com/JCHENG-Robotics/jcheng-ops) · [组织架构](https://github.com/JCHENG-Robotics/.github)
 
 ## 按范围阅读平台证据 {#platforms}
 
@@ -85,7 +87,7 @@ dataset_ids: [piper-reference]
 - **Studio · System HTTP/WebSocket · 实现与一次受监督的单关节动作。** 当前轨迹回放在写入租约前被固定版本 schema 拒绝。[Studio 案例]({{< relref "/projects/studio" >}})。
 - **移动平台 · Orin/Jazzy · 静止启动与仅规划记录。** 该记录不建立运动中导航能力。[固定版本静态报告](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md)。
 - **PiPER 遥操作 · 受限意图 · mock / 仿真。** 现有示例不建立实机遥操作能力。[固定版本范围](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md)。
-- **ArmPi · 历史操作基线 · 已冻结平台。** 下方获许可照片展示历史设备；本轮不扩展详细基线定量结论。
+- **ArmPi · 历史操作基线 · 已冻结平台。** 下方照片展示历史设备并链接其使用条款。
 
 ## 数据与研究路径 {#data-research}
 

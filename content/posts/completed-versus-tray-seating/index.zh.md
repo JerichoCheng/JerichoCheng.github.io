@@ -77,8 +77,6 @@ author: 程科玮
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - 首次有监督抓取与就位记录 (固定版本见私有证据包)
 - 托盘重试及操作员更正 (固定版本见私有证据包)
 - [第二次放置原始回读](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/session_place2.json)

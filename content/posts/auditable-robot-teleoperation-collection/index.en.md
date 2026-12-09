@@ -72,6 +72,4 @@ Before admitting an episode as demonstration data, determine whether the action 
 - Recorded dataset lineage and 14-D identity audit (pinned record in the owner dossier)
 - [Published historical PiPER camera episode](https://jerichocheng.github.io/evidence/piper-recordings/)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/datasets/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/datasets/)

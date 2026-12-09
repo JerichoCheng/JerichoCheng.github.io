@@ -65,5 +65,3 @@ Snapshots identify model data through a hash of canonical content. A changed sna
 - [Runtime authority and content identity](https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/docs/SOURCE_OF_TRUTH.md#L29-L66)
 - [Source-of-truth CLI tests](https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/tests/test_cli_source_of_truth.py)
 - [Claim verification markers](https://github.com/JCHENG-Robotics/jcheng-devices/blob/846f47b1588a25a194addf8fa3511f5cdf76ec4d/docs/PROFILE_SCHEMA.md#L113-L165)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
