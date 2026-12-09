@@ -223,7 +223,16 @@ async function checkSearchAndJourneys() {
   assert.equal(new URL(page.url()).pathname, '/posts/ros2-arm-overview/');
   await page.getByRole('link', { name: 'EN Writing', exact: true }).click();
   assert.equal(new URL(page.url()).pathname, '/en/posts/');
-  const fallback = page.locator('.writing-list a').filter({ hasText: '项目复盘' });
+  const fallback = page.locator('.writing-list a[href="/posts/ros2-arm-overview/"]').first();
+  const visitedWritingPages = new Set();
+  while (await fallback.count() === 0) {
+    const current = page.url();
+    assert.ok(!visitedWritingPages.has(current), 'Writing pagination cycles before the historical entry');
+    visitedWritingPages.add(current);
+    const next = page.locator('#writing-all .pagination a[rel="next"]');
+    assert.equal(await next.count(), 1, 'The original article is absent from the English Writing archive');
+    await Promise.all([page.waitForURL(url => url.href !== current), next.click()]);
+  }
   assert.equal(await fallback.getAttribute('hreflang'), 'zh');
   await fallback.click();
   assert.equal(new URL(page.url()).pathname, '/posts/ros2-arm-overview/');
