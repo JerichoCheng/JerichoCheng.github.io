@@ -229,7 +229,7 @@ async function checkSearchAndJourneys() {
     const current = page.url();
     assert.ok(!visitedWritingPages.has(current), 'Writing pagination cycles before the historical entry');
     visitedWritingPages.add(current);
-    const next = page.locator('#writing-all .pagination a[rel="next"]');
+    const next = page.locator('.writing-page .pagination a[rel="next"]');
     assert.equal(await next.count(), 1, 'The original article is absent from the English Writing archive');
     await Promise.all([page.waitForURL(url => url.href !== current), next.click()]);
   }
