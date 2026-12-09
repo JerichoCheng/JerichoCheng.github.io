@@ -1,3 +1,4 @@
+{{ partialCached "writing/check-public.html" . .Language.Lang }}
 {{ partialCached "g2/check-assets.html" . }}
 {{ if not .Draft }}{{ partial "g2/check-evidence.html" . }}{{ end }}
 <!doctype html>

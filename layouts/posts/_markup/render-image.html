@@ -1,5 +1,9 @@
 {{- $url := .Destination -}}
-{{- with .Page.Resources.Get .Destination -}}
+{{- $image := .Page.Resources.Get .Destination -}}
+{{- if and (eq .Page.Params.layout "writing") (not .Page.Draft) (not $image) -}}
+  {{- errorf "%s writing image %s must be a reviewed page resource or use evidence-media" .Page.Path .Destination -}}
+{{- end -}}
+{{- with $image -}}
   {{- $url = .RelPermalink -}}
 {{- end -}}
 <img src="{{ $url }}" alt="{{ .PlainText }}" loading="lazy"{{ with .Title }} title="{{ . }}"{{ end }}>

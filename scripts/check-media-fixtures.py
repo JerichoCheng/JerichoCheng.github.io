@@ -24,6 +24,8 @@ def main():
     directory.mkdir(parents=True, exist_ok=True)
     root, output = directory/'site', directory/'public'
     shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns('.git', 'node_modules', 'public', 'resources', '.hugo_build.lock'), dirs_exist_ok=True)
+    # The synthetic media fixtures exercise the media gate, independently from writing approval.
+    (root/'layouts/_partials/writing/check-public.html').write_text('')
     target = root/'static/media/test-fixture'
     target.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT/'tests/fixtures/media-pattern.mp4', target/'pattern.mp4')

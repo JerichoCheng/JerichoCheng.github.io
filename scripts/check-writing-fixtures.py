@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Exercise the production gate on synthetic bilingual articles in a temporary source tree."""
+import copy
+import importlib.util
+import json
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SPEC = importlib.util.spec_from_file_location('approval_gate', ROOT / 'scripts/check-writing.py')
+gate = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(gate)
+MARKER = 'twfixtureprose20200101'
+
+
+def write_json(path, data):
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+def invoke(command, expected=None):
+    result = subprocess.run(command, capture_output=True, text=True)
+    log = result.stdout + result.stderr
+    if expected is None:
+        assert result.returncode == 0, log
+    else:
+        assert result.returncode != 0 and expected in log, log
+
+
+def run(directory):
+    source, public = directory / 'site', directory / 'public'
+    shutil.copytree(ROOT, source, ignore=shutil.ignore_patterns(
+        '.git', 'node_modules', 'public', 'resources', '.hugo_build.lock', 'qa-output', '__pycache__'))
+    posts = source / 'content/posts'
+    approvals = source / 'data/writing_approvals.json'
+    claims_path = source / 'docs/portfolio-g2-1/evidence-register.json'
+    media_path = source / 'data/media.json'
+    register, media = gate.load(claims_path), gate.load(media_path)
+    ids = ['FIXTURE-WRITING-ONE', 'FIXTURE-WRITING-TWO']
+    claim = copy.deepcopy(register['claims'][0])
+    claim.update(claim_id=ids[0], candidate_page='/posts/writing-gate-example/',
+                 claim_en='Synthetic writing fixture.', claim_zh='合成写作验证。',
+                 public_url='https://example.com/writing-test', pinned_ref='1' * 40,
+                 decision='PUBLIC', permission_status='PUBLIC', source_kind='synthetic fixture')
+    one = copy.deepcopy(claim)
+    claim.update(claim_id=ids[1], pinned_ref='sha256:' + '2' * 64)
+    register['claims'].extend([one, claim])
+    write_json(claims_path, register)
+    registered_media = 'retail-0811-ep001-front'
+    baseline_claims = {claim['claim_id']: claim for claim in register['claims']}
+
+    def pair(number, *, locale_override=None, english=None, fragment='', series_order=None):
+        slug = ['writing-gate-example', 'writing-gate-another'][number - 1]
+        key = f'tw-{970 + number}'
+        bundle = posts / slug
+        bundle.mkdir(exist_ok=True)
+        binding = {
+            'decision': 'PUBLIC', 'approved_by': 'JerichoCheng', 'approved_at': '2020-01-01',
+            'reference': 'Synthetic temporary approval fixture', 'scope': 'Synthetic temporary test',
+            'rights': 'Synthetic temporary test', 'slug': slug,
+            'locales': {}, 'files': {}, 'claims': {cid: gate.digest_record(baseline_claims[cid]) for cid in ids},
+            'media': {registered_media: gate.digest_record(media[registered_media])},
+        }
+        for locale in ('en', 'zh'):
+            metadata = {
+                'id': key, 'translationKey': key, 'approval_id': key, 'publication_status': 'approved',
+                'title': 'Writing fixture' if locale == 'en' else '写作测试',
+                'summary': 'Synthetic summary' if locale == 'en' else '合成摘要',
+                'slug': slug, 'locale': locale, 'layout': 'writing', 'article_type': 'design-note',
+                'topics': ['systems'], 'date': '2020-01-01', 'lastmod': '2020-01-02',
+                'evidence_modes': ['implementation'], 'claim_ids': ids, 'media_ids': [registered_media],
+                'metrics': {'sample': 2}, 'series': ['synthetic-writing-order'],
+                'series_order': series_order or number,
+                'related_article_ids': ['tw-972' if number == 1 else 'tw-971'],
+            }
+            if locale == 'en':
+                metadata.update(english or {})
+                if locale_override:
+                    metadata['locale'] = locale_override
+            body = (json.dumps(metadata, ensure_ascii=False) + '\n\n## Provenance {#provenance}\n\n'
+                    + MARKER + '\n\n' + fragment + '\n')
+            file = bundle / f'index.{locale}.md'
+            file.write_text(body, encoding='utf-8')
+            binding['locales'][locale] = gate.digest_bytes(file.read_bytes())
+        return key, binding
+
+    def save_articles(*pairs):
+        write_json(approvals, {'schema': 1, 'articles': dict(pairs)})
+
+    source_check = ['python3', str(ROOT / 'scripts/check-writing.py'), str(source)]
+    build = ['hugo', '--source', str(source), '--destination', str(public), '--cleanDestinationDir']
+    save_articles(pair(1), pair(2))
+    invoke(source_check)
+    invoke(build)
+    for relative in ('posts/writing-gate-example/index.html', 'en/posts/writing-gate-example/index.html',
+                     'en/topics/systems/index.html', 'en/series/synthetic-writing-order/index.html',
+                     'en/posts/index.xml', 'en/index.json', 'en/archives/index.html',
+                     'en/sitemap.xml'):
+        page = (public / relative).read_text(encoding='utf-8')
+        assert 'writing-gate-example' in page, relative
+    print('Positive writing fixtures: bilingual articles, topic, series, RSS, search, archive and sitemap')
+    positive = gate.load(approvals)
+    for label, mutate, diagnostic in (
+        ('no-owner', lambda e: e.pop('approved_by'), 'approval identity'),
+        ('wrong-owner', lambda e: e.update(approved_by='Automation'), 'owner approval required'),
+        ('blocked', lambda e: e.update(decision='BLOCKED'), 'no public approval'),
+        ('missing-language', lambda e: e['locales'].pop('zh'), 'both locale digests'),
+        ('unknown-claim', lambda e: e['claims'].update(UNKNOWN='0' * 64), 'unknown claim'),
+        ('stale-claim', lambda e: e['claims'].update({ids[0]: '0' * 64}), 'record digest mismatch'),
+        ('stale-media', lambda e: e['media'].update({registered_media: '0' * 64}), 'record digest mismatch'),
+        ('private-path', lambda e: e.update(reference='file:///home/synthetic/fixture'), 'private approval locator'),
+        ('unsafe-companion', lambda e: e['files'].update({'figures/../hidden.json': '0' * 64}), 'unsafe companion path'),
+        ('missing-companion', lambda e: e['files'].update({'figures/test.png': '0' * 64}), 'missing regular source'),
+    ):
+        version = copy.deepcopy(positive)
+        mutate(version['articles']['tw-971'])
+        write_json(approvals, version)
+        invoke(source_check, diagnostic)
+        print(f'Writing source negative passed: {label}')
+    write_json(approvals, positive)
+    for field in ('permission_status', 'decision'):
+        changed = copy.deepcopy(register)
+        changed['claims'][-1].pop(field)
+        write_json(claims_path, changed)
+        invoke(source_check, 'unapproved claim')
+        print(f'Writing source negative passed: absent claim {field}')
+    write_json(claims_path, register)
+    bad_source = posts / 'writing-gate-example/index.en.md'
+    good = bad_source.read_bytes()
+    bad_source.write_bytes(good + b'\nChanged after approval.')
+    invoke(source_check, 'approved source digest mismatch')
+    bad_source.write_bytes(good)
+    print('Writing source negative passed: changed body')
+    private = posts / 'private-fixture.data'
+    private.write_text(MARKER)
+    invoke(source_check, 'Unapproved or missing writing files')
+    private.unlink()
+    print('Writing source negative passed: extra private file')
+    save_articles(pair(1, fragment='Private path: /home/synthetic/fixture.'), pair(2))
+    invoke(source_check, 'private locator')
+    print('Writing source negative passed: private source locator')
+
+    for label, options, diagnostic in (
+        ('locale', {'locale_override': 'zh'}, 'invalid writing locale, layout or identity'),
+        ('duplicate-id', {'english': {'id': 'tw-972'}}, 'duplicate writing ID'),
+        ('translation-claims', {'english': {'claim_ids': ids[:1]}}, 'claim_ids differs'),
+        ('translation-metrics', {'english': {'metrics': {'sample': 3}}}, 'translated writing field metrics differs'),
+        ('publication-date-parity', {'english': {'date': '2019-01-01'}}, 'translated publication date differs'),
+        ('duplicate-series-order', {'series_order': 2}, 'duplicate writing series order'),
+        ('draft', {'english': {'draft': True}}, 'requires one public writing translation'),
+        ('future', {'english': {'publishDate': '2999-01-01'}}, 'requires one public writing translation'),
+        ('expired', {'english': {'expiryDate': '2024-01-01'}}, 'requires one public writing translation'),
+        ('unbound-shortcode', {'fragment': '{{< evidence-media "studio-overview" >}}'}, 'undeclared writing media'),
+    ):
+        save_articles(pair(1, **options), pair(2))
+        invoke(source_check)
+        invoke(build, diagnostic)
+        print(f'Writing Hugo negative passed: {label}')
+    # An unregistered draft/future/expired file is rejected before production.
+    # An isolated Hugo build also leaves these out of all rendered surfaces.
+    pair(1, english={'draft': True})
+    pair(2, english={'publishDate': '2999-01-01'})
+    for i, path in enumerate((posts / 'writing-gate-example/index.zh.md', posts / 'writing-gate-another/index.zh.md')):
+        metadata, body = path.read_text().split('\n', 1)
+        props = json.loads(metadata)
+        props.update({'expiryDate': '2024-01-01'} if i == 0 else {'draft': True})
+        path.write_text(json.dumps(props) + '\n' + body)
+    save_articles()
+    invoke(source_check, 'Unapproved or missing writing files')
+    invoke(build)
+    for path in public.rglob('*'):
+        if path.is_file() and path.suffix in {'.html', '.xml', '.json'}:
+            rendered = path.read_text(encoding='utf-8')
+            assert MARKER not in rendered and 'writing-gate-example' not in rendered and 'writing-gate-another' not in rendered, path
+    print('Writing output negative passed: no blocked content in HTML, search, feeds, sitemap or taxonomies')
+    invoke(build + ['--buildDrafts', '--buildFuture', '--buildExpired'], 'no public writing approval')
+    print('Writing Hugo negative passed: preview flags cannot enable unapproved content')
+
+
+if __name__ == '__main__':
+    with tempfile.TemporaryDirectory(prefix='writing-fixture-') as tmp:
+        run(Path(tmp))

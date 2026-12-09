@@ -30,12 +30,14 @@ jobs:
           echo "${RUNNER_TEMP}/site-bin" >> "$GITHUB_PATH"
       - name: Production output and compatibility
         run: |
+          python3 scripts/check-writing.py
           python3 scripts/check-media.py
           python3 scripts/check-research-data.py
           hugo --minify --printPathWarnings
           python3 scripts/check-site.py public
           scripts/check-fixtures.sh
           python3 scripts/check-media-fixtures.py
+          python3 -B scripts/check-writing-fixtures.py
           git diff --check HEAD^ HEAD
       - name: Install browser verification dependencies
         run: |
@@ -47,6 +49,7 @@ jobs:
           G2_PREVIEW: http://127.0.0.1:1322
         run: |
           mkdir -p "$G2_SCREENSHOTS"
+          python3 scripts/check-writing.py
           python3 scripts/check-media.py
           python3 scripts/check-research-data.py
           hugo --minify --baseURL "$G2_PREVIEW/" --destination "${RUNNER_TEMP}/browser-site"
