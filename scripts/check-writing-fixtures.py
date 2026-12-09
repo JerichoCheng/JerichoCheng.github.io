@@ -177,6 +177,8 @@ def run(directory):
         ('locale', {'locale_override': 'zh'}, 'invalid writing locale, layout or identity'),
         ('duplicate-id', {'english': {'id': 'tw-972'}}, 'duplicate writing ID'),
         ('translation-claims', {'english': {'claim_ids': ids[:1]}}, 'claim_ids differs'),
+        ('route-override', {'english': {'url': '/writing-route-fixture/'}}, 'unapproved writing route'),
+        ('canonical-override', {'english': {'canonicalURL': 'https://example.com/fixture'}}, 'unapproved writing route'),
         ('translation-metrics', {'english': {'metrics': {'sample': 3}}}, 'translated writing field metrics differs'),
         ('publication-date-parity', {'english': {'date': '2019-01-01'}}, 'translated publication date differs'),
         ('duplicate-series-order', {'series_order': 2}, 'duplicate writing series order'),

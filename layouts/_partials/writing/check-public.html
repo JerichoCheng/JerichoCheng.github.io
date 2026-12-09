@@ -18,6 +18,10 @@
                      (eq .Slug $entry.slug) (eq .Params.layout "writing") .Title .Params.summary) }}
         {{ errorf "%s has invalid writing locale, layout or identity" .Path }}
       {{ end }}
+      {{ $canonical := printf "%s%s/" ((site.GetPage "/posts").RelPermalink) $entry.slug }}
+      {{ if or (ne .RelPermalink $canonical) (ne .Permalink ((urls.JoinPath (site.GetPage "/posts").Permalink $entry.slug) | strings.TrimSuffix "/" | printf "%s/")) .Aliases .Params.canonicalurl }}
+        {{ errorf "%s has an unapproved writing route or alternate canonical" .Path }}
+      {{ end }}
       {{ $path := printf "posts/%s/index.%s.md" $entry.slug $locale }}
       {{ $source := printf "content/%s" .File.Path }}
       {{ if not (and (eq .File.Path $path) (eq (crypto.SHA256 (readFile $source)) (index $entry.locales $locale))) }}
@@ -49,7 +53,7 @@
             {{ errorf "%s translated writing field %s differs" $p.Path . }}
           {{ end }}
         {{ end }}
-        {{ if not ($other.Date.Equal $p.Date) }}{{ errorf "%s translated publication date differs" $p.Path }}{{ end }}
+        {{ if not (and ($other.Date.Equal $p.Date) ($other.PublishDate.Equal $p.PublishDate)) }}{{ errorf "%s translated publication date differs" $p.Path }}{{ end }}
       {{ end }}
       {{ with .Params.series }}
         {{ $order := $p.Params.series_order }}
