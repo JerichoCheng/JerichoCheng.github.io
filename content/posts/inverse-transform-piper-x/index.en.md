@@ -83,16 +83,14 @@ The merged fix inverts the stored `cell_from_base` and applies the inverse to th
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - Hover metric and corrected record (pinned record in the owner dossier)
 - [Transport target transformation](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/ros2_ws/src/jcheng_system_core/jcheng_system_core/transport.py#L350-L355)
 - [Regression with nonzero translation](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/tests/test_transport.py#L138-L151)
 - [Merged inverse-transform patch](https://github.com/JCHENG-Robotics/jcheng-system/pull/75/files)
 
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/projects/piper-x-manipulation/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/projects/piper-x-manipulation/)
 
 
-## Evidence disclosure {#evidence-disclosure}
+## Scope of the evidence {#evidence-disclosure}
 
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

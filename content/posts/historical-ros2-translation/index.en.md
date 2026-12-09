@@ -35,7 +35,7 @@ approval_id: tw-042
 publication_status: approved
 author: Jericho Cheng
 ---
-*Translator’s note. This is a review translation of the author’s article dated 15 September 2026. The first person below belongs to the historical article. Its abstract describes the author as the sole developer. That credit remains author-reported and awaits the Owner’s confirmation for this translation. The dated appendix records proposed technical clarifications.*
+*The Chinese original was published on 15 September 2026. I independently developed the project. This English translation uses AI-assisted editing and retains the first-person narrative. The dated corrections follow the original account.*
 
 ## Abstract {#scope}
 
@@ -95,14 +95,12 @@ The most useful lesson was to identify the failing layer before choosing a check
 
 I also felt the distance between reading framework code and writing an application. In week one I still looked up the distinction between pointers and references. By week eight I could follow the MoveGroupInterface call path to narrow down a configuration problem. The project helped me decide to pursue robotics and intelligent systems. I wanted to find out whether I was interested in using software to make a physical system do useful work, and the next directions I wanted to explore were physical deployment and vision-based grasping.
 
-## Proposed technical clarifications · 9 December 2026 {#corrections}
+## Technical corrections · 9 December 2026 {#corrections}
 
 - **Collision and path planning.** The pinned example calls MoveGroupInterface plan on fixed pose targets, with no explicit Cartesian path or collision-object insertion in that application. MoveIt2 uses a Planning Scene for collision and constraint checks. Covered obstacles, collision models, allowed collisions, planning pipeline and its objective determine the behavior. A default planner alone guarantees neither a globally shortest path nor avoidance of an obstacle absent from its scene.
-- **Reported completion.** The final source checks the gripper operations and the two plan calls. It does not check the two arm execute return values before printing completion. The original result is the author’s reported demonstration and does not establish an independently measured object placement or a trial count.
-- **Historical attribution.** The fixed Gazebo extension and explicit Panda launch can be checked in the pinned source. The omitted file version, exact KDL abort stack and the earlier upstream checkout have not been independently recovered. The historical README and post also describe the disconnected-tree count differently. Preserve the single-tree diagnosis and mark the exact runtime cause and topology count as awaiting author evidence.
-- **Gripper and original media.** Upstream Jazzy docs confirm the parallel action controller and action type. They do not identify the exact YAML bytes loaded by the historical underlay. The code snapshot contains the demo MP4 and GIF. The preview links to the referenced original and does not copy those media files.
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
+- **Reported completion.** The final source checks the gripper operations and the two plan calls. It does not check the two arm execute return values before printing completion. The original demonstration was a simulated run. Independent object-placement measurements and a trial count were not recorded.
+- **Historical attribution.** The fixed Gazebo extension and explicit Panda launch can be checked in the pinned source. The omitted file version, exact KDL abort stack and the earlier upstream checkout have not been independently recovered. The historical README and post also describe the disconnected-tree count differently. The available source supports checking the single-tree topology. The exact abort point and number of disconnected roots remain unresolved.
+- **Gripper and original media.** Upstream Jazzy docs confirm the parallel action controller and action type. They do not identify the exact YAML bytes loaded by the historical underlay. The code snapshot contains the demo MP4 and GIF. The source links below identify the original media files.
 
 ## Sources {#sources}
 

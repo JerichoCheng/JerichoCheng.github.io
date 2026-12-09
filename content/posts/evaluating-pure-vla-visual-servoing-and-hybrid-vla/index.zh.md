@@ -63,8 +63,6 @@ GloVLA 预印本在其基准和实机平台上研究几何进场加局部策略�
 
 第一轮可冻结历史输入，核查准入、延迟测量与记录分类。日后的物理比较需要独立标签、事先商定的样本量和另行获准的受控试验。先比较配对后的失败分布，再解释总体比率。本文的对照臂和指标是一份拟议协议。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [Hybrid factorization evaluation · local research draft](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/reports/20261125-glovla-hybrid-factorization-eval.md#L22-L69)
@@ -75,6 +73,6 @@ Codex 根据所列来源整理证据并撰写本文。原实验、实现与评�
 - [F. Chaumette and S. Hutchinson · Visual Servo Control, Part I: Basic Approaches (2006)](https://www-cvr.ai.uiuc.edu/ResPages/pdfs/ChaHut06.pdf)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

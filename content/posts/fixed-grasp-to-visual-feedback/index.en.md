@@ -69,8 +69,6 @@ The perception document separately describes a supervised two-view control sessi
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [Servo-target construction and early two-view report](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/SERVO_TARGET.md#L36-L58)
 - [Read-only bring-up including erroneous pair](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/SERVO_TARGET.md#L78-L97)
 - [Static-tray shadow metrics](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/evidence/servo_shadow_20261202/fused_10hz/metrics.json)

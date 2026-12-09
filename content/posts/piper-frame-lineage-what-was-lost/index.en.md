@@ -75,9 +75,7 @@ Keep source timestamps, native indices, the old-to-new row map and a reason for 
 - [Deduplication audit implementation](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/scripts/kic_image_dedup_audit.py#L111-L225)
 - [Registered image-lineage benchmark report](https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/evidence/benchmark_20261208_kic_g12/image-lineage.json#L15-L80)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/datasets/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/datasets/)
 
 
 ![Image deduplication and state accounting across 51 episodes](figures/lineage-en.svg)

@@ -60,8 +60,6 @@ The 20 November record reports 20 holds and returns. Its mean 4.220 mm translati
 
 A follow-on diagnostic would keep the target, approach direction and fixture fixed, measure the cube itself before and after release, and estimate the contribution of gripper contact separately from arm repeatability. These conclusions are scoped to the documented ArmPi model, cube, camera and fixture. Hardware values do not transfer to other platforms.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [ArmPi error budget · completed pipeline and fixture-inclusive figures](https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase3/ERROR_BUDGET.md#L120-L228)

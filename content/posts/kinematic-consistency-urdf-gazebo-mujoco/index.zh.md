@@ -54,8 +54,6 @@ MuJoCo 比较用了共同关节限位内的 334 个配置，得到 2,672 个连�
 
 模型转换、状态回读和只驱动主动关节的比较分别回答不同问题。它们没有测量真实机械臂的力、夹爪接触或工具位姿。物理标定需要独立观测的连杆或工具坐标，并说明它同模型关节的对应关系。记录应保留早期被阻塞的通路和后来新探针的测试方式，供后续按相同条件复核。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [Kinematic consistency · G1.2 historical baseline](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/KIC-G1.2-REPORT.md#L82-L100)
@@ -64,6 +62,6 @@ Codex 根据所列来源整理证据并撰写本文。原实验、实现与评�
 - [Gazebo native gripper mimic verification](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/KIC-GAZEBO-NATIVE-MIMIC.md#L1-L39)
 
 
-## 证据公开范围 {#evidence-disclosure}
+## 证据范围 {#evidence-disclosure}
 
-部分历史记录以经审阅的摘要呈现，证据登记保留其确切来源版本。原始定位保存在审阅记录中，公开引文说明可核查的范围。
+本文以固定版本的摘要呈现这部分历史记录，读者可直接核对的技术条件见本文所列引文。

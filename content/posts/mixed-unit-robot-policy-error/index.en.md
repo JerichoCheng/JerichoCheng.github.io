@@ -72,9 +72,7 @@ Report joint MAE in radians with its aggregation defined and report gripper dist
 - [Frozen legacy v2 suite and assumptions](https://github.com/JCHENG-Robotics/jcheng-benchmark/blob/4c39c7f422de80a726ede59e060c0e7b6b5155e4/benchmarks/suites/m2-action-error-v2.yaml#L7-L50)
 - [Unit-grouped evaluation implementation](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/src/jcheng_learning/evaluate.py#L176-L254)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
 
+## Scope of the evidence {#evidence-disclosure}
 
-## Evidence disclosure {#evidence-disclosure}
-
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

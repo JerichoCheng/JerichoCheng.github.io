@@ -75,8 +75,6 @@ Coverage of an empirical observation bound and admission through the command gat
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [Merged pocket geometry audit](https://github.com/JCHENG-Robotics/jcheng-simulation/pull/44)
 - [Endpoint margin and sensitivity report](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-C5-GEOMETRY-BUDGET.md#L7-L33)
 - [Compiled model and structured endpoint results](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_ocm_c5_geometry/summary.json)

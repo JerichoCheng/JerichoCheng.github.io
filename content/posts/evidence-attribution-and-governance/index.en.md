@@ -69,5 +69,3 @@ Attribution follows the same principle. Implementation, testing, review, approva
 - [Event reduction implementation](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/engineering/activity/state.py#L145-L241)
 - [Governance pilot evidence counts](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L20-L36)
 - [Review binding and release lessons](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L105-L149)
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.

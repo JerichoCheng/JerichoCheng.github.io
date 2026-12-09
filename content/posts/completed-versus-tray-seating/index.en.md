@@ -79,15 +79,13 @@ One supervised positive record and one failed retry session illustrate why comma
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - Initial supervised tray record (pinned record in the owner dossier)
 - Retry and operator correction (pinned record in the owner dossier)
 - [Second placement replies](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/session_place2.json)
 - [Raw failed-lift session](https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_tray_retry_pick_place/session_pick.json)
 - [Merged outcome propagation fix and regression test](https://github.com/JCHENG-Robotics/jcheng-system/pull/88/files)
 
-- [Approved scope on the existing site](https://jerichocheng.github.io/en/projects/piper-x-manipulation/)
+- [Dataset and experimental scope](https://jerichocheng.github.io/en/projects/piper-x-manipulation/)
 
 
 ## Evidence media {#approved-media}

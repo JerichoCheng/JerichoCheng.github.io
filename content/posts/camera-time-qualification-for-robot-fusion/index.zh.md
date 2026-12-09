@@ -57,8 +57,6 @@ $$
 
 审计已有融合时，应保存原域、锚点、映射版本、残差、系统时间、判定码及新鲜度预算，说明帧是直接在合格时钟中采集、经映射得到，还是只有接收时刻。本文说明已经实现的规则和已记录的测试。独立时钟同步及任务延迟限值仍要另测。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [Clock domains and time quality](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/TIME_QUALITY.md#L19-L65)

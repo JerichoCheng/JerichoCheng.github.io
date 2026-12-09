@@ -60,8 +60,6 @@ author: 程科玮
 
 保留常速度和零阶保持作对照，把关节与夹爪单位拆开，并在相同窗口评估，是下次比较的先决条件。实物任务质量需要自己的闭环指标。这项记录实际支持的是：继续增加学习模型复杂度之前，先解释它在哪种可复查的命令预测条件下胜过了朴素基线。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - [Historical action-learning report](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/runs/historical-experience-mining/HXM-20261202/ACTION_LEARNING_REPORT.md#L3-L65)

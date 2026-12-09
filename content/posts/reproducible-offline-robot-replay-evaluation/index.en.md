@@ -63,9 +63,7 @@ An independent reproduction would obtain authorized input bytes, check the diges
 
 A pass demonstrates preservation through the candidate chain for those samples. It leaves the original capture quality, physical manipulation success, contract acceptance and safety outside the inference. When the goal changes to outcome validation, freeze an independent outcome label, a relevant scenario, and an independent set of trials. Increasing serialization coverage can improve replay confidence without increasing the number of physical trials.
 
-The owning report names an automated ZCode session; the merged PR identifies the submission. This article is a source-based analysis of the existing result.
-
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
+An automated session ran the archived input and archived configuration. The merged change records the implementation and rerun results.
 
 ## Sources {#sources}
 

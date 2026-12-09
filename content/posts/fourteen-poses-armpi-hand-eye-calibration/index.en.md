@@ -53,8 +53,6 @@ The archived selection evaluated 14,176 configurations, including the exact seed
 
 The 24-pose candidate set was not executed in the selection record. The later documented physical grasps used a different table-down 15-pose calibration. The source shows how to choose poses with more varied constraints. An empirical claim that the new set reduces physical error needs observations from that set, an independent reference and held-out poses.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [ArmPi calibration pose selection](https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase2/CALIBRATION_POSES.md#L1-L67)

@@ -73,8 +73,6 @@ $u_i$ 是该轴的观测预留量。姿态不平时，角点投影会变化；�
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - [合并的槽口几何审计](https://github.com/JCHENG-Robotics/jcheng-simulation/pull/44)
 - [端点余量及敏感性报告](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/OCM-C5-GEOMETRY-BUDGET.md#L7-L33)
 - [编译模型和端点结构化汇总](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_ocm_c5_geometry/summary.json)

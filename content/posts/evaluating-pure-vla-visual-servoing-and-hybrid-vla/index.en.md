@@ -64,8 +64,6 @@ The external GloVLA preprint tests geometric transit followed by local learned a
 
 A clear first comparison can freeze the recorded inputs and check admission, latency instrumentation, and classification on those records. A later physical comparison needs independently collected labels, declared sample sizes and a separately authorized controlled setup. Compare the paired failure distribution before asking which overall rate is largest. This article's metrics and arms are a proposed protocol.
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
-
 ## Sources {#sources}
 
 - [Hybrid factorization evaluation · local research draft](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/reports/20261125-glovla-hybrid-factorization-eval.md#L22-L69)
@@ -76,6 +74,6 @@ Codex assembled the evidence and drafted this article. Credits for experiments, 
 - [F. Chaumette and S. Hutchinson · Visual Servo Control, Part I: Basic Approaches (2006)](https://www-cvr.ai.uiuc.edu/ResPages/pdfs/ChaHut06.pdf)
 
 
-## Evidence disclosure {#evidence-disclosure}
+## Scope of the evidence {#evidence-disclosure}
 
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

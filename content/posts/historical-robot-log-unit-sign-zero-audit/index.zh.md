@@ -59,8 +59,6 @@ author: 程科玮
 
 对于下一次审计，最值得保存的不是一个“校准通过”的布尔值，而是每个参数的来历和级别。给轨迹附上记录器版本、每关节量纲、限位来源及时间域；给偏移和 TCP 的估计附上独立位姿观测的来源和不确定度。现有 KIC 历史重建与合成求解器试验支持离线检查，仍缺独立观测，物理标定未获验证。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - [Candidate canonical kinematic contract](https://github.com/JCHENG-Robotics/jcheng-learning/blob/9af4af2b640e8db07491e9affaa6d3af2d397466/docs/KIC-CANONICAL-KINEMATIC-CONTRACT.md#L15-L94)

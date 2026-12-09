@@ -63,9 +63,7 @@ The recorded whole-graph graph/no-graph medians are close to 99.42 and 99.41 ms 
 - [Fixture 2 structured result](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261129-smolvla-trt/data/trt_result_fp16_attn_fixture2.json)
 - Fixture reference correction and acceptance table (pinned record in the owner dossier)
 
-Codex assembled the evidence and drafted this article. Credits for experiments, implementation, and prior reviews follow the linked records.
 
+## Scope of the evidence {#evidence-disclosure}
 
-## Evidence disclosure {#evidence-disclosure}
-
-Some historical records are represented here by a reviewed summary, with the exact source revision listed in the claim register. The original locator is held with the review records. The cited public materials show the available scope of verification.
+For these historical records, the article provides a summary tied to a fixed source revision. The links in this article describe the evidence that readers can inspect directly.

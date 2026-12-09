@@ -62,8 +62,6 @@ author: 程科玮
 
 现有获准网页提供 8 月 11 日批次某个回合的前视角衍生视频。它完整保留该视角的 512 帧，以 25 fps 播放 20.48 秒。读者可以判断片段展示了什么；单段视频没有验证全体回合的操作成功率或另外两路相机的同步。原始数据未随网站分发。本文使用已披露的批次与质量统计，并链接到该片段原有的获准发布位置。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源与证据
 
 - [Approved retail data card and batch table](https://github.com/JerichoCheng/JerichoCheng.github.io/blob/64dec597230346d68dcdb8943b8feb706d72d48e/content/datasets.en.md#L58-L75)

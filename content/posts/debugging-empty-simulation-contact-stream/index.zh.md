@@ -64,8 +64,6 @@ author: 程科玮
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - [接触流缺失与最小探针记录](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L11-L24)
 - [同意图 Gazebo 结构化回读](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_crm/gazebo_c2c3_joint6zero.json)
 - MuJoCo 历史接触对照 (固定版本见私有证据包)

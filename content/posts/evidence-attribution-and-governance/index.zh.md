@@ -59,7 +59,7 @@ author: 程科玮
 
 试点报告有八轮独立修复 QA、十一条确认的技术债记录，其中十条获离线验收授权，零条登记为已关闭。这里的三个债务数字不是同一个进度百分比，八轮 QA 也不是八条债务。报告记载早期合并队列在预期审核绑定前完成合并，后续采用 Owner 合并和明确的 commit head 绑定。让 QA 结果和实际合并的变更对应时，应同时记录评审所见的提交、合并结果和合并后的检查。前后分析范围发生变化时，不应把静态扫描计数直接解释为债务增加或减少。
 
-最后一条边界是归因。实现、测试、审核、批准及操作记录是不同角色的证据。可公开文章说明到记录能证实的角色即可，具体人如何参与仍需当事人确认。试点结果涉及离线治理和软件复查，没有给出新的硬件接受结论。
+最后一条边界是归因。实现、测试、审核、发布决策与实际操作对应不同的证据记录。试点覆盖离线治理和软件复查，验收结论限于该范围。
 
 ## 证据与复核 {#evidence}
 
@@ -68,5 +68,3 @@ author: 程科玮
 - [Event reduction implementation](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/engineering/activity/state.py#L145-L241)
 - [Governance pilot evidence counts](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L20-L36)
 - [Review binding and release lessons](https://github.com/JCHENG-Robotics/jcheng-ops/blob/850030d241065a92db7e6db1cf01de6c945ae84c/docs/engineering-ops/pilot01/retrospective/GOVERNANCE-PILOT-01-RETROSPECTIVE.md#L105-L149)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

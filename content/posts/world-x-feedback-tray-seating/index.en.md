@@ -75,8 +75,6 @@ Each cell reports a fixed set of simulator scenarios. The bias conditions reuse 
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [GSH paired seating study and model acceptance rules](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/GSH-C5-SEATING-REVIEW.md#L7-L39)
 - [Negative-edge held-out study artifact](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_gsh_c5_roll_review/negative-edge.json)
 - [Central and positive study artifact](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_gsh_c5_roll_review/central-and-positive.json)

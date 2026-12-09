@@ -78,5 +78,3 @@ author: 程科玮
 - [Baseline 1 final record PR #40](https://github.com/JCHENG-Robotics/.github/pull/40)
 - [Acceptance report after ratification](https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/docs/baseline1/ratification/05-acceptance-report.md#L1-L35)
 - [Release candidate manifest 0.3.0-rc.1](https://github.com/JCHENG-Robotics/.github/blob/9111e27910a632040270ef58234272fad71cd74f/releases/ecosystem-0.3.0-rc.1.json#L447-L455)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

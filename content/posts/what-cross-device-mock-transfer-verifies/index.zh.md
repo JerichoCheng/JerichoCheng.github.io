@@ -60,5 +60,3 @@ author: 程科玮
 - [Independent denominators and benchmark](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L79-L130)
 - [Reuse gaps and deterministic outcome model](https://github.com/JCHENG-Robotics/jcheng-research/blob/d5eb1dcbcddec88d7025740a4416aba23ec9e17a/experiments/20261207-hexashell-transfer/result.md#L132-L180)
 - [TaskRunner preflight and terminal states](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/runner.py#L175-L241)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

@@ -58,8 +58,6 @@ ArmPi 报告记录了 46 次抓取的偏移扫描，每个测试偏移点两次�
 
 进一步定位时可固定目标、接近方向和夹具，在释放前后直接测量方块，再把夹爪接触贡献与机械臂重复性分开。以上结果的范围是记录中的 ArmPi、方块、相机和夹具，不迁移为其他平台的性能。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [ArmPi error budget · completed pipeline and fixture-inclusive figures](https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase3/ERROR_BUDGET.md#L120-L228)

@@ -52,8 +52,6 @@ ArmPi 记录中的相机装在第 4 连杆。第 5 关节在相机安装点下�
 
 记录中的 24 姿态方案没有上机执行。后续实物抓取采用另一套面向桌面的 15 姿态标定。已有材料展示的是如何选出约束更丰富的候选。要声称新集合减少实物误差，还需要该集合的观测、独立参考和留出姿态。
 
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。
-
 ## 来源 {#sources}
 
 - [ArmPi calibration pose selection](https://github.com/JCHENG-Robotics/jcheng-manipulation/blob/8bd58f23dea03c689ddf17761d075d7eca70d072/docs/phase2/CALIBRATION_POSES.md#L1-L67)

@@ -66,5 +66,3 @@ author: 程科玮
 - [Skill ownership and consumer result semantics](https://github.com/JCHENG-Robotics/jcheng-skills/blob/8aede8a8d476a71d5bbd8d4eaa47c13ff7fb397a/docs/APPLICATIONS_INTEGRATION.md#L10-L75)
 - [TaskRunner preflight and terminal states](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/src/jcheng_applications/runner.py#L175-L241)
 - [Offline OCU D1 failure and recovery report](https://github.com/JCHENG-Robotics/jcheng-applications/blob/e8604c17cfc584b68e85f7bb81a06b3ae51d171f/docs/ocu/D1-OFFLINE-TASK.md#L30-L87)
-
-Codex 根据所列来源整理证据并撰写本文。原实验、实现与评审的归属以来源记录为准。

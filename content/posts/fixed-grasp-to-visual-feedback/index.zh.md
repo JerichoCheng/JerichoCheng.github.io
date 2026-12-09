@@ -67,8 +67,6 @@ PiPER X 的托盘原型展示了这两种困难。顶面是半透的，注册深
 
 ## 来源与复核 {#sources}
 
-本稿依据上述工程记录和离线材料整理，文章写作与数值核对有 Codex 协助。个人设计或操作归属以所引记录可以核实的内容为准。
-
 - [感知目标构造与早期双视角报告](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/SERVO_TARGET.md#L36-L58)
 - [带候选错误的上机只读核验](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/docs/SERVO_TARGET.md#L78-L97)
 - [静态托盘影子流的指标汇总](https://github.com/JCHENG-Robotics/jcheng-perception/blob/d64470b971099464701899d964f20a0d912223ce/evidence/servo_shadow_20261202/fused_10hz/metrics.json)

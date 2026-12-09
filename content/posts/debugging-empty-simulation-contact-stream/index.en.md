@@ -66,8 +66,6 @@ A later review corrected the normal-force extraction, floor-versus-rim classific
 
 ## Sources and verification {#sources}
 
-Prepared from the engineering and offline records above, with Codex assistance for writing and numerical cross-checks. Individual design or operation is attributed only where the cited records identify a contributor.
-
 - [Missing contact channel and minimal probe](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md#L11-L24)
 - [Gazebo replay with matching task intent](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/4086ebc098e6b3e7b157d8bd23fb25153563833c/evidence/20261208_crm/gazebo_c2c3_joint6zero.json)
 - Historical MuJoCo contact record (pinned record in the owner dossier)
