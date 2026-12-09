@@ -149,6 +149,10 @@ def run(directory):
         invoke(source_check, diagnostic)
         print(f'Writing source negative passed: {label}')
     write_json(approvals, positive)
+    save_articles(pair(1, fragment='<img src="/media/pick-place.svg" alt="Synthetic media reference">'), pair(2))
+    invoke(source_check, 'raw media and active HTML')
+    save_articles(pair(1), pair(2))
+    print('Writing source negative passed: raw HTML media bypass')
     for field in ('permission_status', 'decision'):
         changed = copy.deepcopy(register)
         changed['claims'][-1].pop(field)
@@ -212,6 +216,7 @@ def run(directory):
         ('duplicate-id', {'english': {'id': 'tw-972'}}, 'duplicate writing ID'),
         ('translation-claims', {'english': {'claim_ids': ids[:1]}}, 'claim_ids differs'),
         ('route-override', {'english': {'url': '/writing-route-fixture/'}}, 'unapproved writing route'),
+        ('cover-override', {'english': {'cover': {'image': '/media/pick-place.svg'}}}, 'must use the declared article resources'),
         ('canonical-override', {'english': {'canonicalURL': 'https://example.com/fixture'}}, 'unapproved writing route'),
         ('translation-metrics', {'english': {'metrics': {'sample': 3}}}, 'translated writing field metrics differs'),
         ('publication-date-parity', {'english': {'date': '2019-01-01'}}, 'translated publication date differs'),

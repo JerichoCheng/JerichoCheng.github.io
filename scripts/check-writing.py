@@ -16,6 +16,10 @@ PUBLIC = {'PUBLIC', 'PUBLIC_LIMITED'}
 HEX = re.compile(r'[0-9a-f]{64}')
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 PIN = re.compile(r'(?:[a-f0-9]{40}|sha256:[a-f0-9]{64})')
+RAW_EMBED = re.compile(
+    r'<(?:img|picture|video|source|track|audio|iframe|embed|object|svg|image|script|link|style)(?=[\s/>])',
+    re.I,
+)
 PRIVATE = re.compile(
     r'(?:file://|/(?:home|tmp|run/user|var/tmp)/|(?:10|127)\.\d{1,3}\.\d{1,3}\.\d{1,3}|'
     r'192\.168\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3}|'
@@ -62,7 +66,10 @@ def compare_file(root, path, sha):
     content = file.read_bytes()
     require(digest_bytes(content) == sha, f'{path}: approved source digest mismatch')
     if file.suffix in {'.md', '.svg', '.vtt', '.txt', '.csv', '.json'}:
-        require(not PRIVATE.search(content.decode('utf-8')), f'{path}: private locator')
+        text = content.decode('utf-8')
+        require(not PRIVATE.search(text), f'{path}: private locator')
+        if file.suffix == '.md':
+            require(not RAW_EMBED.search(text), f'{path}: raw media and active HTML require a reviewed resource')
 
 
 def source_paths(directory):

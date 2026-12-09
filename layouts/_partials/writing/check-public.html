@@ -29,6 +29,9 @@
       {{ if or (ne .RelPermalink $canonical) .Aliases .Params.canonicalurl }}
         {{ errorf "%s has an unapproved writing route or alternate canonical" .Path }}
       {{ end }}
+      {{ if or .Params.cover .Params.images }}
+        {{ errorf "%s writing media must use the declared article resources and media registry" .Path }}
+      {{ end }}
       {{ $path := printf "posts/%s/index.%s.md" $entry.slug $locale }}
       {{ $source := printf "content/%s" .File.Path }}
       {{ if not (and (eq .File.Path $path) (eq (crypto.SHA256 (readFile $source)) (index $entry.locales $locale))) }}
