@@ -1,8 +1,6 @@
 {
   "schema": 1,
   "directory_files": {
-    "series/_index.en.md": "e81f1dcb0f3f487039c68a0447086c3feb5328dc4f56814581524bdcf368c34f",
-    "series/_index.zh.md": "6bd4acafe6c7df4b8bd2ea6a4880f35e66d68264618582597b24aa81ccf5e003",
     "topics/_index.en.md": "2f5891fb8270ff609c95bb38a37c2c40947b8fbbefb0c4bb3b3a91cfdd4c58fe",
     "topics/_index.zh.md": "45bd18673d9d24aed152a4dd5b866e58c68a50f0b58568e47b4f304500d2de7d",
     "topics/learning.en.md": "613a7c1f2ed92cef8b2a7152084c775d091b894d2b66cad2272437e5a496a08b",
@@ -14,7 +12,831 @@
     "topics/simulation.en.md": "4b63cda0ace61dd8daa566590ad763c4fda989858396e62f6b3381a3884c72c8",
     "topics/simulation.zh.md": "2c4caf80aff60a29fcaeb5ae9a5dd3e8f5d2f63e21284c24795d6f1207225e84",
     "topics/systems.en.md": "65e6513dece2ea748e7c774a4e06c12515250b86b217c8eb21265151293a13cc",
-    "topics/systems.zh.md": "316873cc80bb08b42fec9c639c006eefe640d16d9ba52c452dc85af69c43561d"
+    "topics/systems.zh.md": "316873cc80bb08b42fec9c639c006eefe640d16d9ba52c452dc85af69c43561d",
+    "series/_index.en.md": "e81f1dcb0f3f487039c68a0447086c3feb5328dc4f56814581524bdcf368c34f",
+    "series/_index.zh.md": "6bd4acafe6c7df4b8bd2ea6a4880f35e66d68264618582597b24aa81ccf5e003",
+    "series/contact-and-seating/_index.en.md": "0afb3411ae9c763dbc8a55f2705e433bf761519ab07e4bee64585ff7f6893c12",
+    "series/contact-and-seating/_index.zh.md": "93e6b0d5bbb3043f11d3da525103b4dae0a6b8637943673a0628f4399039d0bf",
+    "series/execution-evidence/_index.en.md": "560aef89fa754353afd749ea9a0f5285b31659df76405a13905b7f089201da1b",
+    "series/execution-evidence/_index.zh.md": "bc7a568f84d7ea4569c9269369130802f7e76b608a7a179fbdf10b9bd9926ead",
+    "series/kinematic-evidence/_index.en.md": "506fdbfa324761661bcbd833ff7c342af5011c71590ee664ee7c14e2c96c19dc",
+    "series/kinematic-evidence/_index.zh.md": "49238d1261ce9b847860afcc7266fac63b658eab4b03112f1fce88886eb59844",
+    "series/recorded-data/_index.en.md": "8d3cc752a35842813e299c1dd9891f5856431cc8aa21c8af0e7b63e3b6cd9eb9",
+    "series/recorded-data/_index.zh.md": "38ebd7005ef981cd35ad61d0c70f6f39f621b596407459b45a61b5dc370fca65"
   },
-  "articles": {}
+  "articles": {
+    "tw-001": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "from-ros2-demo-to-robotics-ecosystem",
+      "locales": {
+        "en": "becad7679718bf570dea39e98f739b0fc387f526e800c26b37de2804f85f1049",
+        "zh": "f89d023a3043f6219185d8701dcebe204240f50877188a1dc7162712cd70bef4"
+      },
+      "files": {},
+      "claims": {
+        "TW-001.c01": "c49bc35d7182ac25edd9bdcd167d0d0482b2254bcd7adfbeb6c701790e5ec16c",
+        "TW-001.c02": "0e36c0b1eb5bb3b1567fddd6fd0ebc06ed3b9f287018c8048ef3a49997848cf8",
+        "TW-001.c03": "c27f877fa6a8fe4c5e47f0b34a6cc614572fc759de265ac6903fe2eed9af8539",
+        "G21-ECO-01": "6f08a4a508dbc1712bc5be1ad404506c95fb2de7f75cebe84e21471cfd2ed258",
+        "TW-001.c05": "9d99ca4a9d8d6d5773c66429b5cd4932d3402899bd2f22480f5445e406cfaf6f",
+        "TW-001.c06": "b1bb47236b15e2e1dcc2baf5654835c4994d80ae1fe8298f6ccb22fa635df5e7"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-002": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "why-separate-execution-from-ui",
+      "locales": {
+        "en": "717af9a3c7f945b0ce03ba1b7ee153b80d5e8756835af99948fd5d8ab8a701ce",
+        "zh": "89edcd3e9f708920f34fd6e877a9a0fb031a3b73dba5e97a9e8b41e9a068378a"
+      },
+      "files": {},
+      "claims": {
+        "G21-STU-01": "82dfe63df7127b3bf9cc36393b5bfae48223290dac7dd249401d00ff9b40c5b2",
+        "TW-002.c02": "c1d9b699a41dfb03417dd570a59ad8fb3240864733e106ccba5758f1ec319aa0",
+        "TW-002.c03": "8b4acab390f770f360d74e80a34430b2704cea7b26dd2a6fb8dce8b9feb62be8",
+        "TW-002.c04": "1a2a882729fac6a216419651a013168cdd8c5e605340a1ceb48d78df46fdaa1a",
+        "TW-002.c05": "34ef6b5c9663540c64847c2989b1a8ac0c1fb1cdc30c9b1a7aea36424bacd016"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-003": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "designing-contracts-across-robot-devices",
+      "locales": {
+        "en": "c3eb90f25d2a955357abc2926d63022e916a7818fc76fe734ccf42da9cc57228",
+        "zh": "ad8962d0f746c0b79d2538d4e276e25e7e86b7bf0290133ea78e5a77b8f658e3"
+      },
+      "files": {},
+      "claims": {
+        "TW-003.c01": "a839d11e97f4501af38cecbcf5e2d60528eece44d7233ca38ea6736d34c4e1c2",
+        "TW-003.c02": "c4a719afebddfd235d01984f2304f7ee4f9fc604681eccc70efcccaf89dd1058",
+        "TW-003.c03": "084c43f3a1f6f9c239c664be499e35e29019dd7c8a678457b630527b42cdf055",
+        "G21-INTF-01": "d165b0304050de21268ee7882dab56646444fe7ee5f8ba396d7c5b4a32dbf7ff",
+        "TW-003.c05": "0da2b53d7b5196cdf6e30674688bdf29753707d270483e762e4c3221389f29b8"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-004": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "studio-workspaces-sessions-and-diagnostics",
+      "locales": {
+        "en": "393128a1f88d26514f10da6fc6d11b8782f9585d266091ee7faa242f0b8d1b45",
+        "zh": "4fcc28d85623f2c41872964ad2f972a8933da379bfdf2dc4945086d34a18e530"
+      },
+      "files": {},
+      "claims": {
+        "G21-STU-02": "4316d8fd87bb41c69c28653fedd95f89e09b712137c25fc9987bcabd4631337c",
+        "TW-004.c02": "38a170829b6cd66a4bab9110ef083f0aeca0144149be9bea1809b23b08b73b26",
+        "G21-STU-03": "10be9eea450b958c72ce72b75979ece4bae229bc90b9031aca67139b3593d9bf",
+        "G21-STU-04": "fea41621e65be9f7cad1d2c360d1a110fad0e5431696464a218062d0ef1bd5e8",
+        "G21-STU-05": "39b6705b2e1abc2a977bdee5f6aa8d93332be53c39168328f31193c31c33cbf1",
+        "TW-004.c06": "540ab89c5baada6152e21507f675c248fb353c8fae4a40269d2abe208c0fbd43",
+        "G21-STU-06": "120f3c35f4e2f30a5a03ecec119bbfab9a5c0e68389f9f4e6fe47042508a825a",
+        "G21-STU-07": "8b9bb6e60b9c144548dd9af40dad0e6d36143d8ee67a1014f7ee06a15884b173",
+        "G211-MEDIA-STUDIO-OVERVIEW": "6167d5e10125d800c6d4b7d2e6148707e9addd9c3e99db7fab628afa792fc24f"
+      },
+      "media": {
+        "studio-overview": "2fbfd3162714a80907d9c39d40dbfe71b09568a6814f1023819324a262c41133"
+      },
+      "datasets": {}
+    },
+    "tw-005": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "completed-versus-tray-seating",
+      "locales": {
+        "en": "8452877602a9c01cd3019e72b70fb83e2c57228736877809bf19fc5ed8c969a4",
+        "zh": "439b724d548b826229429461eb33ed8b24a0a9f7e3f3eb50ce5dfae557c682ed"
+      },
+      "files": {},
+      "claims": {
+        "PX-01": "9d28655b52873eeb478eb7a7970d439aeb3501eed8542003efe46f68bc05340f",
+        "PX-02": "3de4be3840a8bf9c2dec31a8776a48c7a8a0ac2c87924c27932039955b899d8c",
+        "TW-005.c03": "81ea4fd55dfcf43f03bd3c7003b6676f1c5254bc1f13e4c7cf721bc02276a91d",
+        "PX-04": "0e6fca142d51146fd23e6380dee5d05069392012e2b3b6ad628b248bae4b75bf",
+        "G211-MEDIA-AFTER_PLACE": "4de8d831c6bcee05f010aac3cf5189ed39aca85195cb335d9882899994dc3fa0"
+      },
+      "media": {
+        "after_place": "6e31be9bb458b2c23d8ebbc85c475b4fbaf8cdac7d354767aae55337e43b1bee"
+      },
+      "datasets": {}
+    },
+    "tw-006": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "inverse-transform-piper-x",
+      "locales": {
+        "en": "2d1e760e885d90db82a8a8decb302bc8c1a08b47ec2aac96abb011ad3a190bfc",
+        "zh": "0772bd3ea460f7e32febf83792dd4e6076dc520fe64cd38b041622a59bf7d74e"
+      },
+      "files": {},
+      "claims": {
+        "PX-05": "c3ac3d9ec605abb64c89c448b94713ea6158ddb35034c3e0b51b2160ed430afc",
+        "TW-006.c02": "f348e4e5afa978cdbe1bea9a995271f938378fee30b33720cc6ba62b21867cd5",
+        "PX-03": "b76a021356107a570012c781213472b3e662654fe3fe5594aa2d06847369c9cf"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-007": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "fixed-grasp-to-visual-feedback",
+      "locales": {
+        "en": "59bf341e8ee7b326b1cac3321d44198e85c34919406e0c65d003998f6cceb3ec",
+        "zh": "4c6e6c4c338f97c63d991d4ba6b001706c05cd1ddd68efeccb5978938a8b350f"
+      },
+      "files": {},
+      "claims": {
+        "PX-06": "8c892443a80efabd97c2b93bf51d83d8cb4d3bb85c66143af57494b783ea6dbb",
+        "TW-007.c02": "1a2427f7ce8da38f3cd6d82693ebd92e4c9786e5ae93b95622db43daf1ad7f27",
+        "TW-007.c03": "60f1d938e4f3763b187b6496e0c69e2a99bd7e513f97bf2a9c0d3cd589304147"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-008": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "grasp-success-versus-insertion",
+      "locales": {
+        "en": "f7131f6d53dca6da3db358202cdb3c78158e3cb071b4b5d91d0d5207c21acd7f",
+        "zh": "1a4e10dbe279140273bf62e126533f66975b1b40a611505cf0e1f35dc0e6dfd0"
+      },
+      "files": {},
+      "claims": {
+        "G21-CONTACT-01": "9705c00ef54b1e1719b2f555eb9f9d97d2b4db2bfe16a4cd3a5ac9c275515a4a",
+        "TW-008.c02": "fe47141c51dfc96d7fa25bbdf45a69f952a63d7e851b669ebfa7dbeba6fc22f0",
+        "TW-008.c03": "6a94adca4a90276922a343d42a00274dac0240155825fd44b8da662e5d24a628"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-009": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "finger-pads-and-dynamic-object-drift",
+      "locales": {
+        "en": "8a0d6724488489919fad4f107bfaa7bca202ff1ceca896b64bc1754cbeb99be4",
+        "zh": "fe30b1ce28138d04b80ba484a8d1c41366da1fd1dc2cff2d5e861fd6ea8ea4ee"
+      },
+      "files": {
+        "figures/h2-transport.png": "9d3492676fa026be2332c9f96fe4f3b3e6cc8910b214db213036abeac184dc3e"
+      },
+      "claims": {
+        "TW-009.c01": "42f447f3089875cd90f815e2351f9dae03f198b57b2f938d3213a8c2cbe91aaa",
+        "TW-009.c02": "6f9aceea05fa289b8c60bcd410e0c82d3e639658e0da7de4662486ebe5dc4ba6",
+        "TW-009.c03": "ee45177d3d5c8fb8c48ef350232757fe20abd9396a3df84606d6d067dac7379f",
+        "TW-009.c04": "238b6b974f3ddcf735558d7a2ad5d60fcca62893f34fa81e39d959f7face656f"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-010": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "object-centric-relative-pose-control",
+      "locales": {
+        "en": "4d2a8b6dd18bef93aeee4a6fa695be9eb9cfb3087d4541af07685b8b74865e39",
+        "zh": "4a306560f0e57d3769bfce28e40a47d02100135add7af6e588a8c90e718cbfda"
+      },
+      "files": {},
+      "claims": {
+        "TW-010.c01": "6e9ca618912dbaee105dd235dac3aac1f3a4aaf2cc37ae1031e3fd8c7790a2e5",
+        "TW-010.c02": "8b5491508a142b56aea5595dbf6553384a54e6837fdfb9fbe4b17c5e945aaee5",
+        "G21-OCM-01": "960a46fce1e27da953964cc565a9f4040b9441f402e98e6a64b76a979530e236"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-011": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "auditable-robot-teleoperation-collection",
+      "locales": {
+        "en": "ad16e0b9344859fa0bcb53afb77b1e96fb0761835cd85df9bd43e45c3fdca1ff",
+        "zh": "7cf8e630c88b81eb9bed016f5fbfb8e4f4e62f072df0cd4fee159e3b03998bed"
+      },
+      "files": {},
+      "claims": {
+        "TW-011.c01": "2ce39bfa11e84045c930b3ba0cd179a299ed993fdc1688aad0b77093e33d58d5",
+        "TW-011.c02": "136384d8b3e13e84e16e8d1192160b1a0acab84d0d2e1e79c2e1c667bcda1ab5",
+        "PX-08": "c5b62117b132b8c865cee86950d1b7ad63a2be4be18165970edcb16e604a38a2",
+        "TW-011.c04": "4afdde7d6ab8e0f166801c336a9886bb4c0855db0789f29822fd7cc27ce71d5d"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-012": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "retail-manipulation-conversion-audit",
+      "locales": {
+        "en": "2af123dee9e7d52e6c223ac57e22250a88137f9196f676dc156b5eec75b44568",
+        "zh": "6ce35bed3635008ace91057bf573de880a0095fb4984e308acd3c6b6bcace722"
+      },
+      "files": {},
+      "claims": {
+        "G211-DATA-RETAIL": "96b31e89ecf03a06a8433169947480eafdead14a1b974d02fd6dd91103267e6b",
+        "TW-012.c02": "d94330b3e5f3d067442366d6a4267e161850d6ca331450e1be5eb038589e2c13",
+        "TW-012.c03": "642889a6192ab6024ffdbfee18b073b7b7cbc52932cf5e582543d1f805ce0910",
+        "G211-MEDIA-RETAIL-0811-EP001-FRONT": "944e495ed34bac927f99247a80bf63eb6e2257e0a23db58a8534a114b21ad626"
+      },
+      "media": {
+        "retail-0811-ep001-front": "38dcebbc89f69dc831155ada1e399d31ac0dab6df119f29b40dc50ba4b972494"
+      },
+      "datasets": {}
+    },
+    "tw-013": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "piper-frame-lineage-what-was-lost",
+      "locales": {
+        "en": "768d85adda8f56226339653197395fd8daac24ba04b589981efeeb7199c629e9",
+        "zh": "ec338a569c6e7c4497a23693262716d44e9bd0f935ddc0a05d1053d41fdffccd"
+      },
+      "files": {
+        "figures/lineage-en.svg": "e1d6f73301ae19a60fef751ffe15f0eb4ac258f62aa6841d5d2fe3033e846dc9",
+        "figures/lineage-zh.svg": "eb643314c749fdad4daca4d20c3a02d604587a83cfbef97cb84b8a17af619427"
+      },
+      "claims": {
+        "G21-DATA-01": "ec04c255ca77eb19fa9a6b608e796aee736ba5dca7351c049869e980080626b3",
+        "G21-DATA-02": "2e82975b3e6fead09605e5409c9d0518421aa2a0eeff9887004836a7395394b5",
+        "G21-DATA-03": "16fdd86cb5ed6774a5ee29698a52cd3c4b7be087a3073b632961cd6c95c9e2e7",
+        "TW-013.c04": "0dbf04fd2825e825448fa7fd0ac196b21f0a73d71a2eb9efc39d62418aa0636a",
+        "TW-013.c05": "68b586a72737c90b3f4fd63b481ed0bb68ea82c2b6f844b24f721d28930a83dd",
+        "TW-013.c06": "060df16c3fbccfd30b0d6f806a6c57d37f771779d72aa3181d3ff0c2c9eb498a"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-014": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "historical-robot-log-unit-sign-zero-audit",
+      "locales": {
+        "en": "2fe1f095fa29fe3df2865d1181191b8f1d2c3e77d7ab28a72e03e4060f4a5bee",
+        "zh": "42cfc80031f4428fd6b7742cc9be845e1c67c3f012225d98ad27ede7928268b5"
+      },
+      "files": {},
+      "claims": {
+        "TW-014.c01": "2b0cfdb401fb70529641706a8a9d6b41a980a06f36337f90866aa615d95da797",
+        "G21-KIC-01": "7cc1531eb8d0d9fef78234cfc9727106603f06f2714dd1220364103d291488b9",
+        "TW-014.c03": "705c601a6777620367f4add7e1f0997b48ce10feaa52904759696cf514823322",
+        "G21-DATA-05": "6c6862d494d6b047cc912180309a035e0bbfea4d7f9aacd3d0b77c00a65e77dd"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-015": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "kinematic-consistency-urdf-gazebo-mujoco",
+      "locales": {
+        "en": "87aebebbc4bbb6e4db9be4b04c1f2fdbbeb514d3c23eb9ba8b3eee09d258e89b",
+        "zh": "5c221243db22bb94db26916ebbfd8cf6a2c5f513c783f27383f7f5fb0f108cbc"
+      },
+      "files": {},
+      "claims": {
+        "TW-015.c01": "ad904a98ec1a8d91c140015411890909cd68ca910d7874fa5243c7e65f087f2d",
+        "TW-015.c02": "e6bd8ce43725550c0a0ef98d2c05a1acb90cf8d1bc52a8b66f2e9b45a86df284",
+        "TW-015.c03": "2f23145898c0dd83bd0dafda2ef8d64deeb4ec7fe2e42b399b862b54534e494f"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-016": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "audit-historical-smolvla-offline-training",
+      "locales": {
+        "en": "41eb34d208ed673d12847915b6f102f12aa51aa4fae3476c9cb464e633795ae7",
+        "zh": "1ad63dd53ee0c51c99c8e39a154a66f498a34009fd577c7269d639f14cb45a09"
+      },
+      "files": {},
+      "claims": {
+        "G21-LEARN-01": "2d3fe4a5738627f43e6baf3c8daa47df49e37f1f433081628615a1ca6000efa9",
+        "TW-016.c02": "67ca8b9b8102c2bf5f076a79d47f80ecf639b1538e515860a749039cc8f7fcaa",
+        "TW-016.c03": "69a64fdcc5c7b5ce99cc41877845d1efb49d3660328ec2fded8826e0fda6715f",
+        "G21-LEARN-02": "f4476bbdd9901fee9413240f2139e7690d552cbba741e2bd2b2707b4745bf84c"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-017": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "evaluating-pure-vla-visual-servoing-and-hybrid-vla",
+      "locales": {
+        "en": "52b5e5c121f6d478a35b424af927bf27fa9976a6df201503f7cf0f9bb1b4a1f9",
+        "zh": "36ebe9c863354e8c325dd1e6af00789f9cb7724608bc86620c4ff4adcb242db9"
+      },
+      "files": {},
+      "claims": {
+        "TW-017.c01": "05abb6ce31452a9416682f3483264d0cf45549fb8637879035255de04d74c78c",
+        "G21-RESEARCH-02": "607d94023b4d9a09b4d0aba69d747fff147f1fefa0e1c51e87cf4f44e45231a3",
+        "G21-RESEARCH-03": "b4b589616fd8774d7086ae216c81b8dae0c8b908739f296b9c6088341efed459",
+        "TW-017.c04": "04b7c8868fcd0d595b5663c140581255dcc92807abfc828a02900f490147dfae"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-018": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "mixed-unit-robot-policy-error",
+      "locales": {
+        "en": "d238a7a7cf5b04fea37b9e789a258c564e8a5731f36b48b8ef666684a8d00a48",
+        "zh": "18253b1276e5e6ddb1081d9d00606e7f61eee6a2e70fc8f514dab843cbc9c4fe"
+      },
+      "files": {},
+      "claims": {
+        "TW-018.c01": "c1da931475f98f3b0b84f8cf00ef2dd26fde7b7eb8d82fb99f3f03dfe8383fb3",
+        "G21-LEARN-02": "f4476bbdd9901fee9413240f2139e7690d552cbba741e2bd2b2707b4745bf84c",
+        "TW-018.c03": "6a06c645dba11d046c58e69f3d44c01031fe0251924f1d24335bd812fe238ce9"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-019": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "reproducible-offline-robot-replay-evaluation",
+      "locales": {
+        "en": "6f47852924b387536f655968411ca48b04cc6820b518be2287cdce7bb11f2ac9",
+        "zh": "210be2ea931530de253ee30f7f665441e72b4c7817f2ff18730eff25922ad1ad"
+      },
+      "files": {},
+      "claims": {
+        "G21-REPLAY-PRESERVE": "fae70868d3c5b833c375a9094885c01951ca52caf980fa8dcdc1e41d8a093be4",
+        "TW-019.c02": "801fdaa7a80c00163f15ca1fac62d57d70dabc2f0c7abad97322f3a62b9c1fd8",
+        "TW-019.c03": "d846010a420d80fea5e9cb161c7b15e45c81d43cac5d03675bb87a29fda8e17e"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-020": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "evidence-attribution-and-governance",
+      "locales": {
+        "en": "a278987862067a90eb29aef96d0cc36966b963e33b1b93278781219cddea0926",
+        "zh": "c94abba5c2064a2a9e2a1cc35e5a605ec62e812abb56485eace09836111e0527"
+      },
+      "files": {},
+      "claims": {
+        "TW-020.c01": "ee21492c9db804cc5202d1fc26398677f269d9c6a336189568b21d1a9266a0ee",
+        "TW-020.c02": "1deb9c2b214c00bc4868a1bf1eb14f99d6a83973061ba640cb6f8535e8f854bd",
+        "TW-020.c03": "d2db201ee7276d8a7cac518a765d5c215b5b53c1f05e00d8ba28b266c8235858",
+        "TW-020.c04": "816b0d471534504db6fbfaa5fea5fc0030df5221959af6f1a83abbdc1baa4be0",
+        "TW-020.c05": "77c459f6fb36be4e9822322229f6d866bfa90343d210691c23c016ae0f256e10"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-021": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "armpi-error-budget-and-repeatability",
+      "locales": {
+        "en": "c63eae1bb0cc1bcc2a7b4aa75594c2053efcfb45c2a537e43aebe5e551420564",
+        "zh": "e7eb86a72cec84e60f8674545267811fe36c4a9aae721cdd0ef5c97effd9ffb3"
+      },
+      "files": {
+        "figures/outcome-en.svg": "3194bd0426c42deb7ec841ac3c51ae28b015a99cfb31d618b7dafd064b55ead6",
+        "figures/outcome-zh.svg": "f7de743cf4a1b8acfc85078db14919b58e7e158c3eef7e360fcbce90c77ba2f0"
+      },
+      "claims": {
+        "TW-021.c01": "a799d6566979f18e73ae68da1ae6e6175d9c3766c098a2505859b6c71a8dc849",
+        "TW-021.c02": "ecddecd2b88a44eb35957792ebfafa494d94556f29fd84c31ef1f8c0bad83310",
+        "TW-021.c03": "64ec7877c69e92c9a7e44c3414ee7c6e29f139e3d03e8b8394c6437cf66fde15"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-022": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "world-x-feedback-tray-seating",
+      "locales": {
+        "en": "9f4e62115683a6c59f999959cd52a11f88a796a77c8551809f22eac52cc02f13",
+        "zh": "e8c07dd4b2be8bb2a4a297eb9b7991d6a49782a56223298f12872c79406412a0"
+      },
+      "files": {},
+      "claims": {
+        "G21-GSH-01": "d0b216d55c98909a493972518ea07e7d0359aba7d6dc78df160df4ff5b52ae06",
+        "TW-022.c02": "4d2fa3cac14cb3a873220b7d5640bf5f1386b024dbc9e4c148c2f89cf9c33440",
+        "TW-022.c03": "8c1e896e7697466646706027426f781077e8de79c7af080456ccc025ef7b504b"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-023": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "camera-time-qualification-for-robot-fusion",
+      "locales": {
+        "en": "32242afab2c9354dd882e39b05caef6dd4df896dd055d43a021fd71f25a92f87",
+        "zh": "ec3785b91a130590fa3d2e9bccaa5f7d4a7f3f316b834577c78e003658626ac4"
+      },
+      "files": {},
+      "claims": {
+        "TW-023.c01": "bd29c0c69015c46da90c77d1723400ca5431547c5302f38fc9f7db5d55ad91c5",
+        "TW-023.c02": "2ce65a70c9d767c2bbdbcd62bb2a465efeb1a586d078f678a2aa9fb4190f03e5",
+        "TW-023.c03": "635c2dcadf3812ca5d123415d2f321e43353ca932560b08006398a06846cf494"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-024": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "clearance-and-observation-reserve",
+      "locales": {
+        "en": "7fd51aa5e10a198fda3b4f7d7801e139cb1fb665b7f018cdb5e76b925ef605d7",
+        "zh": "81a2d79397b1471288b4b688fbd3604ba94a440c4febdfa6e98ee080e20ea45d"
+      },
+      "files": {
+        "figures/clearance.png": "4dffc1f28969d64361a63900b68e17147f9be275da6dc50c10e1b1bb49b59cad"
+      },
+      "claims": {
+        "G21-OCM-01": "960a46fce1e27da953964cc565a9f4040b9441f402e98e6a64b76a979530e236",
+        "TW-024.c02": "5ac63ebd6b9a7c788db6bfbe1f513fd68a949ecdb920405d8737b0ac07e78533",
+        "TW-024.c03": "b1cd26533f7670b6f855d715f248f0dbf8c79affd395e86957480c04e13797e6",
+        "TW-024.c04": "0ecd1542e3ba983340ca6383d408236619b2bfbaa7485b93896616cb70bb5b4a"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-025": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "keeping-robot-identity-stable",
+      "locales": {
+        "en": "72dd9a807bb0e99f01f46ed4fe78ffc8aad188fe4a6a7441bc9d9da05960df1e",
+        "zh": "2a5a6c6f7aa26b93c1f3f16c0b7334641f48f1260eef40ba8a48d1cf88d861c3"
+      },
+      "files": {},
+      "claims": {
+        "TW-025.c01": "e472ef686fc00c50bb5bf33e3aaa98d032cb9abab52c8698a3bd7c49c08e2ecc",
+        "TW-025.c02": "f010ec6a997b0890dea97aee9718e50df0298d30a3d49667910f7911bade116b",
+        "TW-025.c03": "c6bfaf71f7cfc22d99766904e3a2755d15ce08fed35937a725db4483c60c1719",
+        "TW-025.c04": "58c3ae6dae6bb78ceb70e80856721d16fcc4c8e0ada35f94bd7ef258ad2a40a2"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-026": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "scenario-skill-and-task-orchestration",
+      "locales": {
+        "en": "dbf40936c4e7d64e247db4f54f6241c21d934fe9c77f08d43310b257fc433f18",
+        "zh": "6e5da4047d067dedc13b86d4b32deef24dd9f8fb2d3b9e861fb98096b8a9462b"
+      },
+      "files": {},
+      "claims": {
+        "TW-026.c01": "ed122c2212abcf685c64ec2736abce78d5ece7cfcf50acff7644cfe934bcbc1c",
+        "TW-026.c02": "47af9819388da0d077e4d4ea510e3c50543a30f0832585d61621c4078198f531",
+        "G21-INTF-01": "d165b0304050de21268ee7882dab56646444fe7ee5f8ba396d7c5b4a32dbf7ff",
+        "TW-026.c04": "126ac5179ab594355ee18e8d4d0ff2dd38405499f7f7596de22ae7ef3ab4b36e",
+        "TW-026.c05": "88abf9f2c842493cc6976897f25e1e775b0618592cc99e121aad09e5102f9f9b"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-027": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "recorded-replay-versus-policy-evaluation",
+      "locales": {
+        "en": "e216372e6786406a118b9c6885a4556f578f7f71841f35172c74c72d85d51bc5",
+        "zh": "c826b5eb7d293af0180f40eb280daa0c604cd6485fdd2c218aabf708aece2b51"
+      },
+      "files": {},
+      "claims": {
+        "G211-MEDIA-REPLAY-COVERAGE": "9cc394f173603ec659656dd20ef030b0e03fe6e91589738b3a61924454fd4932",
+        "G211-MEDIA-JOINT-RMS": "240bdfeeb9f9ede2caa888ade11ed0b9ecec60ba02fa7d1b12c6661b4c8ba27f",
+        "G211-MEDIA-SUCCESS-FAILURE-TRAJECTORIES": "781ce709c74696c53ebc9836492b6b5b8cac2eae11681dbc9d269f6224625420",
+        "TW-027.c04": "4bffa1b74094c22c19df8dbd962b288658e6f923d27770ca5fd7e7d25f7adde6"
+      },
+      "media": {
+        "replay-coverage": "cdfe9c1f331a3f7a3d77dc2fc75343ab19ae85938bb427e32d89734d93cc6495",
+        "success-failure-trajectories": "c9278316fc84e7274eb1a9c71b1644538db54407dd7c0fce0a766631b62ef196"
+      },
+      "datasets": {}
+    },
+    "tw-029": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "stationary-base-navigation-evidence",
+      "locales": {
+        "en": "69944dbab20308422b5c4df209905ccf9f9ba500a776855b269244faa61e593c",
+        "zh": "0b3e6eabf5b8856580dbfbb72582a85c2d5f3598996e078e5cddb126e9ca203a"
+      },
+      "files": {},
+      "claims": {
+        "TW-029.c01": "0cad1ad3c318056cd7063c4d5053f9c862c943dd76df66d7651c5360b06e613b",
+        "TW-029.c02": "8c9a2069c7d1424b1133ee2c920661990ebb6a54161038d1a0285b67786e254a",
+        "TW-029.c03": "e2301dcc6544eb0157d6e0479b07e0c766f7b3831daa91a4103ff13a279366bf",
+        "TW-029.c04": "8b669bb8fbc37bd4c1680e53ad2e7d69cb8713efef0c02ffd987939185332fc2"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-030": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "smolvla-tensorrt-precision-denoising-trade-offs",
+      "locales": {
+        "en": "f7733f3910acb56ba275d5fcfc197c358b6c3bf177e01676e0210a2eb5c93158",
+        "zh": "feb092a6a21a35d17316968c13a519362bd4927319188fdd848633373a27bfae"
+      },
+      "files": {},
+      "claims": {
+        "TW-030.c01": "693c9590bca9b4e341f6705c691d57c0287d26bf134b5a41c2b2bff8c77793a8",
+        "TW-030.c02": "2c0ecc9b6faf7ecf98b99863927b608d2fa2776b7d49736ee1621014a175490e",
+        "TW-030.c03": "635dc185283c517ecb9d376b0a88408925a48e4ab0d92617ab000185d9240858",
+        "TW-030.c04": "3b9bca0d4fa9fe379f35096aa792ec68c1e77ff6a9207ce30b0e64575a7ee11b"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-031": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "cross-session-action-learning-constant-velocity",
+      "locales": {
+        "en": "17929d36d1bbe64c1da2806d146dc10bf1453a455089c42ab5ff6bc00a768287",
+        "zh": "c44d475d81ba5f729a69b01f86a71dc671f806c2e1c74b8a2f0a5b2753f854e5"
+      },
+      "files": {},
+      "claims": {
+        "TW-031.c01": "58a4f16592e97d6d83e0ee64c4a1156ee749d00fcbf7b42ff66f110418a3cd9c",
+        "TW-031.c02": "004cf75ab44cb776a8c03324699f0ee49beeb741168307e9dcfe9af68806c9fe",
+        "TW-031.c03": "055eb91037d883911f80f81471b8961e3cce3f54ea7cdf881d0d916c2248a8fa"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-032": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "what-cross-device-mock-transfer-verifies",
+      "locales": {
+        "en": "6eebd27505130e7bb93c06b43de71219a30c198ab57651c065f3436b11684b35",
+        "zh": "f8907748724d260bb95b04048bbc6543f1e3931947d020aad054f4f6e991701f"
+      },
+      "files": {},
+      "claims": {
+        "TW-032.c01": "286ab5442c39c7ff0275ed42bef8bea543234eac0f328ed8ef1ebb65e794ecbc",
+        "TW-032.c02": "be16afce6746ee34a5ae9149c83e7704ad2b42f39069b40f0fc6fdf19e7b0654",
+        "TW-032.c03": "1e2d6e3edf4600d3f2fddc2379622ff0e3aa6ee4f6752a01b8fe7544caacc482",
+        "TW-032.c04": "85e3c518e83261a33c615adaa886556ab86ff714f557ca046b4e337d9b1f22a2"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-033": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "defining-blind-tray-seating-evaluation",
+      "locales": {
+        "en": "2118c3fbfb12ece1f2cf9781ba18ef05a7cef91f826db8acb9e3e845ed53c1a3",
+        "zh": "5f7d86829f4ef479cd1bbee292858a4e08e3c8492e374f8012317076b87c8739"
+      },
+      "files": {},
+      "claims": {
+        "G21-RESEARCH-03": "b4b589616fd8774d7086ae216c81b8dae0c8b908739f296b9c6088341efed459",
+        "TW-033.c02": "8176ad8ca1850f0b99bdf4ab990877c7c7b1a2b34ff72489e7423c929959688d",
+        "TW-033.c03": "fa17ff6fae9e7218752a1313fb5fad3ffe2d751236ba7bb1e629f5edd505c0cc"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-035": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "fourteen-poses-armpi-hand-eye-calibration",
+      "locales": {
+        "en": "78f4d0bb371354c4956e7d4ee515462f684f83d5e9052e57e0fc2441e9cbcee6",
+        "zh": "9d142214691d5b78ecb646851d3a0ca48dc8192cdfe91eed8a2920b1f487eb3e"
+      },
+      "files": {},
+      "claims": {
+        "TW-035.c01": "121a80b3c5ce4d114f18ac6a44c07d0e12efcf6629ed8c467128a13e91af6a1b",
+        "TW-035.c02": "eba1a01bfb21b09bc010735f1370291b6d9abd203a9aa2c5c75ab9fc07339499"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-036": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "debugging-empty-simulation-contact-stream",
+      "locales": {
+        "en": "9f10d98e11321e72adc1a970ddb917c07967b5d2aa421ee7f3a7b2c6b4a52628",
+        "zh": "deff9fe4d2cce487a2eb895c2a7992386f76d3005603712d7b3f4209fbff95bf"
+      },
+      "files": {},
+      "claims": {
+        "G21-CONTACT-01": "9705c00ef54b1e1719b2f555eb9f9d97d2b4db2bfe16a4cd3a5ac9c275515a4a",
+        "TW-036.c02": "c08522dea053ffe037810fe56b22087a7fd79b23c4adcc1f42a126911b33b63e",
+        "TW-036.c03": "0253d34aeaa33400466f511bb391e0647f89977b53a57f2889a6654bec762dda"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-038": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "kinematic-identifiability-despite-small-fit-error",
+      "locales": {
+        "en": "4347f05c4aead02dae430d9d6d337c76bd475cf9983af01222a36efb3cc2fc48",
+        "zh": "324a293d3353c0d6d4da46a4fd24cbb6e0253b9dd9f0b16bace974bde67a17e0"
+      },
+      "files": {
+        "figures/outcome-en.svg": "723e67a8cf9d547444b373399845da382ad6cb98e14b6320c3028c7c60adec72",
+        "figures/outcome-zh.svg": "1b346cb9e4a9f52b523b65d7b78d9c1da15522224b158dbc5df30e1d3dbe964f"
+      },
+      "claims": {
+        "TW-038.c01": "42e1dc0fc8a266ab2d829cdd04591cf0aa4223546aa0a7a02e390841f985ea45",
+        "TW-038.c02": "030033834a5990d1982ef667f2b85f5b96472cbe7e4e77af83eb121d1e413f5c",
+        "TW-038.c03": "3108340ead24982860fa8ce0d4e81ebb5504e5db77cbc310152fe6d536dbc5cb",
+        "TW-038.c04": "4b78d4cc00112f6328b2b9a4902b9950386982d3deec52aea6e82ee28b9bf272"
+      },
+      "media": {},
+      "datasets": {}
+    },
+    "tw-042": {
+      "decision": "PUBLIC",
+      "approved_by": "JerichoCheng",
+      "approved_at": "2026-12-09",
+      "reference": "Owner authorization to publish the full TW-G1 article corpus, 9 December 2026 AWST",
+      "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
+      "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
+      "slug": "historical-ros2-translation",
+      "locales": {
+        "en": "361598c5609c8475904d78c5754eaa5e6a68e4c5b092cb11e46fea87e9213e34",
+        "zh": "82178532c6e02d04079b22d354b014998d0f1c507868357dbb559e53928576f9"
+      },
+      "files": {},
+      "claims": {
+        "TW-042.c01": "c0cc69c26d91eba72b5fcf89806ea0b521979ce0003136af18df825d782feae6",
+        "TW-042.c02": "e251fa597b91bcbf3ddc1903cc230ae6ca0abc62120cf766cdafa8cd326370ea",
+        "TW-042.c03": "d70bec577e76fe43a5d82d09ce53d0741bd90f04ac316d1bdec70c639d9d5deb",
+        "TW-042.c04": "fc4b4050aade717a30d042a36ca8d85d9ec950f3f1c5bf90de32ab911ba54799"
+      },
+      "media": {},
+      "datasets": {}
+    }
+  }
 }

@@ -10,6 +10,7 @@
 }
 
 .writing-page .spread-body > section > h2,
+.writing-directory-nav h2,
 .writing-article-footer h2 {
   color: var(--primary);
   font-family: var(--display);
@@ -113,3 +114,39 @@
 
 .technical-article .writing-table .align-center { text-align: center; }
 .technical-article .writing-table .align-right { text-align: right; }
+
+
+.writing-directory-nav {
+  margin-block: 22px;
+}
+
+.writing-directory-nav > section + section {
+  margin-block-start: 28px;
+}
+
+.writing-directory-nav h2 {
+  font-size: clamp(1.32rem, 2vw, 1.75rem);
+}
+
+.writing-directory-nav .writing-topics > div {
+  padding-block: 8px;
+}
+
+.writing-directory-nav .writing-topics dd {
+  font-size: .9rem;
+}
+
+.writing-directory-nav .writing-links {
+  list-style: none;
+  padding-inline-start: 0;
+}
+
+.writing-directory-nav + .writing-tools .writing-topics-link {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .writing-directory-nav .writing-topics dd {
+    display: none;
+  }
+}

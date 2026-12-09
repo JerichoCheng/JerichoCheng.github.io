@@ -1,5 +1,5 @@
 <nav class="writing-tools" aria-label="{{ i18n "g2_writing_tools" }}">
-  {{ with site.GetPage "/topics" }}<a href="{{ .RelPermalink }}">{{ i18n "tw_topics" }}</a>{{ end }}
+  {{ with site.GetPage "/topics" }}<a class="writing-topics-link" href="{{ .RelPermalink }}">{{ i18n "tw_topics" }}</a>{{ end }}
   {{ with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}">{{ i18n "tw_tags" }}</a>{{ end }}
   {{ with site.GetPage "/archives" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
   {{ with site.GetPage "/search" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}

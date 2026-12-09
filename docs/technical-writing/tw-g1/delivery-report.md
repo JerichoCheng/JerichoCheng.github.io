@@ -1,5 +1,11 @@
 # TW-G1 delivery
 
+## Subsequent publication batch · 9 December 2026
+
+The owner authorized all 36 reviewed article pairs for this release. The source approval manifest binds each exact bilingual version to its reviewed claims and companions. The Writing index places the topic and series navigation beneath its title. This batch also adds verified education and public systems-programming context to the CV.
+
+## Initial architecture handoff
+
 The published G2.1.1 site remains based on `64dec597230346d68dcdb8943b8feb706d72d48e`, merged through PR #9. The technical writing change lives on `codex/technical-writing-g1`. The delivery is a draft PR with Writing architecture, public-safe documentation and tests. The PR checks show the workflow and tested commit. Merge and Pages deployment require separate owner authorization.
 
 | Editorial status | Concepts |
