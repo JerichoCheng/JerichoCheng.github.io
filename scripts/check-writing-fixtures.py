@@ -51,7 +51,7 @@ def run(directory):
     baseline_claims = {claim['claim_id']: claim for claim in register['claims']}
 
     def pair(number, *, locale_override=None, english=None, fragment='', series_order=None):
-        slug = ['writing-gate-example', 'writing-gate-another'][number - 1]
+        slug = {1: 'writing-gate-example', 2: 'writing-gate-another'}.get(number, f'writing-gate-{number}')
         key = f'tw-{970 + number}'
         bundle = posts / slug
         bundle.mkdir(exist_ok=True)
@@ -100,6 +100,15 @@ def run(directory):
         page = (public / relative).read_text(encoding='utf-8')
         assert 'writing-gate-example' in page, relative
     print('Positive writing fixtures: bilingual articles, topic, series, RSS, search, archive and sitemap')
+    save_articles(*(pair(number) for number in range(1, 13)))
+    invoke(source_check)
+    invoke(build)
+    assert 'rel="prev"' in (public / 'en/posts/page/2/index.html').read_text()
+    assert 'rel="next"' in (public / 'en/posts/index.html').read_text()
+    print('Positive writing pagination fixture: twelve approved pairs')
+    for number in range(3, 13):
+        shutil.rmtree(posts / f'writing-gate-{number}')
+    save_articles(pair(1), pair(2))
     positive = gate.load(approvals)
     for label, mutate, diagnostic in (
         ('no-owner', lambda e: e.pop('approved_by'), 'approval identity'),
@@ -126,6 +135,19 @@ def run(directory):
         invoke(source_check, 'unapproved claim')
         print(f'Writing source negative passed: absent claim {field}')
     write_json(claims_path, register)
+    for field, value in (('permission_status', 'OWNER_APPROVAL_PENDING'), ('rights', 'Changed terms')):
+        changed_media = copy.deepcopy(media)
+        changed_media[registered_media][field] = value
+        write_json(media_path, changed_media)
+        invoke(source_check, 'unapproved media' if field == 'permission_status' else 'record digest mismatch')
+        print(f'Writing source negative passed: media {field}')
+    write_json(media_path, media)
+    media_track = source / 'static' / media[registered_media]['tracks']['en'].lstrip('/')
+    track_contents = media_track.read_bytes()
+    media_track.write_bytes(track_contents + b'\nChanged after approval.')
+    invoke(['python3', str(ROOT / 'scripts/check-media.py'), str(source)], 'companion')
+    media_track.write_bytes(track_contents)
+    print('Writing media negative passed: existing companion gate rejects changed captions')
     bad_source = posts / 'writing-gate-example/index.en.md'
     good = bad_source.read_bytes()
     bad_source.write_bytes(good + b'\nChanged after approval.')
