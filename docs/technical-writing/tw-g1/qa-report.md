@@ -39,3 +39,45 @@ Measured 09:59–10:02 AWST with Lighthouse 13.7.0 and Chrome 159.0.8154.6. Fres
 | `/evidence/recorded-replay/` | 100 / 100 / 100 / 100 | 1,651 ms | 1,651–1,651 ms | 0 | 356,331 |
 
 Individual browser and performance reports and screenshot evidence are retained in local storage. The live HTTP probes and Pages observations are independent of the local performance results.
+
+## Phase 10 · Final local builds
+
+Hugo Extended 0.166.0, Playwright 1.62.1 and axe-core 4.14.1. The layout, content and browser checks used the UTF-8 sources and versioned assets on the isolated branch. The production build preserves the inherited vendored RSS deprecation notice.
+
+| Check | Command or scope | Result |
+| --- | --- | --- |
+| Production build | `hugo --minify --printPathWarnings` and `python3 scripts/check-site.py <production>` | Exit 0. 76 HTML documents, 2,548 internal references, 156 files and zero output errors. |
+| Private build | Isolated development source with `--buildDrafts`, loopback base URL and the same site checker | Exit 0. 182 HTML documents, 7,191 internal references, 292 files and zero output errors. All 72 candidate pages were checked for canonical/alternate metadata, anchors, figure descriptions, feed, sitemap and full-text search. Zero candidate routes in production. |
+| Claim and media authority | `python3 scripts/check-writing.py`, `python3 scripts/check-media.py`, `python3 scripts/check-research-data.py` | Exit 0. Three inherited and section source files, zero new public pairs, 21 approved media records, 33 research checks. |
+| Positive and negative fixtures | `scripts/check-fixtures.sh`, `python3 scripts/check-media-fixtures.py`, `python3 -B scripts/check-writing-fixtures.py` | Exit 0. Compatibility and media checks preserved. Writing exercised bilingual approvals, 12-pair pagination, SEO, 33 writing permission and leakage negatives, and changed media claims and companions. |
+| Public browser matrix | Existing `scripts/browser-qa.mjs` on Chromium 159.0.8154.6 | 63 nonredirect routes × six widths × two themes = 756 renders, 126 axe scans, 11 interactions. Zero axe, page or resource errors. |
+| Private browser matrix | Same assertions with local-only screenshots and logs | 159 nonredirect routes × six widths × two themes = 1,908 renders, 318 axe scans, 11 interactions. Zero axe, page or resource errors. |
+| Writing paths | Chromium 159.0.8154.6, Firefox 153.0 and WebKit 26.5 | Eight Chromium and seven cases per additional engine. Tested topic-to-source reading, locale anchor parity, series, pagination, search, figure, MathML, keyboard scrolling, theme, video presence and navigation without JavaScript. Chromium also verified clipboard content. |
+| Media playback | Existing media harness on Chromium | 14 existing approved video cases, two synthetic cases, two authorized derivative cases in the private article preview. Checked native playback/pause/seek, captions, and no pre-interaction MP4 fetch. Five contextual assets matched declared pixels and tested location fields were absent. The reused video had no audio track. |
+| Offline figure regeneration | Matplotlib and SVG producers on copied frozen inputs | Twelve private rendering variants across five article topics reproduced byte-for-byte. No new robot or simulation runs. |
+| Article source links | HTTPS redirect-following GET of distinct final body destinations, separate from line-anchor audit | 144 checked final destinations, all HTTP 200. |
+| Visual QA | Six-width matrix, 48 representative light/dark viewport captures and word-boundary checks | Fixed a desktop heading that split an English word within the narrow directory column. All 96 heading checks passed after adjustment. |
+| Final route guard | Synthetic fixture rerun and file-by-file output comparison | Added rejection of alternate canonical destinations and unexpected routes and sparse series. Both public and private builds matched the last browser-tested bytes. |
+
+The matrix uses 320, 390, 768, 1024, 1440 and 2490 px and the same automated axe rule set as Phase 00. The test run retained the compatibility fixtures and resolved local browser provisioning and test timing issues. WebKit used a test-local copy of the missing Linux libraries. Browser results cover emulated widths and automated accessibility checks. Physical devices and assistive-technology users were outside scope.
+
+Production output adds 102,164 bytes versus the similarly configured Phase 00 webroot. Uncompressed JSON search indexes changed from 74,952 to 76,004 bytes for Chinese and from 75,335 to 76,335 bytes for English. The private 36-pair review site has 214,884-byte and 229,093-byte search indexes. The existing largest asset remains 1,883,313 bytes.
+
+
+## Mobile Lighthouse performance
+
+Lighthouse 13.7.0 and Chrome 159.0.8154.6. Three fresh simulated mobile runs on each of nine loopback routes after the browser matrices completed. An earlier overlapping sample set was excluded and its logs retained. Score columns are performance, accessibility, best practices and raw SEO. Each byte value is the median reported transfer.
+
+| Route | Median scores | LCP median | LCP range | CLS median | Transferred bytes |
+| --- | --- | --- | --- | --- | --- |
+| Home | 100 / 100 / 100 / 100 | 1501 ms | 1426–1502 ms | 0 | 164,908 |
+| Writing | 100 / 100 / 100 / 100 | 751 ms | 751–751 ms | 0 | 56,255 |
+| Topic index | 100 / 100 / 100 / 100 | 751 ms | 751–751 ms | 0 | 57,457 |
+| Historical ROS 2 article | 100 / 100 / 100 / 100 | 1051 ms | 1051–1051 ms | 0 | 98,551 |
+| Existing approved media page | 100 / 100 / 100 / 100 | 1651 ms | 1599–1652 ms | 0 | 358,247 |
+| Private candidate with code | 100 / 100 / 100 / 66 | 751 ms | 751–751 ms | 0 | 63,113 |
+| Private candidate with approved video | 100 / 100 / 100 / 66 | 751 ms | 751–751 ms | 0 | 104,860 |
+| Private candidate with formulas | 100 / 100 / 100 / 66 | 751 ms | 751–751 ms | 0 | 64,554 |
+| Longest private candidate | 100 / 100 / 100 / 66 | 901 ms | 901–901 ms | 0 | 70,890 |
+
+All 27 samples had CLS zero and no third-party requests. The private review build deliberately sets `noindex, nofollow`. Its raw SEO score is 66 and the other weighted SEO checks scored 100 when the crawlability item was excluded. The public pages scored 100 on SEO including crawlability. These measurements use simulated mobile conditions on loopback.
