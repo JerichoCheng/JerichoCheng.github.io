@@ -559,11 +559,16 @@ html[lang="zh-CN"] .hero-identity h1 { letter-spacing: .045em; font-weight: 600;
 .project-method { margin-block-start: 8px; }
 .research-questions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .research-questions h3 { font-family: var(--display); font-size: 1.45rem; font-weight: 500; line-height: 1.3; margin-block-end: 12px; }
-.research-questions a, .home-writing p a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.research-questions a, .home-writing-list a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .research-questions p, .home-current p { color: var(--content); line-height: 1.65; }
 .home-current { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; }
 .home-current h2 { margin-block-end: 16px; }
 .home-writing h2 { margin-block-end: 16px; }
+.home-writing-list { list-style: none; margin-block: 14px 6px; padding: 0; }
+.home-writing-list li { border-block-start: 1px solid var(--border); padding-block: 10px; }
+.home-writing-list h3 { font-size: 1rem; font-weight: 650; line-height: 1.45; margin-block-end: 4px; }
+.home-writing-list a { display: inline-block; min-block-size: 24px; }
+.home-writing-list p { font-size: .95rem; }
 :where(.action-link, .site-links a):hover { text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 767px) {
   .research-questions, .home-current { grid-template-columns: minmax(0, 1fr); }

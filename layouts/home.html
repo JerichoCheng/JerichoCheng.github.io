@@ -36,14 +36,21 @@
     </figure>
     {{ end }}
   </div>
-  <div class="home-writing">
-    <h2>{{ i18n "g2_writing" }}</h2>
+  <section class="home-writing" aria-labelledby="home-writing-title">
+    <h2 id="home-writing-title">{{ i18n "g2_writing" }}</h2>
     <p>{{ $t.writing_text }}</p>
-    {{ $post := hugo.Sites.Default.GetPage "/posts/ros2-arm-overview" }}
-    <p><a href="{{ $post.RelPermalink }}" lang="zh-CN" hreflang="zh">{{ $post.Title }}</a></p>
-    {{ if eq .Language.Lang "en" }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
+    <ul class="home-writing-list" role="list">
+      {{ range hugo.Data.home.writing_selection }}
+        {{ with site.GetPage . }}
+      <li>
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p>{{ .Summary | plainify }}</p>
+      </li>
+        {{ end }}
+      {{ end }}
+    </ul>
     <a class="action-link" href="{{ (site.GetPage "/posts").RelPermalink }}">{{ $t.writing_link }}</a>
-  </div>
+  </section>
 </section>
 <section class="home-section" aria-labelledby="questions-title">
   <div class="section-heading"><h2 id="questions-title">{{ $t.research }}</h2></div>
