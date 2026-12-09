@@ -191,6 +191,13 @@ def run(directory):
         invoke(source_check)
         invoke(build, diagnostic)
         print(f'Writing Hugo negative passed: {label}')
+    folder = source / 'content/series/unpublished-series-fixture'
+    folder.mkdir(parents=True)
+    (folder / '_index.en.md').write_text('---\ntitle: Private series fixture\n---\n\n' + MARKER)
+    save_articles(pair(1), pair(2))
+    invoke(build, 'needs at least two approved writing members')
+    shutil.rmtree(folder)
+    print('Writing Hugo negative passed: private or sparse series metadata')
     # An unregistered draft/future/expired file is rejected before production.
     # An isolated Hugo build also leaves these out of all rendered surfaces.
     pair(1, english={'draft': True})

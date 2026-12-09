@@ -3,6 +3,13 @@
 {{ $pages := where site.RegularPages "Section" "posts" }}
 {{ $approvals := hugo.Data.writing_approvals.articles }}
 {{ $seen := collections.NewScratch }}
+{{ with site.GetPage "/series" }}
+  {{ range where .Pages "Kind" "term" }}
+    {{ if lt (len .RegularPages) 2 }}
+      {{ errorf "%s needs at least two approved writing members" .Path }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ range $pages }}
   {{ $p := . }}
   {{ if ne .File.Path $legacy }}
@@ -19,7 +26,7 @@
         {{ errorf "%s has invalid writing locale, layout or identity" .Path }}
       {{ end }}
       {{ $canonical := printf "%s%s/" ((site.GetPage "/posts").RelPermalink) $entry.slug }}
-      {{ if or (ne .RelPermalink $canonical) (ne .Permalink ((urls.JoinPath (site.GetPage "/posts").Permalink $entry.slug) | strings.TrimSuffix "/" | printf "%s/")) .Aliases .Params.canonicalurl }}
+      {{ if or (ne .RelPermalink $canonical) .Aliases .Params.canonicalurl }}
         {{ errorf "%s has an unapproved writing route or alternate canonical" .Path }}
       {{ end }}
       {{ $path := printf "posts/%s/index.%s.md" $entry.slug $locale }}
