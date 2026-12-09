@@ -1,6 +1,6 @@
 ---
 title: About
-description: Jericho Cheng — robotic manipulation, motion planning and systems engineering.
+description: Jericho Cheng, independent robotics systems developer and creator and architect of JCHENG Robotics.
 layout: dossier
 claim_ids:
 - G21-CV-01
@@ -9,11 +9,21 @@ claim_ids:
 - G21-STU-08
 - G21-ECO-01
 ---
-I’m Jericho Cheng. I work on robotic manipulation, motion planning and systems engineering, and document the decisions and failures encountered along the way.
 
-My public work spans a self-directed ROS 2 simulation, PiPER X transport and task-outcome corrections, and the JCHENG Studio operator console. In JCHENG Robotics I submitted specific changes for coordinate transforms, replay admission and local diagnostic evidence. The [project index]({{< relref "/projects" >}}) connects those contributions to their methods and source records.
+I’m Jericho Cheng, an independent robotics systems developer and the creator and architect of JCHENG Robotics. I designed the ecosystem so that operator tools, planners and evaluation tools can evolve independently while the system runtime retains motion authority.
 
-The [September 2026 retrospective]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}) records my Computer Science undergraduate studies at the University of Western Australia. My current interests connect perception-guided manipulation, data quality and reproducible robot systems; the [research page]({{< relref "/research" >}}) separates observations from upcoming experiments.
+## From a simulation to a robotics ecosystem {#engineering-work}
 
-## CV and contact
-The [HTML CV]({{< relref "/cv" >}}) collects education, selected contributions and writing. Contact me through [GitHub](https://github.com/JerichoCheng).
+I started with a self-directed C++ project that integrated a Panda model, MoveIt 2 and ROS control into a Gazebo pick-and-place sequence. In JCHENG Robotics I went on to design device and interface boundaries, build the Studio operator console, and integrate cell-frame targets with the PiPER X execution path. I also developed evidence workflows that distinguish a returned motion status from the observed task result. [Engineering cases]({{< relref "/projects" >}}) trace each decision to its implementation and validation.
+
+## Education and research interests {#education}
+
+I study Computer Science at the University of Western Australia. My [September 2026 retrospective]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}) records how the first simulation project began. My [research agenda]({{< relref "/research" >}}) focuses on perception-guided manipulation, reliable data and independently observed outcomes.
+
+## Editorial note {#editorial-note}
+
+I use AI tools in development and for editing and translation. The engineering records linked in each case show the scope of the implementation, validation and individual contributions.
+
+## CV and contact {#contact}
+
+The [HTML CV]({{< relref "/cv" >}}) lists education, projects and writing. Contact me through [GitHub](https://github.com/JerichoCheng).

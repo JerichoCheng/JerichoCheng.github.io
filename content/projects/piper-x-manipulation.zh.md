@@ -2,7 +2,7 @@
 id: piper-x-manipulation
 title: PiPER X 托盘操作与坐标变换
 description: 连接 cell 坐标目标、监督运动与实际任务结果。
-summary: 监督托盘任务及坐标变换、执行结果修正。
+summary: 我构建了工位坐标目标到受监督执行的搬运链路。托盘记录包含一次就位观察及一次后续未就位重试。
 status: in-development
 validation_modes:
 - hardware
@@ -10,7 +10,7 @@ validation_modes:
 evidence_modes:
 - hardware-execution
 - implementation
-role: 搬运与结果处理修正、任务记录分析
+role: 项目创建与开发 · 搬运和执行集成
 featured: false
 weight: 5
 period: 2026 年 12 月
@@ -60,7 +60,8 @@ related:
 - /research
 ---
 ## 概览 {#overview}
-PiPER X 托盘任务连接 cell 坐标目标、监督运动与实际落座观察。早期一次会话记录了托盘入框，后续复测未能入框。相关工程工作修正了坐标映射，也修正了执行结果的报告方式。
+
+我构建了 PiPER X 的搬运链路，将工位坐标目标转换后交给 System 的受监督执行接口。我修正了逆变换，并让调用阶段传递未完成的运动结果。实物记录分别保留较早一次就位观察和后续一次未就位重试。
 
 ## 问题与动机 {#problem}
 运动到达指定终点时，物体仍可能没有对齐。托盘任务因此提出两个不同问题：目标是否表达在正确的坐标系中，以及运动返回值是否对应实际任务结果。
@@ -73,7 +74,8 @@ PiPER X 托盘任务连接 cell 坐标目标、监督运动与实际落座观察
 搬运修正使用所存 `T_cell_base` 变换的逆矩阵，将 cell 坐标目标映射到 base 坐标。另一项改动令非 `COMPLETED` 运动结果导致该阶段失败。指令完成之后，托盘是否落座仍需独立观察。
 
 ## 个人贡献 {#contribution}
-我提交了坐标变换及回归目标修正、阶段结果处理修正，以及更正后的任务记录。后续失败报告纳入了现场操作者的确认。对应代码与记录变更见下方资源。
+
+我将工位目标接入执行运行时，分别记录命令接纳、运动执行和托盘实测位置。逆变换修正处理工位到机械臂基座的转换方向，阶段结果检查将失败或中断的运动传递到上层任务记录。[坐标变换改动](https://github.com/JCHENG-Robotics/jcheng-system/pull/75) · [阶段结果改动](https://github.com/JCHENG-Robotics/jcheng-system/pull/88)。
 
 ## 证据与结果 {#results}
 以下记录属于不同会话和检查，不合并为成功率。

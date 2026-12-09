@@ -2,7 +2,7 @@
 id: studio
 title: JCHENG Studio 设备操作台
 description: 设备工作区、操作会话与本地诊断资料。
-summary: 以设备为中心，经 System 提交意图并支持离线诊断的操作台。
+summary: 我设计并开发了 Studio 的设备工作区、操作会话和网关接口。Mock 流程与本地诊断各有验证记录。
 status: in-development
 validation_modes:
 - offline
@@ -10,7 +10,7 @@ validation_modes:
 evidence_modes:
 - implementation
 - hardware-execution
-role: 操作台加固与本地诊断贡献
+role: 项目创建与开发 · 操作台和运行时接口
 featured: false
 weight: 6
 period: 2026 年 11–12 月
@@ -76,7 +76,8 @@ related:
 - /research
 ---
 ## 概览 {#overview}
-JCHENG Studio 将设备工作区、操作会话与诊断资料组织在一个操作台中。操作意图经 System 网关提交，执行由 System 负责。最新功能可在本地读取 KIC（运动学一致性）诊断文件，无需已配置的网关。
+
+我设计并开发了 JCHENG Studio，把设备工作区、操作会话与机器人状态集中到以设备为入口的操作台。我定义了操作请求与 System 执行权限之间的接口，统一呈现当前设备的网关回读及本地诊断记录。
 
 ## 软件界面 {#software}
 {{< evidence-media "studio-overview" >}}
@@ -95,7 +96,8 @@ JCHENG Studio 将设备工作区、操作会话与诊断资料组织在一个操
 本地文件分支不需要设备连接。会话日志记录操作台请求及收到的响应，与 System 的运动执行记录分开。
 
 ## 个人贡献 {#contribution}
-我提交了操作台加固与本地 KIC 查看器改动，涉及租约写入前的回放 schema 检查、PiPER 页面接入、报告替换行为、测试、样式和工作区文档。源码差异将这些贡献与操作台的其他历史工作区分开。
+
+我实现了工作区与会话模型，将状态与操作请求接入 System 网关，把回放格式校验放在租约请求前，并开发了本地 KIC 诊断查看器。Mock 回放、网关只读观察与历史单关节点动各自有对应的记录和验证范围。[回放准入](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53) · [本地诊断](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54)。
 
 ## 证据与结果 {#results}
 {{< evidence-table "证据表 1" >}}

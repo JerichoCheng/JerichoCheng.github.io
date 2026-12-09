@@ -19,7 +19,7 @@ claim_ids:
 - G211-DATA-RETAIL
 ---
 
-One recording family supports a detailed audit of frames, state mappings and an offline training run. The public material is **metadata only**; raw episodes and model checkpoints are not publicly downloadable here.
+I built the recording conversion and traceability checks that follow source frames through retention, state mapping and the training split. This page presents the PiPER X reference metadata, recorded offline training scope and a separate retail sample with its versioned metadata.
 
 ## PiPER X reference recording {#piper-reference}
 
@@ -50,7 +50,7 @@ No controlled comparison establishes a learning advantage or closed-loop hardwar
 
 ## Reuse and citation {#license}
 
-Use the pinned audit report to cite this metadata snapshot, verified 8 December 2026. Raw-data licensing, redistribution and model hosting require separate owner approval. There is no download button because no approved public package was verified.
+Cite the pinned audit report for the metadata snapshot verified on 8 December 2026. The public reuse material here consists of metadata and the linked display excerpt. Redistribution terms for raw recordings or model checkpoints need to be established separately.
 
 [Explore the research questions]({{< relref "/research" >}}) · [System context]({{< relref "/ecosystem" >}})
 
@@ -72,4 +72,4 @@ Historical retail collection in five batches. Versions remain separate from the 
 
 {{< /evidence-table >}}
 {{< evidence-media "retail-0811-ep001-front" >}}
-Six active native QC reports each contain53 checks,6 skipped,0 errors/warnings/inconclusive. The owner has authorized publication of this reviewed data card and collection excerpt.
+Each of the six active native quality reports lists 53 checks, with six skipped and zero errors, warnings or inconclusive checks. The clip is one documented recording excerpt.

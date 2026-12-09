@@ -3,7 +3,7 @@ title: 媒体来源与处理方法
 date: 2026-12-08
 ---
 
-所有者已授权公开审阅后的展示成品及双语说明。以下分别记录源文件哈希、证据模式与离线处理；不包含原始录制或私有机器信息。
+这里列出展示素材对应的证据模式、源文件哈希、处理方法和使用条款。每项素材都标明用于案例的录制片段、图表或软件界面。
 
 ## 逐episode关节RMS误差 {#joint-rms}
 
@@ -73,7 +73,7 @@ Offline rendering/encoding only. Resized/compressed derivative; no new experimen
 
 - stored-model-episode-0 SHA256: `ae06d8b4c03bf97ec5ff82ab8304c2d8874620b50bca13cb82612ac0dd576fb6`
 - stored-model-episode-8 SHA256: `965f1d900cfaaef6b5bf8d0521b2f91945f8041bb5b963dcfab833266469d7c5`
-- approved-model-trajectory-csv SHA256: `4484b32ee500b518f251bac0af191d22244b3a7c0d0934ddc17721e44b329b50`
+- 模型轨迹摘要 CSV SHA-256: `4484b32ee500b518f251bac0af191d22244b3a7c0d0934ddc17721e44b329b50`
 
 </details>
 

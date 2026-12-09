@@ -3,7 +3,7 @@ title: Sources and media methods
 date: 2026-12-08
 ---
 
-The owner authorized the reviewed display derivatives and bilingual descriptions. Each entry identifies its source hash, evidence mode and offline processing. Raw recordings and private machine details are not included.
+This page documents display assets, their evidence modes, source hashes, processing methods and reuse terms. Each entry identifies the recording, chart or software view used in the associated case.
 
 ## Per-episode joint RMS error {#joint-rms}
 
@@ -73,7 +73,7 @@ Offline rendering/encoding only. Resized/compressed derivative; no new experimen
 
 - stored-model-episode-0 SHA256: `ae06d8b4c03bf97ec5ff82ab8304c2d8874620b50bca13cb82612ac0dd576fb6`
 - stored-model-episode-8 SHA256: `965f1d900cfaaef6b5bf8d0521b2f91945f8041bb5b963dcfab833266469d7c5`
-- approved-model-trajectory-csv SHA256: `4484b32ee500b518f251bac0af191d22244b3a7c0d0934ddc17721e44b329b50`
+- Model trajectory summary CSV SHA-256: `4484b32ee500b518f251bac0af191d22244b3a7c0d0934ddc17721e44b329b50`
 
 </details>
 

@@ -13,7 +13,7 @@ description: 'Recorded MuJoCo replay: complete video outcomes, joint error, rele
   locations and model-box paths.'
 ---
 
-Existing recorded-qpos replay, not hardware policy execution or a new simulation. Placed requires all conditions at the final recorded frame: neither finger contacts the box, its centre is within model inner bounds, and tilt <15 degrees. Picked requires double-finger contact and bottom lift >3 cm. Dropped means centre Z <0.30 m. These flags are not exclusive.
+Analysis of existing recorded qpos simulation playback. Placed requires all conditions at the final recorded frame: neither finger contacts the box, its centre is within model inner bounds, and tilt <15 degrees. Picked requires double-finger contact and bottom lift >3 cm. Dropped means centre Z <0.30 m. These flags are not exclusive.
 ## Complete recorded episodes
 
 {{< evidence-media "mujoco-ep08-placed" >}}

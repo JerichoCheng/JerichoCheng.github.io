@@ -1,7 +1,7 @@
 ---
 title: JCHENG Robotics
-subject: Flagship project
-description: A manipulation system with explicit contracts, one execution boundary, and separate tooling for recorded evidence.
+subject: Creator and architect
+description: Created and architected by Jericho Cheng, JCHENG Robotics connects operator tooling, controlled execution and recorded-data evaluation.
 layout: ecosystem
 locale: en
 claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
@@ -13,7 +13,7 @@ dataset_ids: [piper-reference]
 
 ## The engineering question
 
-Can each part of a robotics system evolve while a trial still has a traceable configuration, execution path, and result? JCHENG Robotics separates interface definitions, execution, operator tooling, and evaluation. I authored the [PR finalizing the Baseline 1 freeze record](https://github.com/JCHENG-Robotics/.github/pull/40), which documents the scope of the offline integration baseline.
+I created JCHENG Robotics and designed its overall architecture. I defined what each repository owns, how requests and observations cross interfaces, and how a result is traced back to a versioned trial. I keep motion authority in System and keep the console, tools and evaluation on their own sides of that boundary. The [Baseline 1 freeze](https://github.com/JCHENG-Robotics/.github/pull/40) records the specific offline integration that those interfaces supported.
 
 </div>
 <div class="ecosystem-architecture">
@@ -41,7 +41,7 @@ Can each part of a robotics system evolve while a trial still has a traceable co
 
 ### System and interface contracts {#system}
 
-**Role and I/O.** Common interface schemas define requests and state. System accepts intent, applies lease and safety checks, and arbitrates execution. The hardware bridge publishes accepted motion and returns read-back. This is a description of the upstream architecture.
+**Role and I/O.** Common interface schemas define requests and state. System accepts intent, applies lease and safety checks, and arbitrates execution. The hardware bridge publishes accepted motion and returns read-back.
 
 **Validation.** The freeze record confirms one offline integration baseline. The organization profile documents separate, platform-specific hardware evidence and the limits of those records. [Pinned architecture and evidence](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture).
 
@@ -73,9 +73,11 @@ This architecture separates command authority from file-based evaluation. A mism
 
 ## Repository guide
 
-- **Interfaces and execution.** [Contracts](https://github.com/JCHENG-Robotics/jcheng-interfaces) and [System](https://github.com/JCHENG-Robotics/jcheng-system).
-- **Operator tooling.** [Studio](https://github.com/JCHENG-Robotics/jcheng-studio).
-- **Recorded evidence.** [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark) and its pinned report in the case above.
+- **Interfaces, devices and execution**. Defines data shapes and device facts, then admits and executes motion under the runtime’s authority. [Interfaces](https://github.com/JCHENG-Robotics/jcheng-interfaces) · [Devices](https://github.com/JCHENG-Robotics/jcheng-devices) · [System](https://github.com/JCHENG-Robotics/jcheng-system)
+- **Perception and operator tools**. Produces observations and bounded intent, and provides session and diagnostic context to the operator. [Perception](https://github.com/JCHENG-Robotics/jcheng-perception) · [Studio](https://github.com/JCHENG-Robotics/jcheng-studio) · [Teleop](https://github.com/JCHENG-Robotics/jcheng-teleop) · [Mobile](https://github.com/JCHENG-Robotics/jcheng-mobile)
+- **Task and skill integration**. Defines task requirements, composes application steps and binds skills to device capabilities. [Scenarios](https://github.com/JCHENG-Robotics/jcheng-scenarios) · [Applications](https://github.com/JCHENG-Robotics/jcheng-applications) · [Skills](https://github.com/JCHENG-Robotics/jcheng-skills)
+- **Models, data and replay**. Develops manipulation methods, builds model and data tools, and evaluates outcomes with recorded inputs. [Manipulation](https://github.com/JCHENG-Robotics/jcheng-manipulation) · [Simulation](https://github.com/JCHENG-Robotics/jcheng-simulation) · [Learning](https://github.com/JCHENG-Robotics/jcheng-learning) · [Benchmark](https://github.com/JCHENG-Robotics/jcheng-benchmark) · [Research](https://github.com/JCHENG-Robotics/jcheng-research)
+- **Cross-repository integration**. Tracks compatibility, version boundaries and the recorded coverage of integration checks. [Ops](https://github.com/JCHENG-Robotics/jcheng-ops) · [Organization architecture](https://github.com/JCHENG-Robotics/.github)
 
 ## Platform evidence, by scope {#platforms}
 
@@ -85,7 +87,7 @@ Verified snapshot: **8 December 2026**. Each entry names the strongest relevant 
 - **Studio · System HTTP/WebSocket · implementation and one supervised joint step.** Current trajectory replay is refused by its pinned schema before lease writes. [Studio case]({{< relref "/projects/studio" >}}).
 - **Mobile · Orin/Jazzy · stationary bring-up and planner-only record.** The record does not establish navigation in motion. [Pinned static report](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md).
 - **PiPER teleoperation · bounded intent · mock/simulation.** The example does not establish hardware teleoperation. [Pinned scope](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md).
-- **ArmPi · historical manipulation baseline · frozen platform.** The licensed photograph below illustrates the historical setup; detailed quantitative baseline claims are not expanded in this update.
+- **ArmPi · historical manipulation baseline · frozen platform.** The photograph below records the historical setup and links to its display terms.
 
 ## Data and research path {#data-research}
 

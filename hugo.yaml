@@ -55,7 +55,7 @@ languages:
     weight: 1
     title: 程科玮 · Jericho Cheng
     params:
-      description: 程科玮的个人网站。记录机器人操作、运动规划和可复查的实验。
+      description: 程科玮是独立机器人系统开发者及 JCHENG Robotics 创建者与架构设计者。本站记录系统设计、机器人操作和实验验证。
       editPost:
         Text: 在 GitHub 上建议修改
     menus:
@@ -72,7 +72,7 @@ languages:
     weight: 2
     title: Jericho Cheng
     params:
-      description: Jericho Cheng's personal website on robotic manipulation, motion planning, and reproducible experiments.
+      description: Jericho Cheng builds robotics systems independently and created and architected JCHENG Robotics. The portfolio covers system design, manipulation and experimental validation.
       editPost:
         Text: Suggest an edit on GitHub
     menus:
