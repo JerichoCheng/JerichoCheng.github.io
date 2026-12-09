@@ -6,12 +6,9 @@
     {{ partial "g2/writing-tools.html" $writing }}
   </div>
   <div class="spread-body">
-    {{ $posts := $writing.RegularPages.ByPublishDate.Reverse }}
-    {{ if not $posts }}
-      {{ $posts = (hugo.Sites.Default.GetPage "/posts").RegularPages.ByPublishDate.Reverse }}
-      {{ if $posts }}<p class="muted">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
-    {{ end }}
-    {{ range $posts.GroupByPublishDate "2006" }}
+    {{ $posts := partial "writing/pages.html" . }}
+    {{ $dated := where $posts "Date.IsZero" false }}
+    {{ range $dated.GroupByPublishDate "2006" }}
     {{ $year := .Key }}
     <section class="archive-year" aria-labelledby="{{ .Key }}">
       <h2 class="archive-year-header" id="{{ .Key }}">{{ .Key }}</h2>
@@ -26,6 +23,14 @@
         {{ end }}
       </ul>
       {{ end }}
+    </section>
+    {{ end }}
+    {{ with where $posts "Draft" true }}
+    <section class="archive-year" aria-labelledby="draft-archive">
+      <h2 class="archive-year-header" id="draft-archive">{{ i18n "tw_review_archive" }}</h2>
+      <ul class="archive-entries">
+      {{ range . }}<li><a href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}">{{ .Title }}</a></li>{{ end }}
+      </ul>
     </section>
     {{ end }}
   </div>

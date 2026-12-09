@@ -1,0 +1,17 @@
+{{ define "main" }}
+<div class="desktop-spread writing-page writing-directory">
+  <div class="spread-heading">
+    {{ partial "g2/page-intro.html" . }}
+    {{ partial "g2/writing-tools.html" (site.GetPage "/posts") }}
+  </div>
+  <div class="spread-body">
+    {{ if ge (len .RegularPages) 2 }}
+      <ol class="writing-list writing-series-order">
+        {{ range .RegularPages.ByParam "series_order" }}<li>{{ partial "writing/article-row.html" (dict "page" . "heading" 2) }}</li>{{ end }}
+      </ol>
+    {{ else }}
+      <p><a href="{{ (site.GetPage "/posts").RelPermalink }}">{{ i18n "tw_browse_writing" }}</a></p>
+    {{ end }}
+  </div>
+</div>
+{{ end }}

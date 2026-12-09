@@ -1,2 +1,5 @@
+{{ if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
+  {{ errorf "%s must use a reviewed fixed figure or link to the evidence page for this diagram or timeline" .Page.Path }}
+{{ end -}}
 <ol class="milestone-list">{{ range hugo.Data.milestones.items }}{{ $t := index . $.Page.Language.Lang }}
 <li id="{{ .id }}"><time datetime="{{ .date }}">{{ .date }}</time><div><h3><a href="{{ .source_url }}">{{ $t.title }}</a></h3><p>{{ $t.scope }}</p></div></li>{{ end }}</ol>

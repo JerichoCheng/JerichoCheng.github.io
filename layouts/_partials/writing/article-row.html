@@ -1,0 +1,12 @@
+{{ with .page }}
+<article lang="{{ .Language.Locale }}">
+  {{ if not .Date.IsZero }}<p class="field-label"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></p>{{ end }}
+  {{ if eq $.heading 3 }}
+  <h3><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a></h3>
+  {{ else }}
+  <h2><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Title }}</a></h2>
+  {{ end }}
+  <p>{{ .Summary | plainify }}</p>
+  {{ if ne site.Language.Lang .Language.Lang }}<p class="field-label" lang="{{ site.Language.Locale }}">{{ i18n "g2_writing_fallback" }}</p>{{ end }}
+</article>
+{{ end }}

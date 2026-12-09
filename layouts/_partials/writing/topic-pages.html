@@ -1,0 +1,7 @@
+{{ $matches := slice }}
+{{ range partial "writing/pages.html" . }}
+  {{ if eq (partial "writing/topic-id.html" .) $.File.ContentBaseName }}
+    {{ $matches = $matches | append . }}
+  {{ end }}
+{{ end }}
+{{ return $matches }}

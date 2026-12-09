@@ -1,0 +1,13 @@
+{{- $index := slice -}}
+{{- range site.RegularPages -}}
+  {{- if and (not .Params.searchHidden) (ne .Layout "archives") (ne .Layout "search") -}}
+    {{- $topicLabels := slice -}}
+    {{- if eq .Section "posts" -}}
+      {{- with partial "writing/topic-id.html" . -}}
+        {{- with site.GetPage (printf "/topics/%s" .) -}}{{- $topicLabels = $topicLabels | append .Title -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $index = $index | append (dict "title" .Title "content" .Plain "permalink" .Permalink "summary" .Summary "tags" (.Params.tags | default (slice)) "topics" $topicLabels) -}}
+  {{- end -}}
+{{- end -}}
+{{- $index | jsonify -}}

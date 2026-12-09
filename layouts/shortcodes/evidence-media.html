@@ -1,4 +1,7 @@
 {{ $id := .Get 0 }}
+{{ if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
+  {{ if not (in (.Page.Params.media_ids | default slice) $id) }}{{ errorf "%s uses undeclared writing media %s" .Page.Path $id }}{{ end }}
+{{ end }}
 {{ $m := index hugo.Data.media $id }}
 {{ if not $m }}{{ errorf "Unknown approved media %q" $id }}{{ end }}
 {{ $text := index $m .Page.Language.Lang }}

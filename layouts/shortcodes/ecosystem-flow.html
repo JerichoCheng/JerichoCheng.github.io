@@ -1,1 +1,4 @@
+{{ if and (eq .Page.Section "posts") (eq .Page.Params.layout "writing") (not .Page.Draft) }}
+  {{ errorf "%s must use a reviewed fixed figure or link to the evidence page for this diagram or timeline" .Page.Path }}
+{{ end -}}
 {{ partial "g2/flow.html" (dict "lang" .Page.Language.Lang) }}

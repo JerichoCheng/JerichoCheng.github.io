@@ -1,0 +1,30 @@
+{{ define "main" }}
+<article class="post-single technical-article">
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    <div class="post-description">{{ .Summary | plainify }}</div>
+    <div class="post-meta">
+      {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}
+      {{ if .Draft }}<span>{{ i18n "tw_private_review" }}</span>{{ end }}
+      <span>{{ i18n "read_time" .ReadingTime }}</span>
+      {{ with .Params.article_type }}<span>{{ i18n (printf "tw_type_%s" .) }}</span>{{ end }}
+      {{ with partial "writing/topic-id.html" . }}
+        {{ with site.GetPage (printf "/topics/%s" .) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+      {{ end }}
+    </div>
+    {{ with .Params.evidence_modes }}
+    <p class="writing-evidence-modes">{{ i18n "tw_evidence_modes" }}<span>{{ $names := slice }}{{ range . }}{{ $names = $names | append (i18n (printf "tw_mode_%s" .)) }}{{ end }}{{ delimit $names (i18n "tw_list_separator") }}</span></p>
+    {{ end }}
+  </header>
+
+  {{ partial "toc.html" . }}
+  <div class="post-content md-content">
+    {{ partial "anchored_headings.html" .Content }}
+  </div>
+
+  <footer class="writing-article-footer">
+    {{ partial "writing/article-navigation.html" . }}
+  </footer>
+</article>
+{{ end }}

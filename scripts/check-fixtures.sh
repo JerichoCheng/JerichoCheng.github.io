@@ -10,6 +10,8 @@ root="$fixture/site"
 build="$fixture/public"
 mkdir -p "$root"
 cp -R archetypes assets content data docs i18n layouts static themes hugo.yaml "$root/"
+# These legacy template fixtures predate the writing gate. Its own fixture suite uses the real gate.
+: > "$root/layouts/_partials/writing/check-public.html"
 cat > "$root/content/posts/g2-regression-fixture.zh.md" <<'MARKDOWN'
 ---
 title: G2 fixture

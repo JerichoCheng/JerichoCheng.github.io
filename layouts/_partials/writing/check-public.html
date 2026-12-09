@@ -1,0 +1,85 @@
+{{/* Bind effective Hugo metadata to the source approval. CI checks on-disk resources separately. */}}
+{{ $legacy := "posts/ros2-arm-overview.zh.md" }}
+{{ $pages := where site.RegularPages "Section" "posts" }}
+{{ $approvals := hugo.Data.writing_approvals.articles }}
+{{ $seen := collections.NewScratch }}
+{{ with site.GetPage "/series" }}
+  {{ range where .Pages "Kind" "term" }}
+    {{ if lt (len .RegularPages) 2 }}
+      {{ errorf "%s needs at least two approved writing members" .Path }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ range $pages }}
+  {{ $p := . }}
+  {{ if ne .File.Path $legacy }}
+    {{ $id := .Params.id }}
+    {{ $entry := index $approvals ($id | default "") }}
+    {{ if not (and $entry (eq $entry.decision "PUBLIC")) }}
+      {{ errorf "%s has no public writing approval" .Path }}
+    {{ else }}
+      {{ $locale := .Language.Lang }}
+      {{ if $seen.Get $id }}{{ errorf "%s duplicate writing ID %s" .Path $id }}{{ end }}
+      {{ $seen.Set $id true }}
+      {{ if not (and (eq .Params.locale $locale) (eq .Params.approval_id $id) (eq .Params.translationkey $id)
+                     (eq .Slug $entry.slug) (eq .Params.layout "writing") .Title .Params.summary) }}
+        {{ errorf "%s has invalid writing locale, layout or identity" .Path }}
+      {{ end }}
+      {{ $canonical := printf "%s%s/" ((site.GetPage "/posts").RelPermalink) $entry.slug }}
+      {{ if or (ne .RelPermalink $canonical) .Aliases .Params.canonicalurl }}
+        {{ errorf "%s has an unapproved writing route or alternate canonical" .Path }}
+      {{ end }}
+      {{ if or .Params.cover .Params.images }}
+        {{ errorf "%s writing media must use the declared article resources and media registry" .Path }}
+      {{ end }}
+      {{ $path := printf "posts/%s/index.%s.md" $entry.slug $locale }}
+      {{ $source := printf "content/%s" .File.Path }}
+      {{ if not (and (eq .File.Path $path) (eq (crypto.SHA256 (readFile $source)) (index $entry.locales $locale))) }}
+        {{ errorf "%s has a writing source digest mismatch" .Path }}
+      {{ end }}
+      {{ if or .Draft (ne .Params.publication_status "approved") .Date.IsZero .Lastmod.IsZero
+               (.Date.After now) (.Lastmod.After now) (not .ExpiryDate.IsZero)
+               (and (not .PublishDate.IsZero) (.PublishDate.After now)) (.Lastmod.Before .Date) }}
+        {{ errorf "%s is outside the approved writing lifecycle" .Path }}
+      {{ end }}
+      {{ $topics := .Params.topics | default slice }}
+      {{ if not (and .Params.article_type .Params.evidence_modes
+                     (eq (len $topics) 1) (in (slice "systems" "manipulation" "learning" "simulation" "reproducibility") (index ($topics | append "" ) 0))) }}
+        {{ errorf "%s requires a writing type, an evidence mode and one canonical topic" .Path }}
+      {{ end }}
+      {{ range $binding := slice (dict "field" "claim_ids" "records" $entry.claims) (dict "field" "media_ids" "records" $entry.media) (dict "field" "dataset_ids" "records" $entry.datasets) }}
+        {{ $expected := slice }}
+        {{ range $key, $value := $binding.records }}{{ $expected = $expected | append $key }}{{ end }}
+        {{ if ne (jsonify (sort ((index $p.Params $binding.field) | default slice))) (jsonify (sort $expected)) }}
+          {{ errorf "%s %s differs from writing approval" $p.Path $binding.field }}
+        {{ end }}
+      {{ end }}
+      {{ if ne (len .Translations) 1 }}{{ errorf "%s requires one public writing translation" .Path }}{{ end }}
+      {{ range .Translations }}
+        {{ $other := . }}
+        {{ range slice "id" "slug" "translationkey" "article_type" "topics" "claim_ids" "evidence_modes" "media_ids"
+                       "dataset_ids" "metrics" "series" "series_order" "featured" "related_article_ids" "related_project_ids" "related_research_anchors" }}
+          {{ if ne (jsonify (index $other.Params .)) (jsonify (index $p.Params .)) }}
+            {{ errorf "%s translated writing field %s differs" $p.Path . }}
+          {{ end }}
+        {{ end }}
+        {{ if not (and ($other.Date.Equal $p.Date) ($other.PublishDate.Equal $p.PublishDate)) }}{{ errorf "%s translated publication date differs" $p.Path }}{{ end }}
+      {{ end }}
+      {{ with .Params.series }}
+        {{ $order := $p.Params.series_order }}
+        {{ if not (and (eq (len .) 1) (ne $order nil) (gt (int $order) 0)) }}
+          {{ errorf "%s requires one series with a positive order" $p.Path }}
+        {{ else }}
+          {{ $position := printf "series:%s:%d" (index . 0) (int $order) }}
+          {{ if $seen.Get $position }}{{ errorf "%s duplicate writing series order" $p.Path }}{{ end }}
+          {{ $seen.Set $position true }}
+        {{ end }}
+      {{ else }}
+        {{ if isset .Params "series_order" }}{{ errorf "%s writing order has no series" .Path }}{{ end }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ range $id, $entry := $approvals }}
+  {{ if not ($seen.Get $id) }}{{ errorf "Approved writing %s missing from %s output" $id site.Language.Lang }}{{ end }}
+{{ end }}
