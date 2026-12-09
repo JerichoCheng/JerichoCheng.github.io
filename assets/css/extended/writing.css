@@ -1,3 +1,10 @@
+@media (min-width: 1024px) {
+  .writing-directory .spread-heading .folio-intro h1 {
+    font-size: clamp(2.25rem, 3.2vw, 3.35rem);
+    text-wrap: balance;
+  }
+}
+
 .writing-page .spread-body > section + section {
   margin-block-start: clamp(28px, 4vw, 52px);
 }
