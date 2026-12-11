@@ -30,12 +30,12 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
-- G211-MEDIA-STUDIO-OVERVIEW
-- G211-MEDIA-STUDIO-DEVICES
-- G211-MEDIA-STUDIO-CONTROL
-- G211-MEDIA-STUDIO-CAPTURE
-- G211-MEDIA-STUDIO-TRAJECTORY
-- G211-MEDIA-STUDIO-DIAGNOSTICS
+- STUDIO-20261211-OVERVIEW
+- STUDIO-20261211-DEVICES
+- STUDIO-20261211-CONTROL
+- STUDIO-20261211-CAPTURE
+- STUDIO-20261211-TRAJECTORY
+- STUDIO-20261211-DIAGNOSTICS
 public_evidence:
 - title: Console source and status
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
@@ -81,7 +81,7 @@ related:
 I designed and built JCHENG Studio, a device-first operator console for workspaces, sessions and robot state. I defined the boundary between operator requests and System’s authority to execute them. Studio combines gateway feedback with local diagnostic records in the active device context.
 
 ## Software in view {#software}
-{{< evidence-media "studio-overview" >}}
+{{< evidence-media "studio-current-overview" >}}
 
 ## Problem and motivation {#problem}
 Operators need to distinguish requested motion, measured state and the context of a recorded session. A device switch or replay should not leave an old command or stale diagnostic looking current. Studio organizes those concerns around a device workspace rather than a collection of unrelated tools.
@@ -116,11 +116,11 @@ The historical step used the software and contract versions identified in its re
 
 ## Workflow screens
 {{< evidence-gallery >}}
-{{< evidence-media "studio-devices" >}}
-{{< evidence-media "studio-control" >}}
-{{< evidence-media "studio-capture" >}}
-{{< evidence-media "studio-trajectory" >}}
-{{< evidence-media "studio-diagnostics" >}}
+{{< evidence-media "studio-current-devices" >}}
+{{< evidence-media "studio-current-control" >}}
+{{< evidence-media "studio-current-capture" >}}
+{{< evidence-media "studio-current-trajectory" >}}
+{{< evidence-media "studio-current-diagnostics" >}}
 {{< /evidence-gallery >}}
 
 ## Failure cases and limitations {#limitations}

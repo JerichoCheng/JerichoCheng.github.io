@@ -358,3 +358,105 @@ Stored-qpos replay is distinct from a policy evaluation or hardware execution. M
 ## Retail metadata lineage {#retail-collection}
 
 Five LeRobot batches:360episodes/137722frames/25fps. Native version: same360episodes/137522frames,200startupframes removed.321Coke/39Sprite labels are not a success distribution.
+
+## JCHENG Studio Data capture workbench screenshot from a Mock run. {#studio-current-capture}
+
+The separate capture workbench shows camera placeholders and batch planning with the recorder disconnected.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `8dc903386a54842f9bcd57389d83a7bf137a2c22a2c6063f04c3e15dc9e795d4`
+- Web SHA256: `484b46853bdfa3af866e2fbc4dd06ea3489c146c218e024fd4ddb7471a66e011`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio Joint controls screenshot from a Mock run. {#studio-current-control}
+
+The joint-control panel displays simulated feedback and lease controls in the device workspace.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `99a9fcbd82d118cec4548627c5da1dd20f7bad28708055061771e37dffa72a8f`
+- Web SHA256: `9b0c9a2c380ab5e166b7a4a1cebad80a6493bc21dd0436d3f2c509352b0003b5`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio Device picker screenshot from a Mock run. {#studio-current-devices}
+
+The device picker shows ArmPi Ultra, PiPER X and AR5 alongside the review and capture workbench links.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `0354992a2a4a0b318448b3bae8e96261fac47e758cf410918753334719427e67`
+- Web SHA256: `93511e873c7de43b116109c9067b5f5a37d46e9dc9f864857c361b9f98f00d2c`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio Diagnostics screenshot from a Mock run. {#studio-current-diagnostics}
+
+The diagnostics page displays gateway and session panels in an isolated Mock runtime.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `bab645a622b79c9393f5a4a29e82eabb2a4bf70caf2bbda261ccc6c48411729f`
+- Web SHA256: `2d75ef24e40ad9e15197ace152fae3491cdc6ceabe4bfa07284b477aa5cdaf86`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio Device overview screenshot from a Mock run. {#studio-current-overview}
+
+The updated overview pairs the green navigation rail with visible Mock status and simulated camera feeds.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `3a387596798396ced0b00c566247e894782bed551bfcf803bb4c9a0e632bae60`
+- Web SHA256: `a6d2f12c8cbb3a58cd230cc13d8ea480739037ee4c845977a6c7d114ff66587c`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio Trajectory inspector screenshot from a Mock run. {#studio-current-trajectory}
+
+The trajectory inspector shows the workspace before any trajectory is imported or executed.
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `5fe9d06dc397e0776f4f07679e70ece175b258f48c968538e57d7662ea5d524a`
+- Web SHA256: `5c88ca6e4cb4d3c2ca61bc616e7f224720c3fd1dec80b7fdeacd0167a7201efc`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
