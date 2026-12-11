@@ -29,12 +29,12 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
-- G211-MEDIA-STUDIO-OVERVIEW
-- G211-MEDIA-STUDIO-DEVICES
-- G211-MEDIA-STUDIO-CONTROL
-- G211-MEDIA-STUDIO-CAPTURE
-- G211-MEDIA-STUDIO-TRAJECTORY
-- G211-MEDIA-STUDIO-DIAGNOSTICS
+- STUDIO-20261211-OVERVIEW
+- STUDIO-20261211-DEVICES
+- STUDIO-20261211-CONTROL
+- STUDIO-20261211-CAPTURE
+- STUDIO-20261211-TRAJECTORY
+- STUDIO-20261211-DIAGNOSTICS
 public_evidence:
 - title: 操作台源码与状态
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
@@ -80,7 +80,7 @@ related:
 我设计并开发了 JCHENG Studio，把设备工作区、操作会话与机器人状态集中到以设备为入口的操作台。我定义了操作请求与 System 执行权限之间的接口，统一呈现当前设备的网关回读及本地诊断记录。
 
 ## 软件界面 {#software}
-{{< evidence-media "studio-overview" >}}
+{{< evidence-media "studio-current-overview" >}}
 
 ## 问题与动机 {#problem}
 操作者需要分清运动请求、测量状态和会话上下文。切换设备或回放时，旧指令与过期诊断不应看起来仍然有效。Studio 围绕设备工作区组织这些信息，而非堆叠互不相连的工具。
@@ -115,11 +115,11 @@ related:
 
 ## 工作流界面
 {{< evidence-gallery >}}
-{{< evidence-media "studio-devices" >}}
-{{< evidence-media "studio-control" >}}
-{{< evidence-media "studio-capture" >}}
-{{< evidence-media "studio-trajectory" >}}
-{{< evidence-media "studio-diagnostics" >}}
+{{< evidence-media "studio-current-devices" >}}
+{{< evidence-media "studio-current-control" >}}
+{{< evidence-media "studio-current-capture" >}}
+{{< evidence-media "studio-current-trajectory" >}}
+{{< evidence-media "studio-current-diagnostics" >}}
 {{< /evidence-gallery >}}
 
 ## 失败案例与局限 {#limitations}

@@ -4325,6 +4325,168 @@
         "Scope is the published simulation code and its listed policies."
       ],
       "reason": "Author-authorized publication of the reviewed claim with source and evidence scope preserved."
+    },
+    {
+      "claim_id": "STUDIO-20261211-CAPTURE",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The separate capture workbench shows camera placeholders and batch planning with the recorder disconnected.",
+      "claim_zh": "独立采集工作台显示相机占位画面和批次计划，采集服务未连接。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-capture",
+      "pinned_ref": "sha256:8dc903386a54842f9bcd57389d83a7bf137a2c22a2c6063f04c3e15dc9e795d4",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261211-CONTROL",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The joint-control panel displays simulated feedback and lease controls in the device workspace.",
+      "claim_zh": "设备工作区中的关节控制页显示模拟反馈和租约控件。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-control",
+      "pinned_ref": "sha256:99a9fcbd82d118cec4548627c5da1dd20f7bad28708055061771e37dffa72a8f",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261211-DEVICES",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The device picker shows ArmPi Ultra, PiPER X and AR5 alongside the review and capture workbench links.",
+      "claim_zh": "设备选择页展示 ArmPi Ultra、PiPER X 和 AR5，以及审核和采集工作台入口。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-devices",
+      "pinned_ref": "sha256:0354992a2a4a0b318448b3bae8e96261fac47e758cf410918753334719427e67",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261211-DIAGNOSTICS",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The diagnostics page displays gateway and session panels in an isolated Mock runtime.",
+      "claim_zh": "诊断页展示隔离 Mock 运行中的网关和操作会话面板。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-diagnostics",
+      "pinned_ref": "sha256:bab645a622b79c9393f5a4a29e82eabb2a4bf70caf2bbda261ccc6c48411729f",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261211-OVERVIEW",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The updated overview pairs the green navigation rail with visible Mock status and simulated camera feeds.",
+      "claim_zh": "新版总览使用深绿色侧栏，并保留可见的 Mock 状态和模拟相机画面。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-overview",
+      "pinned_ref": "sha256:3a387596798396ced0b00c566247e894782bed551bfcf803bb4c9a0e632bae60",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261211-TRAJECTORY",
+      "candidate_page": "/evidence/sources/",
+      "claim_en": "The trajectory inspector shows the workspace before any trajectory is imported or executed.",
+      "claim_zh": "轨迹检查页展示尚未导入或执行轨迹时的界面。",
+      "source_kind": "Owner-authorized derivative with source hash and offline method",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-current-trajectory",
+      "pinned_ref": "sha256:5fe9d06dc397e0776f4f07679e70ece175b258f48c968538e57d7662ea5d524a",
+      "source_date": "2026-12-11",
+      "verified_at": "2026-12-11",
+      "evidence_mode": [
+        "mock_ui"
+      ],
+      "metric_definition": "Actual existing software screenshot; syntheticMock UIvalues,not researchmetrics",
+      "n_trials": null,
+      "n_samples": "Single capture per UIview",
+      "validation_scope": "Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.",
+      "contribution": "Source audit,offline derivative preparation and website evidence presentation; attribution is not a new experiment.",
+      "limitations": [
+        "Actual software screenshot with synthetic data, not hardware verification.",
+        "Installed srp.9 is distinct from these capture-specific source/srp.8 builds.",
+        "Reviewed derivative display and hosting authorized by owner; raw source recordings remain outside this website release."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
     }
   ],
   "additional_sources": [

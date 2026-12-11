@@ -358,3 +358,105 @@ Opaque labelled redactions only; no status reconstruction; full interface frame 
 ## 商超元数据谱系 {#retail-collection}
 
 五个LeRobot批次：360条episode、137722帧、25fps。native为同批360条、137522帧，移除200个启动帧。321条Coke/39条Sprite为任务标签分布，不是成功率。
+
+## JCHENG Studio 数据采集工作台，截自隔离 Mock 环境。 {#studio-current-capture}
+
+独立采集工作台显示相机占位画面和批次计划，采集服务未连接。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `8dc903386a54842f9bcd57389d83a7bf137a2c22a2c6063f04c3e15dc9e795d4`
+- Web SHA256: `484b46853bdfa3af866e2fbc4dd06ea3489c146c218e024fd4ddb7471a66e011`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio 关节控制，截自隔离 Mock 环境。 {#studio-current-control}
+
+设备工作区中的关节控制页显示模拟反馈和租约控件。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `99a9fcbd82d118cec4548627c5da1dd20f7bad28708055061771e37dffa72a8f`
+- Web SHA256: `9b0c9a2c380ab5e166b7a4a1cebad80a6493bc21dd0436d3f2c509352b0003b5`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio 设备选择，截自隔离 Mock 环境。 {#studio-current-devices}
+
+设备选择页展示 ArmPi Ultra、PiPER X 和 AR5，以及审核和采集工作台入口。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `0354992a2a4a0b318448b3bae8e96261fac47e758cf410918753334719427e67`
+- Web SHA256: `93511e873c7de43b116109c9067b5f5a37d46e9dc9f864857c361b9f98f00d2c`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio 诊断，截自隔离 Mock 环境。 {#studio-current-diagnostics}
+
+诊断页展示隔离 Mock 运行中的网关和操作会话面板。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `bab645a622b79c9393f5a4a29e82eabb2a4bf70caf2bbda261ccc6c48411729f`
+- Web SHA256: `2d75ef24e40ad9e15197ace152fae3491cdc6ceabe4bfa07284b477aa5cdaf86`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio 设备总览，截自隔离 Mock 环境。 {#studio-current-overview}
+
+新版总览使用深绿色侧栏，并保留可见的 Mock 状态和模拟相机画面。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `3a387596798396ced0b00c566247e894782bed551bfcf803bb4c9a0e632bae60`
+- Web SHA256: `a6d2f12c8cbb3a58cd230cc13d8ea480739037ee4c845977a6c7d114ff66587c`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
+
+## JCHENG Studio 轨迹检查，截自隔离 Mock 环境。 {#studio-current-trajectory}
+
+轨迹检查页展示尚未导入或执行轨迹时的界面。
+
+Mode: `mock_ui`
+
+Chromium on the Studio production build at 5e87868, using an isolated Mock backend, 2026-12-11.
+
+<details><summary>Hashes and processing</summary>
+
+- Source SHA256: `5fe9d06dc397e0776f4f07679e70ece175b258f48c968538e57d7662ea5d524a`
+- Web SHA256: `5c88ca6e4cb4d3c2ca61bc616e7f224720c3fd1dec80b7fdeacd0167a7201efc`
+
+Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
+
+</details>
