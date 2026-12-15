@@ -461,7 +461,14 @@ Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
 
 </details>
 
+## Studio 完整设备选择界面 {#studio-device-selector-home}
 
-## Studio 设备选择截图节选 {#studio-device-selector-home}
+站主提供的完整截图。
 
-由站主提供，裁切保留 PiPER X 和钛虎 AGX 两行。
+## PiPER X 与 DexHand021 S 工作站总览（离线预览） {#studio-piper-dexhand-overview}
+
+在隔离浏览器里渲染 Studio 工作站组件，接口显示未连接。
+
+## PiPER X 与 DexHand021 S 操作页（离线预览） {#studio-piper-dexhand-operate}
+
+在隔离浏览器里渲染 Studio 工作站组件，接口显示未连接。

@@ -461,7 +461,14 @@ Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
 
 </details>
 
+## Full Studio device selector {#studio-device-selector-home}
 
-## Studio device selector, cropped view {#studio-device-selector-home}
+Full screenshot supplied by the site owner.
 
-Supplied by the site owner and cropped to the PiPER X and Titan AGX rows.
+## PiPER X and DexHand021 S workstation overview (offline preview) {#studio-piper-dexhand-overview}
+
+Rendered from the Studio workstation component in an isolated browser with device access unavailable.
+
+## PiPER X and DexHand021 S controls (offline preview) {#studio-piper-dexhand-operate}
+
+Rendered from the Studio workstation component in an isolated browser with device access unavailable.

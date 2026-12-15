@@ -23,6 +23,8 @@ approach: A local arm and hand service and a shared workspace for devices, captu
 result: The arm and hand moved together on one bench. A separate read-only check loaded both camera previews.
 evidence_level: real-robot execution
 claim_ids:
+- STUDIO-20261215-PIPER-OVERVIEW
+- STUDIO-20261215-PIPER-OPERATE
 - STUDIO-20261214-BENCH
 - STUDIO-20261215-FEEDBACK
 - STUDIO-20261213-REVIEW
@@ -34,12 +36,6 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
-- STUDIO-20261211-OVERVIEW
-- STUDIO-20261211-DEVICES
-- STUDIO-20261211-CONTROL
-- STUDIO-20261211-CAPTURE
-- STUDIO-20261211-TRAJECTORY
-- STUDIO-20261211-DIAGNOSTICS
 public_evidence:
 - title: Scope of the arm and hand bench test
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/7548836d6d36b6685ae9b99ba11daf8d410410bd/README.md#piper-x-and-dexhand-bench-evidence-2026-12-14
@@ -112,7 +108,7 @@ After a hand restart, the angle readings could go silent. I added [recovery logi
 I connected the device catalog, capture and review pages in one browser workspace on the lab network. The [13 December read-only check](https://github.com/JCHENG-Robotics/jcheng-studio/pull/66) retrieved status from four capture endpoints and loaded both camera previews for an existing Thor batch. The [offline review workflow]({{< relref "/datasets#batch-review" >}}) covers sampling, review and export.
 
 ## Software in view {#software}
-{{< evidence-media "studio-current-overview" >}}
+{{< evidence-media "studio-piper-dexhand-overview" >}}
 
 ## Problem and motivation {#problem}
 Operators need to distinguish requested motion, measured state and the context of a recorded session. A device switch or replay should not leave an old command or stale diagnostic looking current. Studio organizes those concerns around a device workspace rather than a collection of unrelated tools.
@@ -146,13 +142,7 @@ I built the workspace and session model, integrated state and operator requests 
 The historical step used the software and contract versions identified in its report. It is not evidence that today's trajectory builder passes its schema, or that a manipulation task succeeds.
 
 ## Workflow screens
-{{< evidence-gallery >}}
-{{< evidence-media "studio-current-devices" >}}
-{{< evidence-media "studio-current-control" >}}
-{{< evidence-media "studio-current-capture" >}}
-{{< evidence-media "studio-current-trajectory" >}}
-{{< evidence-media "studio-current-diagnostics" >}}
-{{< /evidence-gallery >}}
+{{< evidence-media "studio-piper-dexhand-operate" >}}
 
 ## Failure cases and limitations {#limitations}
 {{< evidence-table "Evidence table 2" >}}
@@ -165,7 +155,7 @@ The historical step used the software and contract versions identified in its re
 
 {{< /evidence-table >}}
 
-The 1 December joint step and the 14 December arm and hand test used different execution paths. Neither establishes production trajectory replay. The screenshots show the 11 December Mock environment.
+The 1 December joint step and the 14 December arm and hand test used different execution paths. Neither establishes production trajectory replay. The screenshots show the PiPER X and DexHand workstation in an offline browser preview.
 
 ## Next steps {#next-steps}
 Resolve the command-shape decision against the canonical schema, then rerun the complete adapter/mock path before separately authorized hardware evaluation. Extend diagnostic examples only with approved, sanitized files and explicit model/physical scope.

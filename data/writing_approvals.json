@@ -99,13 +99,13 @@
       "decision": "PUBLIC",
       "approved_by": "JerichoCheng",
       "approved_at": "2026-12-09",
-      "reference": "Owner authorization of the PCA-G1 bilingual article revisions, 9 December 2026 AWST. Review batch SHA-256 b598c80e834d64aa9e1b1359adc59ce02f15f710ff1dd2afab6e0d40b667e048",
+      "reference": "Owner authorization of the PCA-G1 bilingual article revisions, 9 December 2026 AWST. Review batch SHA-256 b598c80e834d64aa9e1b1359adc59ce02f15f710ff1dd2afab6e0d40b667e048 Screenshot replacement requested by the owner on 15 December 2026.",
       "scope": "Public site and its normal bilingual reading, catalog, search and feed surfaces. Existing assets stay under their recorded scopes.",
       "rights": "Website publication authorized by the owner. Quoted sources and reused media retain their respective terms.",
       "slug": "studio-workspaces-sessions-and-diagnostics",
       "locales": {
-        "en": "dfb8fb79c3fc455c4dc317ab2d65b8679225048a188f3e4fd662193df5afd369",
-        "zh": "8c9442da2b5431448c27f774399b71f96a18187cbf1182c2755e155fd784ac00"
+        "en": "501ef798a29d6c9ac90e11dd9a59c814257109c87522e1560308708b8b613783",
+        "zh": "e30d024854586991d34ad40700e48a9e84d19098fa6f845800f60ac987ad9283"
       },
       "files": {},
       "claims": {
@@ -117,10 +117,10 @@
         "TW-004.c06": "540ab89c5baada6152e21507f675c248fb353c8fae4a40269d2abe208c0fbd43",
         "G21-STU-06": "120f3c35f4e2f30a5a03ecec119bbfab9a5c0e68389f9f4e6fe47042508a825a",
         "G21-STU-07": "8b9bb6e60b9c144548dd9af40dad0e6d36143d8ee67a1014f7ee06a15884b173",
-        "G211-MEDIA-STUDIO-OVERVIEW": "6167d5e10125d800c6d4b7d2e6148707e9addd9c3e99db7fab628afa792fc24f"
+        "STUDIO-20261215-PIPER-OVERVIEW": "fe17e427b1c9776382388c9975b51aaeff8393069b73db94b776288ab42ba8d5"
       },
       "media": {
-        "studio-overview": "2fbfd3162714a80907d9c39d40dbfe71b09568a6814f1023819324a262c41133"
+        "studio-piper-dexhand-overview": "050ebe554b4140aaa037c98db70ea99e02baa696fb50f7b1b3850ea392398a01"
       },
       "datasets": {}
     },

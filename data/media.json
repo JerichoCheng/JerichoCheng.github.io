@@ -2339,7 +2339,7 @@
   "studio-device-selector-home": {
     "media_id": "studio-device-selector-home",
     "kind": "screenshot",
-    "path": "/media/evidence/studio/studio-device-selector-home.webp",
+    "path": "/media/evidence/studio/studio-device-selector-home-full.webp",
     "permission_status": "PUBLIC_APPROVED",
     "mode": "ui_screenshot",
     "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home",
@@ -2347,18 +2347,18 @@
     "license_url": "/media/evidence/RIGHTS.txt",
     "license_label": "Publication terms",
     "date": "2026-12-15",
-    "original_sha256": "fd887d446c578ff4bbfb29e76978ca12458e2a5e595b52d7ebc01e7ff6769b9b",
-    "derived_sha256": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
+    "original_sha256": "b8e179aa865ee08bb423f5f71c29eac58cee39c4e792d3c3a27fd698eb960e16",
+    "derived_sha256": "da3be9966bbabbf35995f3ce9f2f4dac62e9ffcfc7d291eaa48182970a051451",
     "claim_ids": [
       "STUDIO-20261215-SELECTOR"
     ],
-    "width": 2223,
-    "height": 367,
+    "width": 2500,
+    "height": 1484,
     "en": {
       "title": "",
       "table_label": "Show source data table",
-      "alt": "AgileX PiPER X and Titan AGX in the Studio device selector",
-      "caption": "Studio device selector, cropped view",
+      "alt": "Full Studio device selector",
+      "caption": "Full Studio device selector",
       "source_label": "Source and method",
       "full_size_label": "Open full size",
       "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-device-selector-home"
@@ -2366,28 +2366,136 @@
     "zh": {
       "title": "",
       "table_label": "展开源数据表",
-      "alt": "Studio 设备选择界面中的 AgileX PiPER X 和钛虎 AGX",
-      "caption": "Studio 设备选择截图节选",
+      "alt": "Studio 完整设备选择界面",
+      "caption": "Studio 完整设备选择界面",
       "source_label": "来源与方法",
       "full_size_label": "查看原尺寸",
       "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home"
     },
     "date_role": "Owner submission and crop date",
-    "approved_scope": "Bilingual homepage display of the cropped device selector.",
-    "processing": "Cropped to the PiPER X and AGX rows; WebP without embedded metadata.",
-    "session": "Owner-provided device selection screenshot.",
+    "approved_scope": "Owner-directed public display on the bilingual homepage.",
+    "processing": "Full frame encoded as WebP without embedded metadata.",
+    "session": "Full screenshot supplied by the site owner.",
     "file_sha256": {
       "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
-      "/media/evidence/studio/studio-device-selector-home.webp": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9"
+      "/media/evidence/studio/studio-device-selector-home-full.webp": "da3be9966bbabbf35995f3ce9f2f4dac62e9ffcfc7d291eaa48182970a051451"
     },
     "approval": {
-      "reference": "owner-home-device-selection-20261215",
+      "reference": "owner-full-selector-and-device-views-20261215",
       "date": "2026-12-15",
-      "scope": "Bilingual homepage display of the cropped device selector.",
-      "asset_sha256": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
-      "bundle_sha256": "2d436268ce9cd6f53585b1211b4a9212ba4f4bc7f99d1289bb8d68757e49783c"
+      "scope": "Owner-directed public display on the bilingual homepage.",
+      "asset_sha256": "da3be9966bbabbf35995f3ce9f2f4dac62e9ffcfc7d291eaa48182970a051451",
+      "bundle_sha256": "fa00ba35bf24058fe4f3ffa8105fc385d8e7f36b8416c3a079cca686129933ff"
     },
     "source_page": "/evidence/sources",
     "source_anchor": "studio-device-selector-home"
+  },
+  "studio-piper-dexhand-overview": {
+    "media_id": "studio-piper-dexhand-overview",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-piper-dexhand-overview.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "ui_screenshot",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-overview",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-15",
+    "original_sha256": "19f80884bde2b4d92f51e5fb490c87d68af089edb5088aace4c9478eedd1bad6",
+    "derived_sha256": "d741c835b65da777e98fd1bf31ddb7f06df2ddc5c2f09d83c0c1c4afc9d1fc16",
+    "claim_ids": [
+      "STUDIO-20261215-PIPER-OVERVIEW"
+    ],
+    "width": 1360,
+    "height": 960,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "PiPER X and DexHand021 S workstation overview (offline preview)",
+      "caption": "PiPER X and DexHand021 S workstation overview (offline preview)",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-piper-dexhand-overview"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "PiPER X 与 DexHand021 S 工作站总览（离线预览）",
+      "caption": "PiPER X 与 DexHand021 S 工作站总览（离线预览）",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-overview"
+    },
+    "date_role": "Owner submission and crop date",
+    "approved_scope": "Owner-directed replacement of the device screenshots on bilingual public pages.",
+    "processing": "Full frame encoded as WebP without embedded metadata.",
+    "session": "Chromium capture of the Studio workstation component with network requests intercepted and hardware disconnected.",
+    "file_sha256": {
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/studio/studio-piper-dexhand-overview.webp": "d741c835b65da777e98fd1bf31ddb7f06df2ddc5c2f09d83c0c1c4afc9d1fc16"
+    },
+    "approval": {
+      "reference": "owner-full-selector-and-device-views-20261215",
+      "date": "2026-12-15",
+      "scope": "Owner-directed replacement of the device screenshots on bilingual public pages.",
+      "asset_sha256": "d741c835b65da777e98fd1bf31ddb7f06df2ddc5c2f09d83c0c1c4afc9d1fc16",
+      "bundle_sha256": "2aa054972159aaf91f869baaad025c84f346d5edacd3523fa223969b351ebb45"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-piper-dexhand-overview"
+  },
+  "studio-piper-dexhand-operate": {
+    "media_id": "studio-piper-dexhand-operate",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-piper-dexhand-operate.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "ui_screenshot",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-operate",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-15",
+    "original_sha256": "61e869624a4d7211bdc6f67297a48eaea8451cfad300ae547d78e05502fc2c14",
+    "derived_sha256": "d3948ca3441143e0c20647b16773eb0f194e89ccbd83ba0d722c5c2bcb11c26a",
+    "claim_ids": [
+      "STUDIO-20261215-PIPER-OPERATE"
+    ],
+    "width": 1360,
+    "height": 960,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "PiPER X and DexHand021 S controls (offline preview)",
+      "caption": "PiPER X and DexHand021 S controls (offline preview)",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-piper-dexhand-operate"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "PiPER X 与 DexHand021 S 操作页（离线预览）",
+      "caption": "PiPER X 与 DexHand021 S 操作页（离线预览）",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-operate"
+    },
+    "date_role": "Owner submission and crop date",
+    "approved_scope": "Owner-directed replacement of the device screenshots on bilingual public pages.",
+    "processing": "Full frame encoded as WebP without embedded metadata.",
+    "session": "Chromium capture of the Studio workstation component with network requests intercepted and hardware disconnected.",
+    "file_sha256": {
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/studio/studio-piper-dexhand-operate.webp": "d3948ca3441143e0c20647b16773eb0f194e89ccbd83ba0d722c5c2bcb11c26a"
+    },
+    "approval": {
+      "reference": "owner-full-selector-and-device-views-20261215",
+      "date": "2026-12-15",
+      "scope": "Owner-directed replacement of the device screenshots on bilingual public pages.",
+      "asset_sha256": "d3948ca3441143e0c20647b16773eb0f194e89ccbd83ba0d722c5c2bcb11c26a",
+      "bundle_sha256": "3d15dc33a46878412e2139b5cedc2aa63dce1f9c270e524de7939491696b7f0d"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-piper-dexhand-operate"
   }
 }

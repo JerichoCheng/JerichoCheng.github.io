@@ -17,7 +17,7 @@ claim_ids:
 - TW-004.c06
 - G21-STU-06
 - G21-STU-07
-- G211-MEDIA-STUDIO-OVERVIEW
+- STUDIO-20261215-PIPER-OVERVIEW
 evidence_modes:
 - implementation
 - hardware-execution
@@ -39,7 +39,7 @@ series:
 - execution-evidence
 series_order: 3
 media_ids:
-- studio-overview
+- studio-piper-dexhand-overview
 date: '2026-12-09'
 lastmod: '2026-12-09'
 approval_id: tw-004
@@ -70,7 +70,7 @@ author: 程科玮
 
 ## 诊断文件无需成为控制输入 {#diagnostics}
 
-KIC 是运动学一致性相关的诊断报告。针对这类文件，Studio 的浏览器组件从用户选中的文件读取 JSON，并检查报告字段和状态的一致性；即便没有已配置的网关也能读取有效报告。格式不对、缺项与报告本身的失败状态需要分开呈现。界面也将物理标定未获验证保留为明确状态，不将导入成功解释为标定完成。Studio 总览截图展示的是 Mock 模式下的控制台。KIC 导入流程以组件源码为证，实机单步也有单独的记录。
+KIC 是运动学一致性相关的诊断报告。针对这类文件，Studio 的浏览器组件从用户选中的文件读取 JSON，并检查报告字段和状态的一致性；即便没有已配置的网关也能读取有效报告。格式不对、缺项与报告本身的失败状态需要分开呈现。界面也将物理标定未获验证保留为明确状态，不将导入成功解释为标定完成。KIC 导入流程以组件源码为证，实机单步也有单独的记录。
 
 这次写作查阅了已有源码、单步记录和回归测试，对相关合并 PR 做了来源归属。一次操作是谁授权、谁实际操作，以及哪些实现由 Agent 协助，仍应依据各自记录确认。
 
@@ -86,11 +86,11 @@ KIC 是运动学一致性相关的诊断报告。针对这类文件，Studio 的
 - [Legacy route retirement](https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/engineering/T12-B-LEGACY-MOTION-RETIREMENT.md#L3-L18)
 - [Targeted hardening PR #53](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53)
 - [KIC diagnostics PR #54](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54)
-- [Studio 总览 · Mock 模式](https://jerichocheng.github.io/evidence/sources/#studio-overview)
+- [PiPER X 与 DexHand 工作站 · 离线预览](https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-overview)
 
 
 ## 证据媒体 {#approved-media}
 
-此截图记录 Mock 界面。
+截图展示 PiPER X 与 DexHand 工作站的离线预览。
 
-{{< evidence-media "studio-overview" >}}
+{{< evidence-media "studio-piper-dexhand-overview" >}}

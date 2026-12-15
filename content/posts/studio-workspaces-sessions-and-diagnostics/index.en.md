@@ -18,7 +18,7 @@ claim_ids:
 - TW-004.c06
 - G21-STU-06
 - G21-STU-07
-- G211-MEDIA-STUDIO-OVERVIEW
+- STUDIO-20261215-PIPER-OVERVIEW
 evidence_modes:
 - implementation
 - hardware-execution
@@ -40,7 +40,7 @@ series:
 - execution-evidence
 series_order: 3
 media_ids:
-- studio-overview
+- studio-piper-dexhand-overview
 date: '2026-12-09'
 lastmod: '2026-12-09'
 approval_id: tw-004
@@ -87,11 +87,11 @@ This article used existing source, the single-step record and regression tests. 
 - [Legacy route retirement](https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/engineering/T12-B-LEGACY-MOTION-RETIREMENT.md#L3-L18)
 - [Targeted hardening PR #53](https://github.com/JCHENG-Robotics/jcheng-studio/pull/53)
 - [KIC diagnostics PR #54](https://github.com/JCHENG-Robotics/jcheng-studio/pull/54)
-- [Studio overview · Mock mode](https://jerichocheng.github.io/en/evidence/sources/#studio-overview)
+- [PiPER X and DexHand workstation · offline preview](https://jerichocheng.github.io/en/evidence/sources/#studio-piper-dexhand-overview)
 
 
 ## Evidence media {#approved-media}
 
-This screenshot records a Mock interface.
+This screenshot shows the PiPER X and DexHand workstation in an offline preview.
 
-{{< evidence-media "studio-overview" >}}
+{{< evidence-media "studio-piper-dexhand-overview" >}}
