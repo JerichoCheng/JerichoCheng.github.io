@@ -6,6 +6,7 @@ locale: zh
 dataset_ids:
 - piper-reference
 claim_ids:
+- DATA-20261210-QC
 - G21-DATA-01
 - G21-DATA-02
 - G21-DATA-03
@@ -19,6 +20,12 @@ claim_ids:
 ---
 
 我开发了录制数据的转换与追溯检查，按原始帧核对保留记录、状态映射和训练划分。这里公开 PiPER X 参考元数据、离线训练记录的适用范围，以及另一组商超采集的版本元数据和样例。
+
+## 离线抽样与审核导出 {#batch-review}
+
+我为 `jcheng-dataset` 开发了[批次质检工具](https://github.com/JCHENG-Robotics/jcheng-learning/blob/d1517c0f85bd56b29001bfc4c16b6a0f76c74cd2/docs/DATASET-QC.md)。同一版本的数据和相同的抽样参数会产生相同的样本。审核者逐条记录结果后，导出工具会重新核对源数据与审核决定，只将明确通过的录制写入 LeRobot 数据集。导出清单保存审核决定文件的 SHA-256 摘要，可以据此查回当时使用的版本。
+
+[写入测试](https://github.com/JCHENG-Robotics/jcheng-learning/pull/76)从合成数据中选出一条通过审核的录制，生成 8 行 Parquet 记录。正式训练还要单独核对数据来源和训练集划分。下方的 PiPER X 参考数据有独立的审计记录。
 
 ## PiPER X 参考录制 {#piper-reference}
 

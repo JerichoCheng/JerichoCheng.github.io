@@ -7,6 +7,7 @@ locale: en
 dataset_ids:
 - piper-reference
 claim_ids:
+- DATA-20261210-QC
 - G21-DATA-01
 - G21-DATA-02
 - G21-DATA-03
@@ -20,6 +21,12 @@ claim_ids:
 ---
 
 I built the recording conversion and traceability checks that follow source frames through retention, state mapping and the training split. This page presents the PiPER X reference metadata, recorded offline training scope and a separate retail sample with its versioned metadata.
+
+## Offline sampling and selective export {#batch-review}
+
+I built a [batch review tool](https://github.com/JCHENG-Robotics/jcheng-learning/blob/d1517c0f85bd56b29001bfc4c16b6a0f76c74cd2/docs/DATASET-QC.md) for `jcheng-dataset`. The same dataset version and sampling parameters produce the same sample. After a reviewer records a verdict for each episode, the exporter rechecks the source and the decision, then writes only passing episodes to LeRobot. The export manifest stores a SHA-256 digest identifying the decision file used.
+
+The [writer test](https://github.com/JCHENG-Robotics/jcheng-learning/pull/76) selected one passing synthetic episode and produced eight Parquet rows. Training still requires separate checks on data provenance and splits. The PiPER X reference recording below has its own audit.
 
 ## PiPER X reference recording {#piper-reference}
 

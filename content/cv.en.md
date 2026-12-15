@@ -9,7 +9,10 @@ claim_ids:
 - PX-04
 - G21-STU-08
 - G21-ECO-01
-- CV-CPU-01
+- CPU-20261214-TIMING
+- STUDIO-20261214-BENCH
+- STUDIO-20261213-REVIEW
+- DATA-20261210-QC
 ---
 
 Independent Robotics Systems Developer. Creator and Architect of JCHENG Robotics.
@@ -19,10 +22,11 @@ Independent Robotics Systems Developer. Creator and Architect of JCHENG Robotics
 **Creator and architect, JCHENG Robotics · 2026.** I established module and interface boundaries across device identity, the operator console, execution and recorded-data evaluation.
 
 - **PiPER X transport and task outcomes.** Integrated cell-frame targets with System’s execution path. Corrected inverse frame mapping and separated motion-stage results from physical seating. The engineering record includes one supervised seating observation and a later unseated retry. [Case]({{< relref "/projects/piper-x-manipulation" >}}).
-- **JCHENG Studio.** Designed and built the device-first operator console, including device workspaces, sessions, state display and the gateway boundary. Hardened replay admission before lease requests and built a local KIC diagnostic viewer. [Case]({{< relref "/projects/studio" >}}).
+- **JCHENG Studio.** Designed and built the device console, gateway interface and local workstation service. Tested coordinated PiPER X and DexHand021 S motion on one bench. [Case]({{< relref "/projects/studio" >}}).
+- **Recording review and export.** Integrated two-camera review and built repeatable sampling and selective LeRobot export with a digest of the review decision. [Review workflow]({{< relref "/datasets#batch-review" >}}).
 - **ROS 2 pick-and-place.** Designed and implemented the original C++ simulation project, integrating the upstream Panda model, MoveIt 2 planning, ROS controllers and Gazebo launch. The documented demo follows four fixed-pose steps. [Case]({{< relref "/projects/ros2-pick-place" >}}).
 - **Offline integration and replay.** Documented the scope of the Baseline 1 freeze and implemented the versioned replay check. Four classifications from one recorded trial were preserved under the frozen suite. [Freeze record](https://github.com/JCHENG-Robotics/.github/pull/40) · [Replay case]({{< relref "/projects/offline-replay" >}}).
-- **CPU scheduling simulator.** Implemented a C11 discrete-event simulator with an interchangeable strategy interface for priority round robin, round robin, SJF and SRTF. [Pinned C implementation](https://github.com/JerichoCheng/cpu-scheduler-sim/blob/6853e63c3910a16806523caa2b8e61132fbbe864/src/scheduler.c#L65-L137).
+- **CPU Scheduling Lab.** Built a C11 scheduler simulator, Linux probe and offline viewer. On one laptop, delaying a synthetic vision workload by 1 ms cut control misses from 490 to 46 per 2,400 cycles. [Experiment and analysis]({{< relref "/projects/cpu-scheduling-lab" >}}).
 
 ## Education
 **University of Western Australia — Bachelor of Science in Computer Science.** Undergraduate study is also recorded in the [September 2026 retrospective]({{< relref path="/posts/ros2-arm-overview" lang="zh" >}}).
@@ -39,6 +43,6 @@ The original simulation uses C++, ROS 2 Jazzy, MoveIt 2, URDF/Xacro, Gazebo Harm
 ## Contact
 [JerichoCheng on GitHub](https://github.com/JerichoCheng).
 
-Content reviewed 9 December 2026.
+Content reviewed 15 December 2026.
 
 [Dataset audit]({{< relref "/datasets" >}})

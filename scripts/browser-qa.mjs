@@ -315,6 +315,18 @@ async function checkReadingContext() {
 async function checkExpandedEvidence() {
   const page = await browser.newPage({ viewport: viewports[0] });
   observe(page);
+  for (const prefix of ['/', '/en/']) {
+    const targets = ['projects/studio/#arm-hand', 'projects/cpu-scheduling-lab/', 'datasets/#batch-review', 'research/#fixture-depth'];
+    for (const target of targets) {
+      await visit(page, prefix);
+      await page.locator(`main a[href="${prefix}${target}"]`).click();
+      const url = new URL(page.url());
+      assert.equal(url.pathname + url.hash, prefix + target);
+      if (url.hash) await page.locator(url.hash).waitFor();
+      else assert.match(await page.locator('.evidence-table').innerText(), /490 \/ 2,400/);
+    }
+  }
+  report.journeys.push({ task: 'Recent work', checks: 'Both homepages link to the bench test, Linux timing results, review workflow and fixture depth study' });
   await visit(page, '/en/');
   await page.locator('.home-feature a[href="/en/ecosystem/"]').first().click();
   assert.equal(new URL(page.url()).pathname, '/en/ecosystem/');

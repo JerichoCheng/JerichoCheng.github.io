@@ -1,26 +1,31 @@
 ---
 id: studio
 title: JCHENG Studio 设备操作台
-description: 设备工作区、操作会话与本地诊断资料。
-summary: 我设计并开发了 Studio 的设备工作区、操作会话和网关接口。Mock 流程与本地诊断各有验证记录。
+description: 通过 Studio 操作机械臂与灵巧手，回看双相机录制，并核对设备反馈。
+summary: 我开发了 Studio 的设备工作区、采集与审核工具，并在一套台架上验证了 PiPER X 与 DexHand021 S 的联动。
 status: in-development
 validation_modes:
 - offline
 - hardware
 evidence_modes:
 - implementation
+- offline
+- hardware-readonly
 - hardware-execution
 role: 项目创建与开发 · 操作台和运行时接口
 featured: false
 weight: 6
 period: 2026 年 11–12 月
-last_verified: '2026-12-08'
+last_verified: '2026-12-15'
 locale: zh
-problem: 保持设备状态、操作行为与诊断上下文一致。
-approach: 设备工作区、操作记录与经 System 检查的意图。
-result: 工作区、会话和本地诊断工具，另有一次历史监督单步记录。
+problem: 如何把机械臂和灵巧手的目标、实际反馈与相机录制对应起来？
+approach: 独立的臂手工作站，以及整合设备、采集与审核的局域网工作台。
+result: 在一套台架上验证了臂手联动。另一次只读检查加载了两路相机录像。
 evidence_level: real-robot execution
 claim_ids:
+- STUDIO-20261214-BENCH
+- STUDIO-20261215-FEEDBACK
+- STUDIO-20261213-REVIEW
 - G21-STU-01
 - G21-STU-02
 - G21-STU-03
@@ -36,11 +41,26 @@ claim_ids:
 - STUDIO-20261211-TRAJECTORY
 - STUDIO-20261211-DIAGNOSTICS
 public_evidence:
+- title: 臂手台架验证范围
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/7548836d6d36b6685ae9b99ba11daf8d410410bd/README.md#piper-x-and-dexhand-bench-evidence-2026-12-14
+  kind: hardware-record
+  pinned_ref: 7548836d6d36b6685ae9b99ba11daf8d410410bd
+  scope: 2026 年 12 月 14 日的单台架记录及与系统运动权限的集成状态。
+- title: 局域网工作台
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/f463704578485779e91a0fb7b041d8070e1ab3ac/docs/LAN_WORKBENCH.md
+  kind: implementation
+  pinned_ref: f463704578485779e91a0fb7b041d8070e1ab3ac
+  scope: 设备、采集和跨主机审核的接口及只读检查方法。
+- title: 手部反馈恢复
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/pull/71
+  kind: implementation
+  pinned_ref: bd16c7c4c4030cbc6ccfa775bd3718706e3f2e86
+  scope: 手动恢复反馈的现场观测与自动恢复逻辑的离线测试。
 - title: 操作台源码与状态
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
   kind: source
   pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
-  scope: 当前工作区、诊断、连接与回放范围。
+  scope: 12 月 8 日版本的工作区、诊断、连接与回放范围。
 - title: 操作会话
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/SESSIONS.md
   kind: method
@@ -68,7 +88,7 @@ public_evidence:
   scope: 本地文件查看器、PiPER 接入、测试与文档。
 limitations:
 - 当前轨迹 schema 不匹配
-- 历史单关节会话
+- 臂手联动仅在一套台架验证
 - AR5 工作区为计划
 related:
 - /ecosystem
@@ -77,7 +97,19 @@ related:
 ---
 ## 概览 {#overview}
 
-我设计并开发了 JCHENG Studio，把设备工作区、操作会话与机器人状态集中到以设备为入口的操作台。我定义了操作请求与 System 执行权限之间的接口，统一呈现当前设备的网关回读及本地诊断记录。
+我设计并开发了 JCHENG Studio，把设备工作区、操作会话与机器人状态集中到以设备为入口的操作台。在标准网关路径中，我定义了操作请求与 System 执行权限之间的接口，统一呈现当前设备的网关回读及本地诊断记录。
+
+## PiPER X 与 DexHand021 S 联动 {#arm-hand}
+
+我为 Studio 开发了本地臂手工作站，把只读的关节反馈与目标设置分到两个页面。切换页面时保留同一个会话，操作者可以对照机械臂和手指的目标位置与实际读数。
+
+[12 月 14 日的台架测试](https://github.com/JCHENG-Robotics/jcheng-studio/pull/69)记录了六轴机械臂与灵巧手联动到达目标，连续执行动作时无需重连。测试只覆盖这一套台架，尚未测量抓取成功率。工作站服务独立部署，接入系统统一运动权限的工作仍在进行。
+
+手部重启后，操作台有时收不到新的角度读数。我加入了[反馈恢复逻辑](https://github.com/JCHENG-Robotics/jcheng-studio/pull/71)，在设备静止且反馈中断时重新请求数据。现场记录确认手动操作恢复了读数，自动恢复逻辑通过了离线测试。
+
+## 采集与双相机回看 {#capture-review}
+
+我在局域网工作台中连接了设备目录、采集和审核页面。12 月 13 日的[只读检查](https://github.com/JCHENG-Robotics/jcheng-studio/pull/66)读取了四个采集端的状态，并在浏览器里打开 Thor 已有批次的两路相机预览。录制如何抽样、复核与导出，见[离线质检流程]({{< relref "/datasets#batch-review" >}})。
 
 ## 软件界面 {#software}
 {{< evidence-media "studio-current-overview" >}}
@@ -88,7 +120,7 @@ related:
 ## 系统与方法 {#method}
 - **设备工作区：** 通过目录与选择器切换当前设备及状态/诊断上下文。AR5 界面仍为计划。
 - **操作会话：** 随操作请求与响应保存软件、契约、标定来源，并封存供后续查看。
-- **网关意图：** 浏览器/后端请求经过 System 的租约和指令检查，再进入硬件桥接与独立读回。
+- **标准网关路径。** 操作请求经过 System 的租约和指令检查，再进入硬件桥接与独立读回。
 - **离线诊断：** 在本地解析并检查所选 KIC JSON，保留参考模型范围和 blocker；查看器要求物理标定状态保持 `NO`。
 
 {{< case-flow "studio" >}}
@@ -133,7 +165,7 @@ related:
 
 {{< /evidence-table >}}
 
-本页不声明当前生产回放已可用。历史单步未测试停止时延、夹爪行为、任务成功或重复运行。已有公开源码标签。本页的Mock截图与历史验证分别说明；不提供获批二进制下载。
+12 月 1 日的单关节动作与 12 月 14 日的臂手联动使用了不同的执行路径。两者都没有验证生产环境的轨迹回放。页面截图来自 12 月 11 日的 Mock 环境。
 
 ## 下一步 {#next-steps}
 按标准 schema 解决命令结构决策，再重跑完整适配/mock 链路，随后才能进入另行授权的实机评估。诊断示例只使用获准且脱敏的文件，并明确模型与实物范围。

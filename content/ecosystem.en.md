@@ -4,7 +4,7 @@ subject: Creator and architect
 description: Created and architected by Jericho Cheng, JCHENG Robotics connects operator tooling, controlled execution and recorded-data evaluation.
 layout: ecosystem
 locale: en
-claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
+claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01, STUDIO-20261213-REVIEW, STUDIO-20261214-BENCH, DATA-20261210-QC, OCM-20261209-DEPTH]
 media_ids: [armpi-first-grasp]
 dataset_ids: [piper-reference]
 ---
@@ -13,7 +13,7 @@ dataset_ids: [piper-reference]
 
 ## The engineering question
 
-I created JCHENG Robotics and designed its overall architecture. I defined what each repository owns, how requests and observations cross interfaces, and how a result is traced back to a versioned trial. I keep motion authority in System and keep the console, tools and evaluation on their own sides of that boundary. The [Baseline 1 freeze](https://github.com/JCHENG-Robotics/.github/pull/40) records the specific offline integration that those interfaces supported.
+I created JCHENG Robotics and designed its overall architecture. I defined what each repository owns, how requests and observations cross interfaces, and how a result is traced back to a versioned trial. On the standard gateway path, System controls motion and the console submits requests. The [Baseline 1 freeze](https://github.com/JCHENG-Robotics/.github/pull/40) records the specific offline integration that those interfaces supported.
 
 </div>
 <div class="ecosystem-architecture">
@@ -33,7 +33,7 @@ I created JCHENG Robotics and designed its overall architecture. I defined what 
 
 **Role and I/O.** The operator console reads state and diagnostics from the System gateway and can submit operator intent through that API. It records operator sessions and presents device workspaces.
 
-**Validation.** The public Studio snapshot describes mock validation and a real read-only gateway check. The same snapshot records contract-related restrictions on replay execution. [Pinned Studio source and scope](https://github.com/JCHENG-Robotics/jcheng-studio/tree/217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c).
+**Recent work.** The [LAN workbench]({{< relref "/projects/studio#capture-review" >}}) connects devices, capture and review. A [separate workstation]({{< relref "/projects/studio#arm-hand" >}}) moved the PiPER X arm and DexHand021 S together on one bench. Integration with the common motion controls remains under review.
 
 </div>
 
@@ -81,10 +81,10 @@ This architecture separates command authority from file-based evaluation. A mism
 
 ## Platform evidence, by scope {#platforms}
 
-Verified snapshot: **8 December 2026**. Each entry names the strongest relevant record and the remaining task boundary.
+Updated **15 December 2026**. Each test applies to the setup described in its linked record.
 
 - **PiPER X · CAN/System gateway · supervised hardware execution.** One historical tray seating observation, a later failed retry and coordinate/outcome corrections. [PiPER X case]({{< relref "/projects/piper-x-manipulation" >}}).
-- **Studio · System HTTP/WebSocket · implementation and one supervised joint step.** Current trajectory replay is refused by its pinned schema before lease writes. [Studio case]({{< relref "/projects/studio" >}}).
+- **Studio and PiPER X.** The 1 December joint step used the System gateway. The 14 December arm and hand test used a separate local workstation. The command schema still restricts trajectory replay through the standard gateway. [Studio case]({{< relref "/projects/studio" >}}).
 - **Mobile · Orin/Jazzy · stationary bring-up and planner-only record.** The record does not establish navigation in motion. [Pinned static report](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md).
 - **PiPER teleoperation · bounded intent · mock/simulation.** The example does not establish hardware teleoperation. [Pinned scope](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md).
 - **ArmPi · historical manipulation baseline · frozen platform.** The photograph below records the historical setup and links to its display terms.
@@ -93,7 +93,7 @@ Verified snapshot: **8 December 2026**. Each entry names the strongest relevant 
 
 Perception proposes observed poses; device declarations and scenarios describe the setup/task. Teleop and Studio propose operator intent. System remains the runtime authority. Learning consumes recordings, while simulation and Benchmark evaluate bounded configurations. Research organizes hypotheses; Ops records engineering activity. Their repository presence does not establish an end-to-end hardware deployment. [Pinned module responsibilities](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture).
 
-The public learning record supports a [metadata-only dataset dossier]({{< relref "/datasets" >}}). It separates original recording, retained frames and offline training. The [research agenda]({{< relref "/research" >}}) connects that evidence to perception, embodiment, contact and outcome verification.
+The [dataset review tool]({{< relref "/datasets#batch-review" >}}) samples episodes and exports those that pass review. The [depth study]({{< relref "/research#fixture-depth" >}}) tests how sensor errors affect estimated insertion clearance in simulation.
 
 ## Selected milestones {#milestones}
 

@@ -1,27 +1,31 @@
 ---
 id: studio
 title: JCHENG Studio operator console
-description: Device workspaces, operator sessions and local diagnostic evidence.
-summary: I designed and built Studio’s device workspaces, operator sessions and gateway interface. Its mock and local diagnostic paths have separate validation records.
+description: Operating a robot arm and hand in Studio, reviewing two camera feeds and checking device feedback.
+summary: I built the Studio workspaces for devices, capture and review and tested coordinated PiPER X and DexHand021 S motion on one bench.
 status: in-development
 validation_modes:
 - offline
 - hardware
 evidence_modes:
 - implementation
+- offline
+- hardware-readonly
 - hardware-execution
 role: Creator and developer · operator console and runtime interface
 featured: false
 weight: 6
 period: November–December 2026
-last_verified: '2026-12-08'
+last_verified: '2026-12-15'
 locale: en
-problem: Keep device state, operator actions and diagnostic context coherent.
-approach: Device-first workspaces, recorded sessions and System-gated intent.
-result: Workspace/session tooling and local diagnostics, with one historical supervised
-  step.
+problem: How can an operator compare arm and hand targets with device feedback and camera recordings?
+approach: A local arm and hand service and a shared workspace for devices, capture and review.
+result: The arm and hand moved together on one bench. A separate read-only check loaded both camera previews.
 evidence_level: real-robot execution
 claim_ids:
+- STUDIO-20261214-BENCH
+- STUDIO-20261215-FEEDBACK
+- STUDIO-20261213-REVIEW
 - G21-STU-01
 - G21-STU-02
 - G21-STU-03
@@ -37,11 +41,26 @@ claim_ids:
 - STUDIO-20261211-TRAJECTORY
 - STUDIO-20261211-DIAGNOSTICS
 public_evidence:
+- title: Scope of the arm and hand bench test
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/7548836d6d36b6685ae9b99ba11daf8d410410bd/README.md#piper-x-and-dexhand-bench-evidence-2026-12-14
+  kind: hardware-record
+  pinned_ref: 7548836d6d36b6685ae9b99ba11daf8d410410bd
+  scope: The 14 December bench record and the status of integration with the system that controls motion authority.
+- title: LAN workbench
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/f463704578485779e91a0fb7b041d8070e1ab3ac/docs/LAN_WORKBENCH.md
+  kind: implementation
+  pinned_ref: f463704578485779e91a0fb7b041d8070e1ab3ac
+  scope: Device, capture and remote review interfaces and read-only checks.
+- title: Restoring hand feedback
+  url: https://github.com/JCHENG-Robotics/jcheng-studio/pull/71
+  kind: implementation
+  pinned_ref: bd16c7c4c4030cbc6ccfa775bd3718706e3f2e86
+  scope: Manual recovery on the bench and offline tests of automatic recovery.
 - title: Console source and status
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/README.md
   kind: source
   pinned_ref: 4313f7b35a4f9db631c623b8c38c6319324ca29a
-  scope: Current workspace, diagnostic, connection and replay scope.
+  scope: Workspace, diagnostics, connections and replay as of 8 December.
 - title: Operator sessions
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/4313f7b35a4f9db631c623b8c38c6319324ca29a/docs/SESSIONS.md
   kind: method
@@ -69,7 +88,7 @@ public_evidence:
   scope: Local file viewer, PiPER integration, tests and documentation.
 limitations:
 - Current trajectory schema mismatch
-- Historical single-joint session
+- Arm and hand motion tested on one bench
 - AR5 workspace planned
 related:
 - /ecosystem
@@ -78,7 +97,19 @@ related:
 ---
 ## Overview {#overview}
 
-I designed and built JCHENG Studio, a device-first operator console for workspaces, sessions and robot state. I defined the boundary between operator requests and System’s authority to execute them. Studio combines gateway feedback with local diagnostic records in the active device context.
+I designed and built JCHENG Studio, a device-first operator console for workspaces, sessions and robot state. For the standard gateway path, I defined how Studio submits requests to System for execution. Studio combines gateway feedback with local diagnostic records in the active device context.
+
+## Moving PiPER X and DexHand021 S together {#arm-hand}
+
+I built a local workstation service for Studio and separated live joint feedback from the controls for setting targets. Both views share a session so the operator can compare the requested arm and finger positions with their measured values.
+
+In the [14 December bench test](https://github.com/JCHENG-Robotics/jcheng-studio/pull/69), the six-axis arm and hand reached their targets together. Consecutive moves worked without reconnecting. The test covered one bench and did not measure grasp success. The service runs separately. Its integration with the system that governs motion remains under review.
+
+After a hand restart, the angle readings could go silent. I added [recovery logic](https://github.com/JCHENG-Robotics/jcheng-studio/pull/71) that requests feedback again while the device is idle. Manual recovery restored the readings on the bench. The automatic path was tested offline.
+
+## Capture and two-camera review {#capture-review}
+
+I connected the device catalog, capture and review pages in one browser workspace on the lab network. The [13 December read-only check](https://github.com/JCHENG-Robotics/jcheng-studio/pull/66) retrieved status from four capture endpoints and loaded both camera previews for an existing Thor batch. The [offline review workflow]({{< relref "/datasets#batch-review" >}}) covers sampling, review and export.
 
 ## Software in view {#software}
 {{< evidence-media "studio-current-overview" >}}
@@ -89,7 +120,7 @@ Operators need to distinguish requested motion, measured state and the context o
 ## System and method {#method}
 - **Device workspaces:** a catalog and picker select the active workspace and its state/diagnostic context. An AR5 surface remains planned.
 - **Operator sessions:** action requests and responses are stored with software, contract and calibration provenance, then sealed for later inspection.
-- **Gateway intent:** browser/backend requests pass through System, its lease and command checks, then the hardware bridge and independent read-back.
+- **Standard gateway path.** Operator requests pass through System, its lease and command checks, then the hardware bridge and independent read-back.
 - **Offline diagnostics:** a selected KIC JSON file is parsed and checked locally. Its reference/model scope and blockers remain visible; the viewer requires physical calibration to remain `NO`.
 
 {{< case-flow "studio" >}}
@@ -134,7 +165,7 @@ The historical step used the software and contract versions identified in its re
 
 {{< /evidence-table >}}
 
-No current production replay path is claimed. The historical step did not test stop latency, gripper behavior, task success or repeated operation. A public source tag exists; the Mock screenshots on this page are separate from the historical validation. No approved binary download is offered.
+The 1 December joint step and the 14 December arm and hand test used different execution paths. Neither establishes production trajectory replay. The screenshots show the 11 December Mock environment.
 
 ## Next steps {#next-steps}
 Resolve the command-shape decision against the canonical schema, then rerun the complete adapter/mock path before separately authorized hardware evaluation. Extend diagnostic examples only with approved, sanitized files and explicit model/physical scope.

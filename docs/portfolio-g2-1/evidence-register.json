@@ -4487,6 +4487,168 @@
       "permission_status": "PUBLIC_LIMITED",
       "decision": "PUBLIC_LIMITED",
       "reason": "Owner explicitly authorized all previously reviewed media and paired descriptions for public use."
+    },
+    {
+      "claim_id": "STUDIO-20261214-BENCH",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "Studio recorded coordinated PiPER X and DexHand021 S motion on one local bench.",
+      "claim_zh": "Studio 记录了一套本地台架上 PiPER X 和 DexHand021 S 的联动。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/69",
+      "pinned_ref": "fb8aa8e14c3cb8451fb05034f1d75e2dbe3432bb",
+      "source_date": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation",
+        "hardware-execution"
+      ],
+      "validation_scope": "The December 14 bench record covers arm and hand motion and consecutive commands on the tested setup.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Built the arm and hand workstation and its Studio interface.",
+      "limitations": [
+        "Separate local service. Ecosystem motion authority integration, other firmware, task outcomes and production use remain unverified."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/7548836d6d36b6685ae9b99ba11daf8d410410bd/README.md#piper-x-and-dexhand-bench-evidence-2026-12-14"
+    },
+    {
+      "claim_id": "STUDIO-20261215-FEEDBACK",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "Studio can request hand feedback again when the stream goes silent while idle.",
+      "claim_zh": "Studio 在静止期间检测到手部反馈中断时可以重新请求反馈。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/71",
+      "pinned_ref": "bd16c7c4c4030cbc6ccfa775bd3718706e3f2e86",
+      "source_date": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation",
+        "offline"
+      ],
+      "validation_scope": "The record distinguishes manual restoration on the bench from offline tests of the automatic recovery path.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Developed idle feedback recovery.",
+      "limitations": [
+        "Automatic recovery on hardware is outside the recorded test scope."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": null
+    },
+    {
+      "claim_id": "STUDIO-20261213-REVIEW",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "The Studio LAN workbench links devices, capture and review. Both Thor camera previews loaded in the lab.",
+      "claim_zh": "Studio 局域网工作台连接设备、采集与审核，实验室检查加载了 Thor 的两路相机预览。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-studio/blob/f463704578485779e91a0fb7b041d8070e1ab3ac/docs/LAN_WORKBENCH.md",
+      "pinned_ref": "f463704578485779e91a0fb7b041d8070e1ab3ac",
+      "source_date": "2026-12-13",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation",
+        "hardware-readonly"
+      ],
+      "validation_scope": "Read-only capture status on four configured targets and browser playback previews for an existing batch.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Integrated the shared workbench and Thor review bridge.",
+      "limitations": [
+        "These checks covered existing recordings and read-only status. No new capture or motion was tested."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/66"
+    },
+    {
+      "claim_id": "DATA-20261210-QC",
+      "candidate_page": "/datasets/",
+      "claim_en": "The offline QC tool samples episodes reproducibly, checks review decisions and exports passing episodes with a decision digest.",
+      "claim_zh": "离线质检工具可复现抽样，复核审核决定，导出通过的录制并保留决定文件摘要。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-learning/blob/d1517c0f85bd56b29001bfc4c16b6a0f76c74cd2/docs/DATASET-QC.md",
+      "pinned_ref": "d1517c0f85bd56b29001bfc4c16b6a0f76c74cd2",
+      "source_date": "2026-12-10",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation",
+        "offline"
+      ],
+      "validation_scope": "The writer check exported one approved synthetic episode to eight Parquet rows.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Developed the sampling, review and selective LeRobot export workflow.",
+      "limitations": [
+        "Local reviews are self-declared. Physical validity and formal training eligibility require separate checks."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": "https://github.com/JCHENG-Robotics/jcheng-learning/pull/76"
+    },
+    {
+      "claim_id": "OCM-20261209-DEPTH",
+      "candidate_page": "/research/",
+      "claim_en": "A static fixture depth check flagged all 13 prior clearance overestimates beyond the bound in 520 simulated replays. All 40 clean frames passed.",
+      "claim_zh": "静态夹具深度检查在 520 组仿真回放中识别了此前 13 次超界的余量高估，40 帧无扰动输入全部通过。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/d050e1e5b023cff7efec913f6e9fb2fcbd78fd41/docs/OCM-C5-FIXTURE-DEPTH-CHECK.md",
+      "pinned_ref": "d050e1e5b023cff7efec913f6e9fb2fcbd78fd41",
+      "source_date": "2026-12-09",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "simulation",
+        "offline"
+      ],
+      "validation_scope": "Five cases with a +1 mm depth offset and eight with a one-pixel right shift exceeded the prior bound.",
+      "metric_definition": "40 archived MuJoCo frames times 13 input conditions. Count of replays, not independent trials.",
+      "n_trials": null,
+      "n_samples": 520,
+      "contribution": "Designed the depth consistency check and replay comparison.",
+      "limitations": [
+        "Correlated simulation inputs only. No physical calibration or insertion."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": null
+    },
+    {
+      "claim_id": "CPU-20261214-TIMING",
+      "candidate_page": "/projects/cpu-scheduling-lab/",
+      "claim_en": "The Linux sample recorded 490, 46 and 20 missed control deadlines in 2,400 cycles per placement. Vision missed all 600 deadlines with control on a dedicated core.",
+      "claim_zh": "Linux 样本中，每种配置各有 2,400 个控制周期，分别超时 490、46 和 20 次。控制独占一核时，视觉任务 600 次全部超时。",
+      "source_kind": "Public repository and versioned engineering record",
+      "public_url": "https://github.com/JerichoCheng/cpu-scheduling-lab/blob/09e2d8760bc716c7abc07d3cb21a4aedb391533a/README.md",
+      "pinned_ref": "09e2d8760bc716c7abc07d3cb21a4aedb391533a",
+      "source_date": "2026-12-14",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation",
+        "offline"
+      ],
+      "validation_scope": "Six blocks on one laptop with synthetic workers. Rebuilt the report from the published sample using make demo.",
+      "metric_definition": "Finish later than deadline. Each placement has 2,400 control jobs at 200 Hz with a 1 ms deadline, 600 vision jobs and 1,200 recording jobs.",
+      "n_trials": null,
+      "n_samples": 2400,
+      "contribution": "Built the C11 scheduler, Linux probe and offline trace viewer.",
+      "limitations": [
+        "Application timestamps alone do not establish the kernel scheduling cause or robot performance."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
+      "secondary_url": "https://github.com/JerichoCheng/cpu-scheduling-lab/blob/09e2d8760bc716c7abc07d3cb21a4aedb391533a/docs/experiment.md"
     }
   ],
   "additional_sources": [
