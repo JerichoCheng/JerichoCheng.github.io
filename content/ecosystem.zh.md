@@ -4,7 +4,7 @@ subject: 创建者与架构设计者
 description: 程科玮创建并负责总体架构的机器人系统生态，连接操作工具、受控执行和历史数据评估。
 layout: ecosystem
 locale: zh
-claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01]
+claim_ids: [G21-ECO-01, PX-01, PX-02, PX-08, G21-STU-01, G21-STU-04, G21-STU-05, G21-STU-08, G21-MOB-01, G21-MEDIA-01, G21-DATA-01, STUDIO-20261213-REVIEW, STUDIO-20261214-BENCH, DATA-20261210-QC, OCM-20261209-DEPTH]
 media_ids: [armpi-first-grasp]
 dataset_ids: [piper-reference]
 ---
@@ -13,7 +13,7 @@ dataset_ids: [piper-reference]
 
 ## 工程问题
 
-我创建了 JCHENG Robotics 并负责总体架构。我定义各仓库的职责、请求和观测的流向，以及试验结果如何追溯到固定版本。我把运动权限集中在 System，操作台、工具和评估通过各自的接口接入。[Baseline 1 冻结记录](https://github.com/JCHENG-Robotics/.github/pull/40)列出了这些接口完成的具体离线集成。
+我创建了 JCHENG Robotics 并负责总体架构。我定义各仓库的职责、请求和观测的流向，以及试验结果如何追溯到固定版本。在标准网关路径中，我把运动权限集中在 System，操作台、工具和评估通过各自的接口接入。[Baseline 1 冻结记录](https://github.com/JCHENG-Robotics/.github/pull/40)列出了这些接口完成的具体离线集成。
 
 </div>
 <div class="ecosystem-architecture">
@@ -33,7 +33,7 @@ dataset_ids: [piper-reference]
 
 **职责与输入输出。** 操作工具通过 System 网关读取状态和诊断信息，也可经该接口提交操作员意图。Studio 记录操作会话，并提供按设备划分的工作区。
 
-**验证。** 公开快照记录了 mock 验证和真实网关的只读校验，也记录了回放执行受接口契约限制的情况。[固定版本的 Studio 源码与范围](https://github.com/JCHENG-Robotics/jcheng-studio/tree/217f89cfbbb54d23b614b93d3ae3db3ba5dbe83c)。
+**近期进展。** [局域网工作台]({{< relref "/projects/studio#capture-review" >}})把设备、采集和审核连接起来。独立部署的[臂手工作站]({{< relref "/projects/studio#arm-hand" >}})在一套台架上完成了 PiPER X 与 DexHand021 S 联动，仍在核对如何接入统一的运动权限管理。
 
 </div>
 
@@ -81,10 +81,10 @@ dataset_ids: [piper-reference]
 
 ## 按范围阅读平台证据 {#platforms}
 
-核验快照：**2026 年 12 月 8 日**。各项列明相关记录实际达到的范围及剩余任务边界。
+本次更新于 **2026 年 12 月 15 日**，各平台的验证范围以链接中的测试记录为准。
 
 - **PiPER X · CAN/System 网关 · 受监督的实机执行。** 一次历史托盘入座观测、后续失败重试及坐标/结果修正。[PiPER X 案例]({{< relref "/projects/piper-x-manipulation" >}})。
-- **Studio · System HTTP/WebSocket · 实现与一次受监督的单关节动作。** 当前轨迹回放在写入租约前被固定版本 schema 拒绝。[Studio 案例]({{< relref "/projects/studio" >}})。
+- **Studio 与 PiPER X。** 12 月 1 日通过 System 网关执行了单关节动作。12 月 14 日的臂手联动使用独立的本地工作站。标准网关路径的轨迹回放仍受命令格式限制。[Studio 案例]({{< relref "/projects/studio" >}})。
 - **移动平台 · Orin/Jazzy · 静止启动与仅规划记录。** 该记录不建立运动中导航能力。[固定版本静态报告](https://github.com/JCHENG-Robotics/jcheng-mobile/blob/b9e9a4941012ea1379f7bdd5f07bd90c101af0c9/evidence/20261203_orin_static/README.md)。
 - **PiPER 遥操作 · 受限意图 · mock / 仿真。** 现有示例不建立实机遥操作能力。[固定版本范围](https://github.com/JCHENG-Robotics/jcheng-teleop/blob/904d11b3bbaa1d65627248314677c26b67cdd473/README.md)。
 - **ArmPi · 历史操作基线 · 已冻结平台。** 下方照片展示历史设备并链接其使用条款。
@@ -93,7 +93,7 @@ dataset_ids: [piper-reference]
 
 感知提出观测位姿，设备声明和场景描述装置/任务；Teleop 与 Studio 提出操作意图，System 保有运行时权限。Learning 消费录制，Simulation 与 Benchmark 在特定配置下评估，Research 组织假设，Ops 记录工程活动。仓库存在不等于端到端实机部署。[固定版本模块职责](https://github.com/JCHENG-Robotics/.github/blob/3761e40c231d8fa9fe2982837aea7842e7ec69d9/profile/README.md#ecosystem-architecture)。
 
-公开学习记录支持[仅元数据的数据集说明]({{< relref "/datasets" >}})，区分原始录制、保留帧及离线训练。[研究路线]({{< relref "/research" >}})进一步连接感知、本体、接触和结果核验。
+[数据质检工具]({{< relref "/datasets#batch-review" >}})先抽样，再按逐条审核结果导出录制。[深度图复核]({{< relref "/research#fixture-depth" >}})用仿真画面检查传感偏差对入槽余量估计的影响。
 
 ## 关键进展 {#milestones}
 

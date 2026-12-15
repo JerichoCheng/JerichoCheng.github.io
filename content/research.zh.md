@@ -4,6 +4,7 @@ description: 连接感知、本体、接触及独立可观测结果的四个研�
 layout: dossier
 locale: zh
 claim_ids:
+- OCM-20261209-DEPTH
 - PX-02
 - G21-DATA-01
 - G21-DATA-04
@@ -19,7 +20,7 @@ claim_ids:
 - G21-REPLAY-PRESERVE
 ---
 
-我围绕视觉引导操作、数据保真和实际任务结果定义研究问题，开发评估工具、设计对照并分析已有观测。下文的证据引用截至 2026 年 12 月 8 日的固定版本。每项拟议方法都说明下一步比较需要哪些测量。
+我围绕视觉引导操作、数据保真和实际任务结果定义研究问题，开发评估工具、设计对照并分析已有观测。下文链接到各项实验的固定版本。每项拟议方法都说明下一步比较需要哪些测量。
 
 ## 感知引导操作与 Hybrid VLA {#perception-guided-grasping}
 
@@ -70,6 +71,12 @@ claim_ids:
 **假设。** 以物体为中心的反馈及实测对齐预算，可能帮助判断插入前应修正还是停止。
 
 **现有证据与结果——仿真 / 离线。** [配对 MuJoCo 研究](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/GSH-C5-SEATING-REVIEW.md)在冻结模型条件下检查附加的世界 X 轴姿态反馈项；其定性比较仅适用于该模型。另一份[编译后几何审计](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/OCM-C5-GEOMETRY-BUDGET.md)在三个场景的八个终点帧中均未发现正的对齐预算，十三条来源试验中的插入均被阻止。这些是相关的模型观测，不是十三次实机插入。[早期接触模型报告](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md)第 10 节要求在脚本修正后重跑受影响的历史测量；本页不复用那些数字。
+
+### 深度图偏移与夹具参照 {#fixture-depth}
+
+即使位姿解算通过，深度图与彩色图错开一个像素，也可能让系统高估托盘与槽口之间的余量。我在 MuJoCo 中单独渲染了静态夹具，用三个固定标记的深度作为参照，在解算位姿前检查深度差。
+
+[离线复核报告](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/d050e1e5b023cff7efec913f6e9fb2fcbd78fd41/docs/OCM-C5-FIXTURE-DEPTH-CHECK.md)覆盖 40 帧仿真画面与 13 种输入条件，共 520 组回放。此前有 13 组的余量高估超界，其中 8 组来自深度图右移一个像素，5 组来自深度增加 1 毫米。新检查识别出全部 13 组，40 帧无扰动输入均通过。原有五条仿真路径仍未通过入槽前检查，实物相机标定和实际入槽效果仍待验证。
 
 **拟议方法与评估。** 冻结引擎/模型版本、抓取偏心、摩擦/接触参数与扰动网格。在相同条件下比较以工具和物体为中心的修正，记录物体位姿误差、滑移/接触观测及明确入座结果，区分求解器现象与观测事实。
 

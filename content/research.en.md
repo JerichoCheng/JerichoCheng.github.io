@@ -5,6 +5,7 @@ description: Four research questions connecting perception, embodiment, contact 
 layout: dossier
 locale: en
 claim_ids:
+- OCM-20261209-DEPTH
 - PX-02
 - G21-DATA-01
 - G21-DATA-04
@@ -20,7 +21,7 @@ claim_ids:
 - G21-REPLAY-PRESERVE
 ---
 
-I define research questions around perception-guided manipulation, data fidelity and physical task outcomes. I implement the evaluation tools, design comparisons and analyze the recorded observations. The evidence below covers fixed source versions through 8 December 2026. Each proposed method states the measurements needed for the next comparison.
+I define research questions around perception-guided manipulation, data fidelity and physical task outcomes. I implement the evaluation tools, design comparisons and analyze the recorded observations. Each study links to its versioned record. Each proposed method states the measurements needed for the next comparison.
 
 ## Perception-guided manipulation & Hybrid VLA {#perception-guided-grasping}
 
@@ -71,6 +72,12 @@ I define research questions around perception-guided manipulation, data fidelity
 **Hypothesis.** Object-centric feedback and a measured alignment budget could identify when to correct or stop before insertion.
 
 **Evidence and results — simulation/offline.** A [paired MuJoCo study](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/GSH-C5-SEATING-REVIEW.md) examines an added world-X orientation-feedback term under frozen model conditions. Its qualitative comparison is model-specific. A separate [compiled-geometry audit](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/OCM-C5-GEOMETRY-BUDGET.md) found no positive alignment budget in eight endpoint frames from three scenes; insertion remained blocked in all thirteen source trials. These are correlated model observations, not thirteen hardware insertion attempts. The [earlier contact-model report](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/edc4176776ff4c3157ef58f8489985477b1f7b45/docs/DTC-CRM-C2-C5-CONTACT-EVIDENCE.md), section 10, requires affected historical measurements to be rerun after script corrections; those numbers are not reused here.
+
+### A fixture reference for depth shifts {#fixture-depth}
+
+A pose estimate can pass its checks while a one-pixel shift between depth and color makes the tray clearance look larger than it is. I rendered a separate static fixture in MuJoCo and used three fixed markers to check depth differences before estimating pose.
+
+The [offline comparison](https://github.com/JCHENG-Robotics/jcheng-simulation/blob/d050e1e5b023cff7efec913f6e9fb2fcbd78fd41/docs/OCM-C5-FIXTURE-DEPTH-CHECK.md) paired 40 simulated frames with 13 input conditions for 520 replays. In 13 cases the earlier estimator had overestimated clearance beyond its error bound. Eight came from a one-pixel shift to the right and five from a 1 mm depth increase. The fixture check caught all 13 and passed all 40 unperturbed frames. All five original simulation paths still stopped before insertion. Physical camera calibration and real insertion remain untested.
 
 **Proposed method and evaluation.** Freeze engine/model versions, grasp offsets, friction/contact parameters and perturbation grids. Compare tool-centric and object-centric corrections with the same conditions. Record object pose error, slip/contact observations and explicit seating outcome; distinguish solver artifacts from observations.
 

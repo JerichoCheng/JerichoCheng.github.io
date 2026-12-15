@@ -1,7 +1,83 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-15",
   "items": [
+    {
+      "id": "studio-arm-hand",
+      "date": "2026-12-14",
+      "type": "merge",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/69",
+      "pinned_ref": "fb8aa8e14c3cb8451fb05034f1d75e2dbe3432bb",
+      "claim_ids": [
+        "STUDIO-20261214-BENCH"
+      ],
+      "en": {
+        "title": "PiPER X and DexHand021 S on one bench",
+        "scope": "Coordinated arm and hand motion using a separate local service. Grasp outcomes remain unmeasured."
+      },
+      "zh": {
+        "title": "PiPER X 与 DexHand021 S 台架联动",
+        "scope": "独立部署的本地服务完成臂手联动，尚未评估抓取效果。"
+      }
+    },
+    {
+      "id": "studio-lan-review",
+      "date": "2026-12-13",
+      "type": "merge",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-studio/pull/66",
+      "pinned_ref": "f463704578485779e91a0fb7b041d8070e1ab3ac",
+      "claim_ids": [
+        "STUDIO-20261213-REVIEW"
+      ],
+      "en": {
+        "title": "Capture and review in Studio",
+        "scope": "The lab check covered four read-only capture endpoints and two camera previews from a recorded Thor batch."
+      },
+      "zh": {
+        "title": "Studio 采集与审核工作台",
+        "scope": "只读检查覆盖四个采集端，并成功加载 Thor 已有批次的两路相机预览。"
+      }
+    },
+    {
+      "id": "dataset-batch-review",
+      "date": "2026-12-10",
+      "type": "merge",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-learning/pull/76",
+      "pinned_ref": "d1517c0f85bd56b29001bfc4c16b6a0f76c74cd2",
+      "claim_ids": [
+        "DATA-20261210-QC"
+      ],
+      "en": {
+        "title": "Selective LeRobot export",
+        "scope": "The writer test exported one approved synthetic episode and preserved the digest of the review decision."
+      },
+      "zh": {
+        "title": "按审核结果导出 LeRobot 数据",
+        "scope": "写入测试导出一条审核通过的合成录制，并保留审核决定文件的摘要。"
+      }
+    },
+    {
+      "id": "fixture-depth-check",
+      "date": "2026-12-09",
+      "type": "report",
+      "status": "recorded",
+      "source_url": "https://github.com/JCHENG-Robotics/jcheng-simulation/blob/d050e1e5b023cff7efec913f6e9fb2fcbd78fd41/docs/OCM-C5-FIXTURE-DEPTH-CHECK.md",
+      "pinned_ref": "d050e1e5b023cff7efec913f6e9fb2fcbd78fd41",
+      "claim_ids": [
+        "OCM-20261209-DEPTH"
+      ],
+      "en": {
+        "title": "RGB-D fixture depth check",
+        "scope": "In 520 simulated replays the check caught all 13 known errors beyond the clearance bound. All 40 clean frames passed."
+      },
+      "zh": {
+        "title": "RGB-D 夹具深度检查",
+        "scope": "520 组仿真回放中识别了已知的 13 次余量高估超界，40 帧无扰动输入均通过。"
+      }
+    },
     {
       "id": "studio-replay-schema-gate",
       "date": "2026-12-08",

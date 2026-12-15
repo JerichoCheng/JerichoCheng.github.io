@@ -8,7 +8,7 @@ en:
   secondary_name: 程科玮
   secondary_lang: zh-CN
   focus: Independent Robotics Systems Developer
-  intro: I created JCHENG Robotics and designed its overall architecture. I build robot software that connects perception, planning, controlled execution and independently observed outcomes.
+  intro: I created JCHENG Robotics and designed its architecture. I recently integrated a PiPER X arm and a DexHand021 S hand into Studio and tested them moving together on one lab bench.
   figure: Pick-and-place in simulation
   figure_alt: Schematic of an articulated arm with a dashed path between a pickup point and a placement point.
   figure_caption: Four-step sequence from the ROS 2 case study. Conceptual drawing.
@@ -18,37 +18,33 @@ en:
   - Close gripper
   - Place
   flagship: A modular robotics system
-  flagship_text: I designed the boundaries between the operator console, robot execution and recorded-data evaluation. The project cases show how those interfaces worked in simulation, offline replay and supervised hardware trials.
+  flagship_text: I built a shared workspace for device checks, recording and review. In Studio I can compare two camera views of the same run to see where an object landed.
+  bench_link: Arm and hand test
+  preview_caption: Studio device overview in Mock mode, 11 December 2026
   flagship_link: Explore the ecosystem
-  research: Research questions
-  research_text: How can a replay expose regressions, and what evidence is needed to move from fixed poses toward
-    perception-guided grasping?
-  research_link: Read the research agenda
-  milestone: Baseline 1 freeze record merged
+  research: December 2026 highlights
   writing_link: Browse writing
   writing_text: Notes on robot software, design decisions and debugging.
   contact_title: Contact
   identity: Computer Science · University of Western Australia
-  current_title: Current research agenda
-  current_text: The next questions concern pose-error tolerance and replay sensitivity. The proposed comparisons
-    use controlled simulation and recorded inputs, with separate measures for planning and execution.
-  contact: Contact via GitHub
   questions:
-  - id: perception-guided-grasping
-    title: When should a grasp use another observation?
-    text: Compare fixed poses with feedback under controlled target perturbations.
-  - id: replay-reproducibility
-    title: What changes can replay detect?
-    text: Check classification preservation and sensitivity to deliberately changed records.
-  - id: execution-boundaries
-    title: What establishes execution completion?
-    text: Keep acceptance, execution and independent read-back observable.
+  - page: /projects/cpu-scheduling-lab
+    title: When does control run late?
+    text: On one Linux laptop, delaying a synthetic vision workload by 1 ms cut missed control deadlines from 490 to 46 in 2,400 cycles per setup.
+  - page: /datasets
+    anchor: batch-review
+    title: Which recordings qualify?
+    text: I built a tool that exports only reviewed, passing episodes to LeRobot and saves a digest of the review decision with each export.
+  - page: /research
+    anchor: fixture-depth
+    title: Can a one-pixel shift matter?
+    text: A one-pixel shift made the gap around a simulated tray look wider. A check against fixed markers caught all eight errors that exceeded the limit.
 zh:
   name: 程科玮
   secondary_name: Jericho Cheng
   secondary_lang: en-US
   focus: 独立机器人系统开发者
-  intro: 我创建了 JCHENG Robotics 并负责总体架构，开发连接感知、运动规划、受控执行与独立结果观测的机器人软件。
+  intro: 我创建了 JCHENG Robotics，负责系统架构与软件开发。最近，我把 PiPER X 机械臂和 DexHand021 S 灵巧手接入 Studio，在一套台架上验证了臂手联动。
   figure: 仿真抓取与放置
   figure_alt: 关节机械臂示意图，虚线连接抓取位置与放置位置。
   figure_caption: ROS 2 案例中的四步操作顺序。图为原理示意。
@@ -58,26 +54,24 @@ zh:
   - 闭合夹爪
   - 移动至放置位姿
   flagship: 模块化机器人系统
-  flagship_text: 我定义了操作台、机器人执行与历史数据评估之间的接口边界。项目案例分别记录了仿真、离线回放与受监督实机试验中的结果。
+  flagship_text: 我把设备调试、数据采集和审核整合到 Studio 工作台。回看一次操作时，可以对照两路相机画面，确认物体最后落在了哪里。
+  bench_link: 臂手联动记录
+  preview_caption: Studio 设备总览，2026 年 12 月 11 日截自 Mock 环境
   flagship_link: 查看生态架构
-  research: 研究问题
-  research_text: 如何用回放发现回归？从固定抓取位姿走向视觉引导抓取时，又需要补充哪些证据？
-  research_link: 阅读研究方向
-  milestone: Baseline 1 冻结记录已合并
+  research: 2026 年 12 月进展
   writing_link: 浏览文章
   writing_text: 记录机器人软件中的设计取舍、故障排查与开发实践。
   contact_title: 联系
   identity: 西澳大学 · 计算机科学
-  current_title: 当前研究方向
-  current_text: 下一步关注位姿误差容忍度与回放对差异的敏感性。拟使用受控仿真和历史输入进行比较，分别记录规划与执行结果。
-  contact: 通过 GitHub 联系
   questions:
-  - id: perception-guided-grasping
-    title: 抓取何时需要重新观测？
-    text: 在受控目标扰动下，比较固定位姿与反馈修正。
-  - id: replay-reproducibility
-    title: 回放能检测哪些变化？
-    text: 检查分类保留，以及对刻意改变的记录是否敏感。
-  - id: execution-boundaries
-    title: 什么能证明执行完成？
-    text: 分别观测请求许可、执行与独立读回。
+  - page: /projects/cpu-scheduling-lab
+    title: 控制循环为什么会超时？
+    text: 在一台 Linux 笔记本上，我将模拟视觉任务推迟 1 毫秒启动。每组 2,400 个控制周期中，超时次数从 490 降到 46。
+  - page: /datasets
+    anchor: batch-review
+    title: 如何追溯导出的数据？
+    text: 我开发的质检工具只导出审核通过的录制。每份 LeRobot 数据集都能追溯到对应的审核决定。
+  - page: /research
+    anchor: fixture-depth
+    title: 深度图错一像素会怎样？
+    text: 仿真里，深度图右移一个像素，让托盘与槽口的间隙看起来更大。用固定夹具作参照，我找出了全部 8 个误差超限的样本。

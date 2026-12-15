@@ -8,6 +8,8 @@ claim_ids:
 - PX-04
 - G21-STU-08
 - G21-ECO-01
+- STUDIO-20261214-BENCH
+- CPU-20261214-TIMING
 ---
 
 我是程科玮，独立机器人系统开发者，也是 JCHENG Robotics 的创建者与架构设计者。我把操作工具、规划和评估与执行运行时分开，让这些模块可以独立演进，同时把运动权限集中在系统执行层。
@@ -15,6 +17,8 @@ claim_ids:
 ## 从仿真项目到机器人生态 {#engineering-work}
 
 我从一个自学 C++ 项目起步，把 Panda 模型、MoveIt 2 和 ROS 控制集成为 Gazebo 抓取放置流程。创建 JCHENG Robotics 后，我定义了设备与接口的职责边界，开发 Studio 操作台，并把工位坐标系中的目标接入 PiPER X 执行链路。我也建立了分别记录运动返回状态与实际任务结果的验证方法。[工程案例]({{< relref "/projects" >}})列出了具体实现、技术取舍和验证记录。
+
+最近我在一套台架上验证了 [PiPER X 机械臂与 DexHand021 S 灵巧手的联动]({{< relref "/projects/studio#arm-hand" >}})。我也在研究操作系统调度如何影响控制时序。在 [CPU Scheduling Lab]({{< relref "/projects/cpu-scheduling-lab" >}}) 中，我用模拟负载测量了视觉任务与控制循环争用 CPU 时的延迟。
 
 ## 教育与研究兴趣 {#education}
 
