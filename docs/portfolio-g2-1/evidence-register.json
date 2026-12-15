@@ -4653,17 +4653,17 @@
     {
       "claim_id": "STUDIO-20261215-SELECTOR",
       "candidate_page": "/",
-      "claim_en": "AgileX PiPER X and Titan AGX in the Studio device selector",
-      "claim_zh": "Studio 设备选择界面中的 AgileX PiPER X 和钛虎 AGX",
-      "source_kind": "Owner-provided screenshot",
+      "claim_en": "Full Studio device selector",
+      "claim_zh": "Studio 完整设备选择界面",
+      "source_kind": "Full screenshot supplied by the site owner.",
       "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home",
-      "pinned_ref": "sha256:901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
+      "pinned_ref": "sha256:da3be9966bbabbf35995f3ce9f2f4dac62e9ffcfc7d291eaa48182970a051451",
       "source_date": "2026-12-15",
       "verified_at": "2026-12-15",
       "evidence_mode": [
         "implementation"
       ],
-      "validation_scope": "Device selector screenshot crop only.",
+      "validation_scope": "Full device selector screenshot.",
       "metric_definition": null,
       "n_trials": null,
       "n_samples": null,
@@ -4673,7 +4673,59 @@
       ],
       "permission_status": "PUBLIC_LIMITED",
       "decision": "PUBLIC_LIMITED",
-      "reason": "Owner requested public homepage display of the cropped image.",
+      "reason": "Owner requested this public screenshot update.",
+      "secondary_url": null
+    },
+    {
+      "claim_id": "STUDIO-20261215-PIPER-OVERVIEW",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "PiPER X and DexHand021 S workstation overview",
+      "claim_zh": "PiPER X 与 DexHand021 S 工作站总览",
+      "source_kind": "Chromium capture of the Studio workstation component with network requests intercepted and hardware disconnected.",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-overview",
+      "pinned_ref": "fb8aa8e14c3cb8451fb05034f1d75e2dbe3432bb",
+      "source_date": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Offline component screenshot. Device access was unavailable.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Studio device selector interface",
+      "limitations": [
+        "The screenshot captures interface labels and configuration status."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner requested this public screenshot update.",
+      "secondary_url": null
+    },
+    {
+      "claim_id": "STUDIO-20261215-PIPER-OPERATE",
+      "candidate_page": "/projects/studio/",
+      "claim_en": "PiPER X and DexHand021 S controls",
+      "claim_zh": "PiPER X 与 DexHand021 S 操作页",
+      "source_kind": "Chromium capture of the Studio workstation component with network requests intercepted and hardware disconnected.",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-piper-dexhand-operate",
+      "pinned_ref": "fb8aa8e14c3cb8451fb05034f1d75e2dbe3432bb",
+      "source_date": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Offline component screenshot. Device access was unavailable.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Studio device selector interface",
+      "limitations": [
+        "The screenshot captures interface labels and configuration status."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner requested this public screenshot update.",
       "secondary_url": null
     }
   ],

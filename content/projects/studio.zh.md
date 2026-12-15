@@ -23,6 +23,8 @@ approach: 独立的臂手工作站，以及整合设备、采集与审核的局�
 result: 在一套台架上验证了臂手联动。另一次只读检查加载了两路相机录像。
 evidence_level: real-robot execution
 claim_ids:
+- STUDIO-20261215-PIPER-OVERVIEW
+- STUDIO-20261215-PIPER-OPERATE
 - STUDIO-20261214-BENCH
 - STUDIO-20261215-FEEDBACK
 - STUDIO-20261213-REVIEW
@@ -34,12 +36,6 @@ claim_ids:
 - G21-STU-06
 - G21-STU-07
 - G21-STU-08
-- STUDIO-20261211-OVERVIEW
-- STUDIO-20261211-DEVICES
-- STUDIO-20261211-CONTROL
-- STUDIO-20261211-CAPTURE
-- STUDIO-20261211-TRAJECTORY
-- STUDIO-20261211-DIAGNOSTICS
 public_evidence:
 - title: 臂手台架验证范围
   url: https://github.com/JCHENG-Robotics/jcheng-studio/blob/7548836d6d36b6685ae9b99ba11daf8d410410bd/README.md#piper-x-and-dexhand-bench-evidence-2026-12-14
@@ -112,7 +108,7 @@ related:
 我在局域网工作台中连接了设备目录、采集和审核页面。12 月 13 日的[只读检查](https://github.com/JCHENG-Robotics/jcheng-studio/pull/66)读取了四个采集端的状态，并在浏览器里打开 Thor 已有批次的两路相机预览。录制如何抽样、复核与导出，见[离线质检流程]({{< relref "/datasets#batch-review" >}})。
 
 ## 软件界面 {#software}
-{{< evidence-media "studio-current-overview" >}}
+{{< evidence-media "studio-piper-dexhand-overview" >}}
 
 ## 问题与动机 {#problem}
 操作者需要分清运动请求、测量状态和会话上下文。切换设备或回放时，旧指令与过期诊断不应看起来仍然有效。Studio 围绕设备工作区组织这些信息，而非堆叠互不相连的工具。
@@ -146,13 +142,7 @@ related:
 历史单步使用其报告指定的软件和契约版本，不能证明当前轨迹构造器通过 schema，也不能证明操作任务成功。
 
 ## 工作流界面
-{{< evidence-gallery >}}
-{{< evidence-media "studio-current-devices" >}}
-{{< evidence-media "studio-current-control" >}}
-{{< evidence-media "studio-current-capture" >}}
-{{< evidence-media "studio-current-trajectory" >}}
-{{< evidence-media "studio-current-diagnostics" >}}
-{{< /evidence-gallery >}}
+{{< evidence-media "studio-piper-dexhand-operate" >}}
 
 ## 失败案例与局限 {#limitations}
 {{< evidence-table "证据表 2" >}}
@@ -165,7 +155,7 @@ related:
 
 {{< /evidence-table >}}
 
-12 月 1 日的单关节动作与 12 月 14 日的臂手联动使用了不同的执行路径。两者都没有验证生产环境的轨迹回放。页面截图来自 12 月 11 日的 Mock 环境。
+12 月 1 日的单关节动作与 12 月 14 日的臂手联动使用了不同的执行路径。两者都没有验证生产环境的轨迹回放。页面截图来自 PiPER X 与 DexHand 工作站的离线浏览器预览。
 
 ## 下一步 {#next-steps}
 按标准 schema 解决命令结构决策，再重跑完整适配/mock 链路，随后才能进入另行授权的实机评估。诊断示例只使用获准且脱敏的文件，并明确模型与实物范围。
