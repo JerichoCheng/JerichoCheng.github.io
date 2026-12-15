@@ -6,7 +6,7 @@
 {{ if ne (sha256 (jsonify $m)) "0c3dec513c921ada2340d1b1c9c6e29835ac20fbf47366bdbe9faa27615f2e4e" }}{{ errorf "Media %s legacy review bundle changed" $id }}{{ end }}
 {{ else }}
 {{ if not $m.claim_ids }}{{ errorf "Media %s missing claim references" $id }}{{ end }}
-{{ if not (in (slice "hardware_teleoperation" "hardware_observation" "hardware_trajectory_record" "simulation_replay" "simulation_policy_evaluation" "mock_ui" "offline_data_analysis" "conceptual_diagram") $m.mode) }}{{ errorf "Media %s unknown mode" $id }}{{ end }}
+{{ if not (in (slice "hardware_teleoperation" "hardware_observation" "hardware_trajectory_record" "simulation_replay" "simulation_policy_evaluation" "mock_ui" "ui_screenshot" "offline_data_analysis" "conceptual_diagram") $m.mode) }}{{ errorf "Media %s unknown mode" $id }}{{ end }}
 {{ if not (and (eq $m.permission_status "PUBLIC_APPROVED") $m.approval.reference $m.approval.date $m.approval.scope (eq $m.approval.asset_sha256 $m.derived_sha256)) }}{{ errorf "Media %s missing version approval" $id }}{{ end }}
 {{ $asset := printf "static%s" $m.path }}{{ if fileExists $asset }}{{ if ne (sha256 (readFile $asset)) $m.derived_sha256 }}{{ errorf "Media %s hash mismatch" $id }}{{ end }}{{ end }}
 {{ end }}

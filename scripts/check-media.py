@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve()
 MODES = {'hardware_teleoperation', 'hardware_observation', 'hardware_trajectory_record',
-         'simulation_replay', 'simulation_policy_evaluation', 'mock_ui',
+         'simulation_replay', 'simulation_policy_evaluation', 'mock_ui', 'ui_screenshot',
          'offline_data_analysis', 'conceptual_diagram'}
 KINDS = {'photograph', 'screenshot', 'chart', 'video'}
 # Exact previously public assets at the inherited main; additions require a reviewed record.

@@ -4649,6 +4649,32 @@
       "decision": "PUBLIC_LIMITED",
       "reason": "Public technical summary and source links only. No redistribution of recordings or logs.",
       "secondary_url": "https://github.com/JerichoCheng/cpu-scheduling-lab/blob/09e2d8760bc716c7abc07d3cb21a4aedb391533a/docs/experiment.md"
+    },
+    {
+      "claim_id": "STUDIO-20261215-SELECTOR",
+      "candidate_page": "/",
+      "claim_en": "AgileX PiPER X and Titan AGX in the Studio device selector",
+      "claim_zh": "Studio 设备选择界面中的 AgileX PiPER X 和钛虎 AGX",
+      "source_kind": "Owner-provided screenshot",
+      "public_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home",
+      "pinned_ref": "sha256:901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
+      "source_date": "2026-12-15",
+      "verified_at": "2026-12-15",
+      "evidence_mode": [
+        "implementation"
+      ],
+      "validation_scope": "Device selector screenshot crop only.",
+      "metric_definition": null,
+      "n_trials": null,
+      "n_samples": null,
+      "contribution": "Studio device selector interface",
+      "limitations": [
+        "The screenshot captures interface labels and configuration status."
+      ],
+      "permission_status": "PUBLIC_LIMITED",
+      "decision": "PUBLIC_LIMITED",
+      "reason": "Owner requested public homepage display of the cropped image.",
+      "secondary_url": null
     }
   ],
   "additional_sources": [
