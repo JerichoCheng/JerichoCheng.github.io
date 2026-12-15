@@ -1,7 +1,6 @@
 {{ define "main" }}
 <div class="project-overview">
   {{ partial "g2/page-intro.html" . }}
-  {{ partial "g2/project-list.html" .RegularPages.ByWeight }}
   {{ with site.GetPage "/ecosystem" }}
   <div class="project-related">
     <h2>{{ .Title }}</h2>
@@ -9,5 +8,6 @@
     <a class="action-link" href="{{ .RelPermalink }}">{{ .Title }} <span aria-hidden="true">↗</span></a>
   </div>
   {{ end }}
+  {{ partial "g2/project-list.html" .RegularPages.ByWeight }}
 </div>
 {{ end }}
