@@ -460,3 +460,8 @@ Chromium on the Studio production build at 5e87868, using an isolated Mock backe
 Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
 
 </details>
+
+
+## Studio 设备选择截图节选 {#studio-device-selector-home}
+
+由站主提供，裁切保留 PiPER X 和钛虎 AGX 两行。

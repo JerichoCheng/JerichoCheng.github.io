@@ -2335,5 +2335,59 @@
     },
     "source_page": "/evidence/sources",
     "source_anchor": "studio-current-trajectory"
+  },
+  "studio-device-selector-home": {
+    "media_id": "studio-device-selector-home",
+    "kind": "screenshot",
+    "path": "/media/evidence/studio/studio-device-selector-home.webp",
+    "permission_status": "PUBLIC_APPROVED",
+    "mode": "ui_screenshot",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home",
+    "rights": "Kewei (Jericho) Cheng · owner-authorized website display",
+    "license_url": "/media/evidence/RIGHTS.txt",
+    "license_label": "Publication terms",
+    "date": "2026-12-15",
+    "original_sha256": "fd887d446c578ff4bbfb29e76978ca12458e2a5e595b52d7ebc01e7ff6769b9b",
+    "derived_sha256": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
+    "claim_ids": [
+      "STUDIO-20261215-SELECTOR"
+    ],
+    "width": 2223,
+    "height": 367,
+    "en": {
+      "title": "",
+      "table_label": "Show source data table",
+      "alt": "AgileX PiPER X and Titan AGX in the Studio device selector",
+      "caption": "Studio device selector, cropped view",
+      "source_label": "Source and method",
+      "full_size_label": "Open full size",
+      "source_url": "https://jerichocheng.github.io/en/evidence/sources/#studio-device-selector-home"
+    },
+    "zh": {
+      "title": "",
+      "table_label": "展开源数据表",
+      "alt": "Studio 设备选择界面中的 AgileX PiPER X 和钛虎 AGX",
+      "caption": "Studio 设备选择截图节选",
+      "source_label": "来源与方法",
+      "full_size_label": "查看原尺寸",
+      "source_url": "https://jerichocheng.github.io/evidence/sources/#studio-device-selector-home"
+    },
+    "date_role": "Owner submission and crop date",
+    "approved_scope": "Bilingual homepage display of the cropped device selector.",
+    "processing": "Cropped to the PiPER X and AGX rows; WebP without embedded metadata.",
+    "session": "Owner-provided device selection screenshot.",
+    "file_sha256": {
+      "/media/evidence/RIGHTS.txt": "84186f3758e96394cda56b4b3764b3b8101495ab12cacadc7acf5dc4838d2a02",
+      "/media/evidence/studio/studio-device-selector-home.webp": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9"
+    },
+    "approval": {
+      "reference": "owner-home-device-selection-20261215",
+      "date": "2026-12-15",
+      "scope": "Bilingual homepage display of the cropped device selector.",
+      "asset_sha256": "901fedc43a9bb1c126f1be81b6fa29a2fd0b48fdf4ee3cedbab667bfe7c4c9f9",
+      "bundle_sha256": "2d436268ce9cd6f53585b1211b4a9212ba4f4bc7f99d1289bb8d68757e49783c"
+    },
+    "source_page": "/evidence/sources",
+    "source_anchor": "studio-device-selector-home"
   }
 }

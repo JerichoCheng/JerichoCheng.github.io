@@ -28,14 +28,14 @@
       {{ with site.GetPage "/projects/studio" }}<a class="action-link" href="{{ .RelPermalink }}#arm-hand">{{ $t.bench_link }}</a>{{ end }}
       {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }}</a>{{ end }}
     </div>
-    {{ $preview := index hugo.Data.media "studio-current-overview" }}
+    {{ $preview := index hugo.Data.media "studio-device-selector-home" }}
     {{ with $preview }}
     {{ $label := index . $.Language.Lang }}
     <figure class="home-evidence">
-      <a href="{{ (site.GetPage "/projects/studio").RelPermalink }}#software">
+      <a href="{{ .path | relURL }}">
         <img src="{{ .path | relURL }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" alt="{{ $label.alt }}">
-        <figcaption>{{ $t.preview_caption }}</figcaption>
-      </a>
+        </a>
+      <figcaption>{{ $label.caption }}</figcaption>
     </figure>
     {{ end }}
   </div>

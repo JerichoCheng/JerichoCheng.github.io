@@ -20,7 +20,6 @@ en:
   flagship: A modular robotics system
   flagship_text: I built a shared workspace for device checks, recording and review. In Studio I can compare two camera views of the same run to see where an object landed.
   bench_link: Arm and hand test
-  preview_caption: Studio device overview in Mock mode, 11 December 2026
   flagship_link: Explore the ecosystem
   research: December 2026 highlights
   writing_link: Browse writing
@@ -56,7 +55,6 @@ zh:
   flagship: 模块化机器人系统
   flagship_text: 我把设备调试、数据采集和审核整合到 Studio 工作台。回看一次操作时，可以对照两路相机画面，确认物体最后落在了哪里。
   bench_link: 臂手联动记录
-  preview_caption: Studio 设备总览，2026 年 12 月 11 日截自 Mock 环境
   flagship_link: 查看生态架构
   research: 2026 年 12 月进展
   writing_link: 浏览文章

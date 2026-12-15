@@ -460,3 +460,8 @@ Chromium on the Studio production build at 5e87868, using an isolated Mock backe
 Full 1440 × 960 viewport, encoded as WebP without embedded metadata.
 
 </details>
+
+
+## Studio device selector, cropped view {#studio-device-selector-home}
+
+Supplied by the site owner and cropped to the PiPER X and Titan AGX rows.
