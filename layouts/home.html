@@ -32,7 +32,7 @@
     {{ with $preview }}
     {{ $label := index . $.Language.Lang }}
     <figure class="home-evidence">
-      <a href="{{ (site.GetPage "/projects/studio").RelPermalink }}#software">
+      <a href="{{ .path | relURL }}">
         <img src="{{ .path | relURL }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" alt="{{ $label.alt }}">
         </a>
       <figcaption>{{ $label.caption }}</figcaption>
