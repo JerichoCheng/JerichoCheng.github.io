@@ -2497,5 +2497,347 @@
     },
     "source_page": "/evidence/sources",
     "source_anchor": "studio-piper-dexhand-operate"
+  },
+  "tray-cycle": {
+    "media_id": "tray-cycle",
+    "kind": "video",
+    "mode": "simulation_replay",
+    "date": "2026-12-19",
+    "permission_status": "PUBLIC_APPROVED",
+    "source_inputs": [
+      {
+        "alias": "scaled",
+        "sha256": "4576c0298de65fe0146399d735070b5eae58f4eed35ea3b37d47f055d9dca554"
+      }
+    ],
+    "original_sha256": "4576c0298de65fe0146399d735070b5eae58f4eed35ea3b37d47f055d9dca554",
+    "path": "/media/projects/piper-tray/cycle.mp4",
+    "poster": "/media/projects/piper-tray/cycle-poster.webp",
+    "tracks": {
+      "zh": "/media/projects/piper-tray/cycle.zh.vtt",
+      "en": "/media/projects/piper-tray/cycle.en.vtt"
+    },
+    "derived_sha256": "715b2c1cad60dd0e3d04b39b42309c858a9fec72abd8a9fe283613f2a4863b4f",
+    "width": 1280,
+    "height": 720,
+    "processing": "MuJoCo 3.17.0 offscreen render, H.264, 30 fps, no audio. Real time, 0–15.6 s. One complete run with measured motion residuals used as perturbations. Multiple camera views, no cuts in simulation time.",
+    "source_page": "/evidence/sources",
+    "source_anchor": "tray-cycle",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#tray-cycle",
+    "license_url": "/media/projects/piper-tray/TERMS.txt",
+    "license_label": "Terms",
+    "rights": "Simulation renditions only. Model and mesh rights remain with their respective holders.",
+    "approved_scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+    "claim_ids": [
+      "TRAY-SIM-CYCLE"
+    ],
+    "zh": {
+      "alt": "MuJoCo 中，PiPER X 带着 DexHand 021S 抓起青色托盘，放入灰色固定槽后松手。",
+      "caption": "15.6 秒，原速。托盘接触槽底后，三指松开。手撤离时，托盘留在槽内。",
+      "transcript": "PiPER X 带动三指手靠近托盘。指尖从两侧合拢。托盘离开桌面。机械臂把托盘移到槽口上方。相机在同一画面中对准托盘和槽口。托盘缓慢越过槽沿。托盘触底，手指开始松开。手向上撤离，托盘留在槽内。",
+      "transcript_label": "文字版",
+      "source_label": "仿真方法",
+      "download_label": "打开视频",
+      "license_label": "使用说明"
+    },
+    "en": {
+      "alt": "PiPER X and DexHand 021S lift the teal tray and release it in a grey fixture in MuJoCo.",
+      "caption": "15.6 s at real time. The three fingers open after the tray reaches the floor of the fixture. The tray stays in place as the hand retreats.",
+      "transcript": "PiPER X lowers the hand towards the tray. The fingers close around both sides. The tray lifts off the table. The arm carries the tray over the fixture. The controller aligns both outlines in one view. The tray descends past the rim. The tray reaches the bottom. The fingers open. The hand retreats. The tray stays seated.",
+      "transcript_label": "Text description",
+      "source_label": "Simulation method",
+      "download_label": "Open video",
+      "license_label": "Terms"
+    },
+    "file_sha256": {
+      "/media/projects/piper-tray/TERMS.txt": "bc01e440c7c3b79bb3ee6dc43036dd9a463dd500e92f49f0bd6447f242c885a6",
+      "/media/projects/piper-tray/cycle-poster.webp": "c6405ef2ae4498fd6913bc631e46eb60ddadb8479bc991a60ddb0c4477757693",
+      "/media/projects/piper-tray/cycle.en.vtt": "09a47964f98b3998487f1b8e593688ccaa2e7b78a397027e8858e5b1c025b043",
+      "/media/projects/piper-tray/cycle.mp4": "715b2c1cad60dd0e3d04b39b42309c858a9fec72abd8a9fe283613f2a4863b4f",
+      "/media/projects/piper-tray/cycle.zh.vtt": "1d29603ad69a5fe15dc8a9194b262995a8c233af3773435625237f3253d26311"
+    },
+    "approval": {
+      "date": "2026-12-19",
+      "reference": "owner-tray-replays-20261219-0d61862dd968",
+      "scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+      "asset_sha256": "715b2c1cad60dd0e3d04b39b42309c858a9fec72abd8a9fe283613f2a4863b4f",
+      "bundle_sha256": "b212674f1f442c8f05e85981ca9177966cc16d1cb8a020e6cd68d8ee5bda542f"
+    }
+  },
+  "tray-touch": {
+    "media_id": "tray-touch",
+    "kind": "video",
+    "mode": "simulation_replay",
+    "date": "2026-12-19",
+    "permission_status": "PUBLIC_APPROVED",
+    "source_inputs": [
+      {
+        "alias": "grip",
+        "sha256": "75cd00a51b7c554aadbb6db5876d2024b255637f70a8b93bc0a4fb20ce45c214"
+      },
+      {
+        "alias": "slip",
+        "sha256": "7da1959ff7ccd39e1513ab9befa29b206ad96bd1065894098a3b5708953353f7"
+      },
+      {
+        "alias": "miss",
+        "sha256": "b2f6c608710da6a0a8cc5fc4169c5ce9c8beec4a2661a5a58dbef026c14d1595"
+      }
+    ],
+    "original_sha256": "01565cf17d79c65b2d1232a8dc3932ce4574865ef0f6ee97aa2f631ec0dac364",
+    "path": "/media/projects/piper-tray/touch.mp4",
+    "poster": "/media/projects/piper-tray/touch-poster.webp",
+    "tracks": {
+      "zh": "/media/projects/piper-tray/touch.zh.vtt",
+      "en": "/media/projects/piper-tray/touch.en.vtt"
+    },
+    "derived_sha256": "cfb6d34c1a56ca9a52230c349348a88e94a1c6872c458e45787da455f9ed4024",
+    "width": 1440,
+    "height": 612,
+    "processing": "MuJoCo 3.17.0 offscreen render, H.264, 30 fps, no audio. Three independent runs, common 1.25–6.50 s window at 0.625×. Slip is the change in tray centre of mass relative to the palm since lift onset. Contact markers use normal-force weighted positions above 0.01 N.",
+    "source_page": "/evidence/sources",
+    "source_anchor": "tray-touch",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#tray-touch",
+    "license_url": "/media/projects/piper-tray/TERMS.txt",
+    "license_label": "Terms",
+    "rights": "Simulation renditions only. Model and mesh rights remain with their respective holders.",
+    "approved_scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+    "claim_ids": [
+      "TRAY-SIM-TOUCH"
+    ],
+    "zh": {
+      "alt": "三个同步视角展示相同手指动作下，三种接触摩擦系数对托盘抬升的影响。",
+      "caption": "8.4 秒，0.625 倍速。由左到右，接触摩擦系数 μ 依次为 0.30、0.175、0.08。圆点表示受力的指尖接触位置。",
+      "transcript": "三组手指按相同指令闭合。指尖接触托盘两侧。右侧手指向上滑，托盘没有抬起。中间的托盘相对手掌更低。左、中两组保持抬升。",
+      "transcript_label": "文字版",
+      "source_label": "仿真方法",
+      "download_label": "打开视频",
+      "license_label": "使用说明"
+    },
+    "en": {
+      "alt": "Three synchronized MuJoCo views compare tray lift at three friction coefficients.",
+      "caption": "8.4 s at 0.625× speed. From left to right, the contact friction coefficient μ is 0.30, 0.175 and 0.08. Dots mark loaded fingertip contacts.",
+      "transcript": "All three hands close in sync. The fingertips make contact. On the right, the tray stays on the table. The middle tray sits lower in the grasp. The left and middle trays remain raised.",
+      "transcript_label": "Text description",
+      "source_label": "Simulation method",
+      "download_label": "Open video",
+      "license_label": "Terms"
+    },
+    "file_sha256": {
+      "/media/projects/piper-tray/TERMS.txt": "bc01e440c7c3b79bb3ee6dc43036dd9a463dd500e92f49f0bd6447f242c885a6",
+      "/media/projects/piper-tray/touch-poster.webp": "cf462a42865dfa58ab2dfbad5b236c108364215874cc72170c7e64689fa97910",
+      "/media/projects/piper-tray/touch.en.vtt": "cbae3e4df3e4e82947fdb2bd2afe5cd55015675b1acac8239166ce92202cb8e1",
+      "/media/projects/piper-tray/touch.mp4": "cfb6d34c1a56ca9a52230c349348a88e94a1c6872c458e45787da455f9ed4024",
+      "/media/projects/piper-tray/touch.zh.vtt": "32a0b8581be80da86639dbae1c05c35f0b2971ea00a0be73b2f667254f968d44"
+    },
+    "approval": {
+      "date": "2026-12-19",
+      "reference": "owner-tray-replays-20261219-0d61862dd968",
+      "scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+      "asset_sha256": "cfb6d34c1a56ca9a52230c349348a88e94a1c6872c458e45787da455f9ed4024",
+      "bundle_sha256": "b47f8f27166c03f39e39d7c8a81292a62024e2c76adc144b3d14fc54571659ef"
+    }
+  },
+  "tray-dock": {
+    "media_id": "tray-dock",
+    "kind": "video",
+    "mode": "simulation_replay",
+    "date": "2026-12-19",
+    "permission_status": "PUBLIC_APPROVED",
+    "source_inputs": [
+      {
+        "alias": "reference",
+        "sha256": "d8c341dfbc99b3abffce75a220e3e0700d7635d16ed4d50f8146666df8239c8c"
+      },
+      {
+        "alias": "local",
+        "sha256": "bf8e41a1314ddc898db1bf307909c34a4b9d516e5bcfb74e2859d6950db2ab82"
+      }
+    ],
+    "original_sha256": "c92d4ab1aa0cce51560325820c93d1610a4c2de11fe89d17b9cfdba70e043dfa",
+    "path": "/media/projects/piper-tray/dock.mp4",
+    "poster": "/media/projects/piper-tray/dock-poster.webp",
+    "tracks": {
+      "zh": "/media/projects/piper-tray/dock.zh.vtt",
+      "en": "/media/projects/piper-tray/dock.en.vtt"
+    },
+    "derived_sha256": "03830c84c234b44ab694899c9d722e4cd4ea23b7a7a83e7e9383be09cffb2fa5",
+    "width": 1280,
+    "height": 526,
+    "processing": "MuJoCo 3.17.0 offscreen render, H.264, 30 fps, no audio. Matched pair, 9.45–13.65 s at 0.5×. Same seed and original disturbances. Only the local alignment and insertion logic differ. The comparison ends before withdrawal.",
+    "source_page": "/evidence/sources",
+    "source_anchor": "tray-dock",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#tray-dock",
+    "license_url": "/media/projects/piper-tray/TERMS.txt",
+    "license_label": "Terms",
+    "rights": "Simulation renditions only. Model and mesh rights remain with their respective holders.",
+    "approved_scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+    "claim_ids": [
+      "TRAY-SIM-DOCK"
+    ],
+    "zh": {
+      "alt": "并排慢放。左侧托盘一角压在槽沿，右侧托盘下落到槽底，手指松开。",
+      "caption": "8.4 秒，半速。左侧按基座坐标对位，右侧增加同画面相对校正。两次仿真使用同一组扰动。红点标出槽沿接触。",
+      "transcript": "两组从相同的扰动条件开始下降。右侧根据托盘和槽口的间隙微调。左侧一角碰到槽沿，出现红点。右侧托盘触底。左侧保持夹持，右侧松开。",
+      "transcript_label": "文字版",
+      "source_label": "仿真方法",
+      "download_label": "打开视频",
+      "license_label": "使用说明"
+    },
+    "en": {
+      "alt": "Side by side, the left tray catches on the rim while the right reaches the bottom and the fingers open.",
+      "caption": "8.4 s at half speed. Both runs use the same disturbances. The left uses base-frame alignment. The right adds a correction from the same camera image. Red marks rim contact.",
+      "transcript": "Both runs descend with matched disturbances. The right side corrects the relative position. A red dot marks rim contact on the left. The right tray reaches the bottom. Left holds its grip. Right releases.",
+      "transcript_label": "Text description",
+      "source_label": "Simulation method",
+      "download_label": "Open video",
+      "license_label": "Terms"
+    },
+    "file_sha256": {
+      "/media/projects/piper-tray/TERMS.txt": "bc01e440c7c3b79bb3ee6dc43036dd9a463dd500e92f49f0bd6447f242c885a6",
+      "/media/projects/piper-tray/dock-poster.webp": "6a1f6870fe1b9a84b8618e7c81844590eb05e07a9ac126b08f21150e55c381de",
+      "/media/projects/piper-tray/dock.en.vtt": "d953b7f088c6e94ed42432e3987613106ac6d882b375f4b671772a245b8db7fc",
+      "/media/projects/piper-tray/dock.mp4": "03830c84c234b44ab694899c9d722e4cd4ea23b7a7a83e7e9383be09cffb2fa5",
+      "/media/projects/piper-tray/dock.zh.vtt": "088e0af5b714d094a3fe0abd8543be7120c2e5d8a4603c10bb769179f059c8d8"
+    },
+    "approval": {
+      "date": "2026-12-19",
+      "reference": "owner-tray-replays-20261219-0d61862dd968",
+      "scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+      "asset_sha256": "03830c84c234b44ab694899c9d722e4cd4ea23b7a7a83e7e9383be09cffb2fa5",
+      "bundle_sha256": "3dfb5fc2abff87bff21cc8da2d4f09b542ef0d8f059182eb774ff99d9496513e"
+    }
+  },
+  "tray-rim": {
+    "media_id": "tray-rim",
+    "kind": "video",
+    "mode": "simulation_replay",
+    "date": "2026-12-19",
+    "permission_status": "PUBLIC_APPROVED",
+    "source_inputs": [
+      {
+        "alias": "edge",
+        "sha256": "f7cc7afc5f9214ab57cee6d581211e30bb3a1eb2e0022d4c9184a99b873cba7d"
+      }
+    ],
+    "original_sha256": "f7cc7afc5f9214ab57cee6d581211e30bb3a1eb2e0022d4c9184a99b873cba7d",
+    "path": "/media/projects/piper-tray/rim.mp4",
+    "poster": "/media/projects/piper-tray/rim-poster.webp",
+    "tracks": {
+      "zh": "/media/projects/piper-tray/rim.zh.vtt",
+      "en": "/media/projects/piper-tray/rim.en.vtt"
+    },
+    "derived_sha256": "63a610959f391ab6cda124e1dc4c16100533609f5c125c45e62bddbdcca46dc1",
+    "width": 1280,
+    "height": 720,
+    "processing": "MuJoCo 3.17.0 offscreen render, H.264, 30 fps, no audio. 10.325–12.325 s at 0.25×, including the stop. Strongest rim contact above 0.01 N shown in red. The stop uses simulated contact forces.",
+    "source_page": "/evidence/sources",
+    "source_anchor": "tray-rim",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#tray-rim",
+    "license_url": "/media/projects/piper-tray/TERMS.txt",
+    "license_label": "Terms",
+    "rights": "Simulation renditions only. Model and mesh rights remain with their respective holders.",
+    "approved_scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+    "claim_ids": [
+      "TRAY-SIM-RIM"
+    ],
+    "zh": {
+      "alt": "近距离慢放显示托盘的左下角碰到槽沿，红点亮起后手指仍夹住托盘。",
+      "caption": "8 秒，四分之一速度。红点标出托盘与槽沿受力最大的接触位置。",
+      "transcript": "观察托盘左下角与槽沿的间隙。托盘继续下降。红点亮起，托盘碰到槽沿。控制器停止下放，手指保持闭合。",
+      "transcript_label": "文字版",
+      "source_label": "仿真方法",
+      "download_label": "打开视频",
+      "license_label": "使用说明"
+    },
+    "en": {
+      "alt": "Close-up of a tray corner catching on the rim. A red dot appears and the fingers stay closed.",
+      "caption": "8 s at quarter speed. The red dot marks the strongest loaded contact between the tray and the rim.",
+      "transcript": "Watch the gap at the lower left corner. The tray moves down. The corner touches the rim. A red dot appears. Descent stops. The fingers remain closed.",
+      "transcript_label": "Text description",
+      "source_label": "Simulation method",
+      "download_label": "Open video",
+      "license_label": "Terms"
+    },
+    "file_sha256": {
+      "/media/projects/piper-tray/TERMS.txt": "bc01e440c7c3b79bb3ee6dc43036dd9a463dd500e92f49f0bd6447f242c885a6",
+      "/media/projects/piper-tray/rim-poster.webp": "8cb2d174957171daf11821a0a91cb9af0acfb86cd2c04622c5554bb4726c1511",
+      "/media/projects/piper-tray/rim.en.vtt": "f10415debacaa17f65a011da8987135792384ba075ef81c30c5b0f7f1df6c66a",
+      "/media/projects/piper-tray/rim.mp4": "63a610959f391ab6cda124e1dc4c16100533609f5c125c45e62bddbdcca46dc1",
+      "/media/projects/piper-tray/rim.zh.vtt": "56d90f8b8e0c5551b7bc501bda4b9506d530b4332460ad30927f7366199b95a5"
+    },
+    "approval": {
+      "date": "2026-12-19",
+      "reference": "owner-tray-replays-20261219-0d61862dd968",
+      "scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+      "asset_sha256": "63a610959f391ab6cda124e1dc4c16100533609f5c125c45e62bddbdcca46dc1",
+      "bundle_sha256": "29af2a31d499ecf7a27d592d1a84a12ee320515395ed336fd1a81267900a739d"
+    }
+  },
+  "tray-parallel": {
+    "media_id": "tray-parallel",
+    "kind": "video",
+    "mode": "simulation_replay",
+    "date": "2026-12-19",
+    "permission_status": "PUBLIC_APPROVED",
+    "source_inputs": [
+      {
+        "alias": "parallel",
+        "sha256": "abf8eba2f44669476f9b3f50a509e1a36657158aed24c2993a7ddf0364fa2f26"
+      }
+    ],
+    "original_sha256": "abf8eba2f44669476f9b3f50a509e1a36657158aed24c2993a7ddf0364fa2f26",
+    "path": "/media/projects/piper-tray/parallel.mp4",
+    "poster": "/media/projects/piper-tray/parallel-poster.webp",
+    "tracks": {
+      "zh": "/media/projects/piper-tray/parallel.zh.vtt",
+      "en": "/media/projects/piper-tray/parallel.en.vtt"
+    },
+    "derived_sha256": "04f7543def259709e2efc9783abc2ea439cac75126563b96d3f9911125519513",
+    "width": 1280,
+    "height": 720,
+    "processing": "MuJoCo 3.17.0 offscreen render, H.264, 30 fps, no audio. Recorded interval 0.500–9.051 s. Original time scale rounded to whole frames at 30 fps. Full-state reproduction checked against all 8,552 logged time, joint and control samples.",
+    "source_page": "/evidence/sources",
+    "source_anchor": "tray-parallel",
+    "source_url": "https://jerichocheng.github.io/evidence/sources/#tray-parallel",
+    "license_url": "/media/projects/piper-tray/TERMS.txt",
+    "license_label": "Terms",
+    "rights": "Simulation renditions only. Model and mesh rights remain with their respective holders.",
+    "approved_scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+    "claim_ids": [
+      "TRAY-SIM-PARALLEL"
+    ],
+    "zh": {
+      "alt": "PiPER X 双指夹爪抬起托盘，平移至固定槽上方并悬停。",
+      "caption": "约 8.5 秒，原速。双指夹爪在槽口上方调整位置，回放止于悬停。",
+      "transcript": "双指夹爪移到托盘上方。夹爪下降，夹住两侧。托盘抬起，保持水平搬运。机械臂移到固定槽上方。空中校正，停在槽口上方。",
+      "transcript_label": "文字版",
+      "source_label": "仿真方法",
+      "download_label": "打开视频",
+      "license_label": "使用说明"
+    },
+    "en": {
+      "alt": "A PiPER X parallel gripper lifts the tray, moves over the fixture and hovers.",
+      "caption": "About 8.5 s at real time. The parallel gripper adjusts the tray above the opening. The recording ends in a hover.",
+      "transcript": "The parallel jaws move above the tray. The jaws descend and grip both sides. The gripper lifts the tray. The arm moves the tray over the opening. The gripper adjusts its position and hovers.",
+      "transcript_label": "Text description",
+      "source_label": "Simulation method",
+      "download_label": "Open video",
+      "license_label": "Terms"
+    },
+    "file_sha256": {
+      "/media/projects/piper-tray/TERMS.txt": "bc01e440c7c3b79bb3ee6dc43036dd9a463dd500e92f49f0bd6447f242c885a6",
+      "/media/projects/piper-tray/parallel-poster.webp": "80771c4497972e262f25b50048c133fbb81d935f8f1b98af84f878167830fea1",
+      "/media/projects/piper-tray/parallel.en.vtt": "b8c6b20ce4294e30e919f536962df022cedf56d41a9618da212b615477ee0fb8",
+      "/media/projects/piper-tray/parallel.mp4": "04f7543def259709e2efc9783abc2ea439cac75126563b96d3f9911125519513",
+      "/media/projects/piper-tray/parallel.zh.vtt": "e8f363ce8ae5dffe9e0c04b7638d7fc7422e4fadc5dfddb8c82ec5f49149948d"
+    },
+    "approval": {
+      "date": "2026-12-19",
+      "reference": "owner-tray-replays-20261219-0d61862dd968",
+      "scope": "Personal website and public GitHub hosting of this simulation video, poster and bilingual captions and description.",
+      "asset_sha256": "04f7543def259709e2efc9783abc2ea439cac75126563b96d3f9911125519513",
+      "bundle_sha256": "73f2b2d719790a80ed71a1f5cd37852c1d6fc3ca445e6e5299a521f249bf11d6"
+    }
   }
 }

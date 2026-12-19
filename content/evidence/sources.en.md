@@ -472,3 +472,66 @@ Rendered from the Studio workstation component in an isolated browser with devic
 ## PiPER X and DexHand021 S controls (offline preview) {#studio-piper-dexhand-operate}
 
 Rendered from the Studio workstation component in an isolated browser with device access unavailable.
+
+## Full sequence · From grasp to release {#tray-cycle}
+
+Offline MuJoCo 3.17.0 simulation recorded on 19 December 2026. Silent playback at 30 fps.
+
+15.6 s at real time. The three fingers open after the tray reaches the floor of the fixture. The tray stays in place as the hand retreats. The pickup pose is specified in advance. After transport, the controller estimates the tray and fixture poses in the same simulated camera image. This run includes camera, tactile and finger drive errors.
+
+Trajectory SHA-256
+
+- `4576c0298de65fe0146399d735070b5eae58f4eed35ea3b37d47f055d9dca554`
+
+[Back to replay](/en/evidence/tray-replays/#cycle)
+
+## How far does the tray slip? {#tray-touch}
+
+Offline MuJoCo 3.17.0 simulation recorded on 19 December 2026. Silent playback at 30 fps.
+
+8.4 s at 0.625× speed. From left to right, the contact friction coefficient μ is 0.30, 0.175 and 0.08. Dots mark loaded fingertip contacts. All three hands receive the same commands. From lift onset to the end of the hold, the tray moves down by 0.13 mm relative to the palm on the left and 3.12 mm in the middle. On the right the hand rises without the tray.
+
+Trajectory SHA-256
+
+- `75cd00a51b7c554aadbb6db5876d2024b255637f70a8b93bc0a4fb20ce45c214`
+- `7da1959ff7ccd39e1513ab9befa29b206ad96bd1065894098a3b5708953353f7`
+- `b2f6c608710da6a0a8cc5fc4169c5ce9c8beec4a2661a5a58dbef026c14d1595`
+
+[Back to replay](/en/evidence/tray-replays/#touch)
+
+## The last few millimetres · Two alignment methods {#tray-dock}
+
+Offline MuJoCo 3.17.0 simulation recorded on 19 December 2026. Silent playback at 30 fps.
+
+8.4 s at half speed. Both runs use the same disturbances. The left uses base-frame alignment. The right adds a correction from the same camera image. Red marks rim contact. On the left a corner catches and the hand keeps its grip. On the right the controller checks the gap and adjusts the tray position before release. The comparison ends at release. The first film shows a complete withdrawal.
+
+Trajectory SHA-256
+
+- `d8c341dfbc99b3abffce75a220e3e0700d7635d16ed4d50f8146666df8239c8c`
+- `bf8e41a1314ddc898db1bf307909c34a4b9d516e5bcfb74e2859d6950db2ab82`
+
+[Back to replay](/en/evidence/tray-replays/#dock)
+
+## Why does the hand keep its grip? {#tray-rim}
+
+Offline MuJoCo 3.17.0 simulation recorded on 19 December 2026. Silent playback at 30 fps.
+
+8 s at quarter speed. The red dot marks the strongest loaded contact between the tray and the rim. This run adds a displacement estimated from image edges. Rim loading triggers a stop before the tray reaches the bottom. The controller withholds the release command.
+
+Trajectory SHA-256
+
+- `f7cc7afc5f9214ab57cee6d581211e30bb3a1eb2e0022d4c9184a99b873cba7d`
+
+[Back to replay](/en/evidence/tray-replays/#rim)
+
+## Parallel jaws · Lift and alignment in the air {#tray-parallel}
+
+Offline MuJoCo 3.17.0 simulation recorded on 19 December 2026. Silent playback at 30 fps.
+
+About 8.5 s at real time. The parallel gripper adjusts the tray above the opening. The recording ends in a hover. This model uses parallel jaws with modified pads. It approaches, grips, lifts, transports and corrects the tray position in the air. The run ends before lowering or release.
+
+Trajectory SHA-256
+
+- `abf8eba2f44669476f9b3f50a509e1a36657158aed24c2993a7ddf0364fa2f26`
+
+[Back to replay](/en/evidence/tray-replays/#parallel)

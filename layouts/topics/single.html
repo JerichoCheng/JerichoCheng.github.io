@@ -6,6 +6,11 @@
     {{ partial "g2/writing-tools.html" (site.GetPage "/posts") }}
   </div>
   <div class="spread-body">
+    {{ with index (hugo.Data.home.topic_demos | default dict) .File.ContentBaseName }}
+      {{ $target := site.GetPage . }}
+      {{ if not $target }}{{ errorf "Missing related demo %s" . }}{{ end }}
+      <p><a class="action-link" href="{{ $target.RelPermalink }}">{{ $target.Title }} <span aria-hidden="true">→</span></a></p>
+    {{ end }}
     {{ if $pages }}
     <div class="writing-list">
       {{ range $pages }}{{ partial "writing/article-row.html" (dict "page" . "heading" 2) }}{{ end }}

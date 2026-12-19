@@ -6,15 +6,17 @@ summary: 我构建了工位坐标目标到受监督执行的搬运链路。托�
 status: in-development
 validation_modes:
 - hardware
+- simulation
 - offline
 evidence_modes:
+- simulation
 - hardware-execution
 - implementation
 role: 项目创建与开发 · 搬运和执行集成
 featured: false
 weight: 5
 period: 2026 年 12 月
-last_verified: '2026-12-08'
+last_verified: '2026-12-19'
 locale: zh
 problem: 连接指定运动与托盘的实际落座结果。
 approach: 修正坐标映射，分别记录运动和任务结果。
@@ -30,6 +32,12 @@ claim_ids:
 - G211-MEDIA-AFTER_LIFT
 - G211-MEDIA-AFTER_PLACE
 - G211-MEDIA-AFTER_PLACE_OVERLAY
+- TRAY-SIM-DOCK
+media_ids:
+- after_lift
+- after_place
+- after_place_overlay
+- tray-dock
 public_evidence:
 - title: 首次监督托盘记录
   url: https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md
@@ -101,6 +109,13 @@ related:
 ## 下一步 {#next-steps}
 下一次实物评估前，先独立测量 cell/框架变换，定义落座与释放后留持判据，并为每次尝试同时保留指令和任务结果。之后可在相同扰动条件下，比较固定位姿放置与末端视觉修正。
 
+## MuJoCo 仿真对照 {#tray-replay}
+
+这组 DexHand 021S 仿真与上面的实机试验分开记录。请留意左侧托盘底角碰到槽沿时，左右两组手指接下来的动作。
+
+{{< evidence-media "tray-dock" >}}
+
+[查看全部五段仿真，包括指尖滑移、碰边停止和双指夹爪 →](/evidence/tray-replays/)
 
 ## 历史静帧
 仅对应首次监督试验。以下为局部静帧，后续失败重试保留在上文。

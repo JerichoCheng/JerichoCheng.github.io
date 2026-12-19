@@ -628,11 +628,15 @@ input { caret-color: var(--accent); }
 .evidence-media img { display: block; width: 100%; height: auto; max-height: 36rem; object-fit: contain; background: var(--entry); border: 1px solid var(--border); }
 .evidence-media figcaption { margin-top: .75rem; font-size: .875rem; line-height: 1.6; color: var(--secondary); }
 .evidence-media:has(video), .evidence-media:has(picture) { max-width: 100%; }
-.evidence-media video { display: block; width: 100%; height: auto; max-height: 75vh; background: #152329; }
+figure[data-media-id^="tray-"] video::cue { font-size: clamp(12px, 1.35vw, 18px); }
+.evidence-media video, .home-film video { display: block; width: 100%; height: auto; max-height: 75vh; background: #152329; }
 .evidence-media details { margin-top: 1rem; }
 .evidence-media-title { font-size: 1.125rem; margin-bottom: .75rem; }
 .home-feature .action-group { margin-block-start: 0; }
 .home-evidence { margin: .75rem 0 0; max-width: 34rem; }
+.home-film .field-label { margin-block: 1rem .5rem; }
+.home-film figcaption a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.home-screen summary { width: fit-content; padding-block: .6rem; cursor: pointer; font-size: .875rem; color: var(--accent); }
 .home-evidence img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
 .home-evidence figcaption { font-size: .875rem; line-height: 1.6; margin-top: .5rem; }
 .evidence-media--native img { width: auto; max-width: 100%; }
@@ -645,7 +649,7 @@ input { caret-color: var(--accent); }
 .evidence-gallery { display: grid; gap: 1.5rem 2rem; margin-block: 2rem; }
 .evidence-gallery .evidence-media { margin: 0; min-width: 0; }
 @media (min-width: 900px) { .evidence-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.evidence-media :is(video, summary, .evidence-media-original):focus-visible, .evidence-media-table:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+.home-film video:focus-visible, .evidence-media :is(video, summary, .evidence-media-original):focus-visible, .evidence-media-table:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
 
 .dataset-facts { margin-block: 1.5rem; }
 .dataset-facts > div { padding-block: 1rem; border-top: 1px solid var(--border); }

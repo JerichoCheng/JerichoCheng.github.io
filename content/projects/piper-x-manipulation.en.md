@@ -6,15 +6,17 @@ summary: I built the cell-frame transport and execution path. The tray records s
 status: in-development
 validation_modes:
 - hardware
+- simulation
 - offline
 evidence_modes:
+- simulation
 - hardware-execution
 - implementation
 role: Creator and developer · transport and execution integration
 featured: false
 weight: 5
 period: December 2026
-last_verified: '2026-12-08'
+last_verified: '2026-12-19'
 locale: en
 problem: Connect commanded motion with the tray’s physical seating outcome.
 approach: Correct frame mapping and record motion/task outcomes separately.
@@ -31,6 +33,12 @@ claim_ids:
 - G211-MEDIA-AFTER_LIFT
 - G211-MEDIA-AFTER_PLACE
 - G211-MEDIA-AFTER_PLACE_OVERLAY
+- TRAY-SIM-DOCK
+media_ids:
+- after_lift
+- after_place
+- after_place_overlay
+- tray-dock
 public_evidence:
 - title: Supervised tray record
   url: https://github.com/JCHENG-Robotics/jcheng-system/blob/e5f1fffa5aa7fb85465fc0aadd177f9744ccded5/deploy/piper-cell/evidence/20261201_pick_place/README.md
@@ -102,6 +110,13 @@ The records do not establish repeatable seating, grasp-force/slip measurements o
 ## Next steps {#next-steps}
 Before another physical evaluation, independently measure the cell/frame transform, define seating and retained-state criteria, and retain both command and task outcomes for every attempt. A proposed comparison can then test fixed-pose placement against final visual correction under matched perturbations.
 
+## Alignment in MuJoCo {#tray-replay}
+
+This separate DexHand 021S simulation follows the lower corner of the tray. Watch the left fingers after contact with the rim, then compare the descent on the right. The hardware observations above are reported separately.
+
+{{< evidence-media "tray-dock" >}}
+
+[See all five simulations, including slip, rim contact and parallel jaws →](/en/evidence/tray-replays/)
 
 ## Historical stills
 Initial supervised trial only. These are cropped stills; later failed retries remain described above.

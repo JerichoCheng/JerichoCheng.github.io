@@ -73,3 +73,18 @@ zh:
     anchor: fixture-depth
     title: 深度图错一像素会怎样？
     text: 仿真里，深度图右移一个像素，让托盘与槽口的间隙看起来更大。用固定夹具作参照，我找出了全部 8 个误差超限的样本。
+
+featured_video:
+  id: tray-cycle
+  page: /evidence/tray-replays
+  zh:
+    label: MuJoCo 仿真 · 15.6 秒
+    caption: PiPER X 与 DexHand 021S 抓取托盘并放入固定槽。
+    link: 查看全部 5 段回放 →
+  en:
+    label: MuJoCo simulation · 15.6 s
+    caption: PiPER X and DexHand 021S lift a tray and lower it into a fixture.
+    link: Watch all five replays →
+topic_demos:
+  simulation: /evidence/tray-replays
+  manipulation: /evidence/tray-replays
