@@ -13,6 +13,13 @@ try {
     await page.waitForTimeout(200);
     assert.equal(requests.length,0,'Video requested before interaction: '+route);
     const videos = page.locator('video');
+    if (['/', '/en/'].includes(route)) {
+      assert.equal(await page.locator('#featured-replay video').count(), 1);
+      const destination = route + 'evidence/tray-replays/';
+      assert.equal(await page.locator('#featured-replay figcaption a').getAttribute('href'), destination);
+    }
+    if (route.endsWith('/evidence/tray-replays/')) assert.equal(await videos.count(), 5);
+    if (route.endsWith('/projects/piper-x-manipulation/')) assert.equal(await page.locator('[data-media-id="tray-dock"] video').count(), 1);
     for(let i=0;i<await videos.count();i++){
       const video=videos.nth(i);
       const attributes=await video.evaluate(v=>({controls:v.controls,autoplay:v.autoplay,preload:v.preload,playsinline:v.playsInline,poster:!!v.poster,tracks:[...v.querySelectorAll('track')].map(t=>({language:t.srclang,kind:t.kind,default:t.default}))}));
@@ -20,6 +27,7 @@ try {
       assert.equal(attributes.autoplay,false);assert.equal(attributes.preload,'none');
       assert.deepEqual(attributes.tracks.map(t=>t.language).sort(),['en','zh']);
       assert.ok(attributes.tracks.every(t=>t.kind==='captions'));assert.equal(attributes.tracks.filter(t=>t.default).length,1);
+      assert.equal(attributes.tracks.find(t=>t.default).language,route.startsWith('/en/')?'en':'zh');
       await video.scrollIntoViewIfNeeded();await video.focus();
       assert.ok(await video.evaluate(v=>document.activeElement===v));
       await page.keyboard.press('Space');
@@ -38,7 +46,7 @@ try {
       report.videos.push({route,index:i,...attributes,...playback,cues,keyboardPlayPause:true});
     }
     report.routes.push({route,preInteractionMp4Requests:0,videos:await videos.count()});await page.close();
-    const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:720}});const nojs=await context.newPage();await nojs.goto(base+route);const count=await nojs.locator('figure.evidence-media').count();assert.ok(count>0);assert.ok(await nojs.locator('figcaption').first().innerText());report.noJavaScript.push({route,readableFigures:count});await context.close();
+    const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:720}});const nojs=await context.newPage();await nojs.goto(base+route);const count=await nojs.locator('figure.evidence-media, figure.home-film').count();assert.ok(count>0);assert.ok(await nojs.locator('figcaption').first().innerText());report.noJavaScript.push({route,readableFigures:count});await context.close();
   }
   if(process.env.G2_MEDIA_REPORT)await writeFile(process.env.G2_MEDIA_REPORT,JSON.stringify(report,null,2));
   console.log(JSON.stringify(report,null,2));

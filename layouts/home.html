@@ -28,15 +28,30 @@
       {{ with site.GetPage "/projects/studio" }}<a class="action-link" href="{{ .RelPermalink }}#arm-hand">{{ $t.bench_link }}</a>{{ end }}
       {{ with site.GetPage "/ecosystem" }}<a class="action-link" href="{{ .RelPermalink }}">{{ $t.flagship_link }}</a>{{ end }}
     </div>
+    {{ with hugo.Data.home.featured_video }}
+    {{ $film := index hugo.Data.media .id }}
+    {{ $more := site.GetPage .page }}
+    {{ if not (and $film (eq $film.kind "video") $more) }}{{ errorf "Home needs registered video %q and destination %q" .id .page }}{{ end }}
+    {{ $copy := index . $.Language.Lang }}
+    <figure class="home-evidence home-film" id="featured-replay" data-media-id="{{ .id }}">
+      <p class="field-label">{{ $copy.label }}</p>
+      {{ partial "g2/video.html" (dict "media" $film "lang" $.Language.Lang) }}
+      <figcaption>{{ $copy.caption }} <a href="{{ $more.RelPermalink }}">{{ $copy.link }}</a></figcaption>
+    </figure>
+    {{ end }}
     {{ $preview := index hugo.Data.media "studio-device-selector-home" }}
     {{ with $preview }}
     {{ $label := index . $.Language.Lang }}
+    {{ if hugo.Data.home.featured_video }}
+    <details class="home-screen"><summary>{{ $label.caption }}</summary>
+    {{ end }}
     <figure class="home-evidence">
       <a href="{{ .path | relURL }}">
         <img src="{{ .path | relURL }}" width="{{ .width }}" height="{{ .height }}" loading="lazy" decoding="async" alt="{{ $label.alt }}">
         </a>
-      <figcaption>{{ $label.caption }}</figcaption>
+      {{ if not hugo.Data.home.featured_video }}<figcaption>{{ $label.caption }}</figcaption>{{ end }}
     </figure>
+    {{ if hugo.Data.home.featured_video }}</details>{{ end }}
     {{ end }}
   </div>
   <section class="home-writing" aria-labelledby="home-writing-title">

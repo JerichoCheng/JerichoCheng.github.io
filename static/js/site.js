@@ -61,3 +61,16 @@ window.addEventListener('load', () => {
     // Reading starts at the ordinary page destination.
   }
 }, { once: true });
+
+// Keep native captions clear of tray corners and contact markers near the floor.
+for (const track of document.querySelectorAll('figure[data-media-id^="tray-"] video track')) {
+  const line = track.closest('figure').dataset.mediaId === 'tray-touch' ? 18 : 5;
+  const positionCaptions = () => {
+    for (const cue of Array.from(track.track.cues || [])) {
+      cue.snapToLines = false;
+      cue.line = line;
+    }
+  };
+  if (track.readyState === HTMLTrackElement.LOADED) positionCaptions();
+  else track.addEventListener('load', positionCaptions, { once: true });
+}

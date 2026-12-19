@@ -14,3 +14,7 @@ Only information types are listed here; no private values or unapproved résumé
 | OA-08 | Publication/talk status | Author order, public URL, venue/date and approved status | No Publications menu from draft investigations. |
 
 The historical ArmPi photograph has a public MIT provenance route, passed pixel/metadata review and is used only as a historical ArmPi photograph. It does not close the separate PiPER lab-media gap. This task requests no robot access, new capture, training or experiments. A missing asset approval would not authorize those operations. Website merge/production publication requires a separate instruction after this PR is delivered.
+
+## 19 December 2026 · MuJoCo tray replays
+
+The owner approved public website use of the five simulation renditions, posters and paired Chinese and English captions, and requested a draft pull request. The review reference is `owner-tray-replays-20261219-0d61862dd968`. The five `tray-*` entries in `data/media.json` bind the web files and display text to their hashes. This scope excludes raw inputs, physical camera footage and model distribution. Merge and deployment are pending.

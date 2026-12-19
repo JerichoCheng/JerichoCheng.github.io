@@ -73,7 +73,7 @@ jobs:
         env:
           G2_MEDIA_PREVIEW: http://127.0.0.1:1344
           G2_MEDIA_REPORT: qa-output/approved-media-browser.json
-          G2_MEDIA_ROUTES: '["/evidence/piper-recordings/","/en/evidence/piper-recordings/","/evidence/recorded-replay/","/en/evidence/recorded-replay/","/datasets/","/en/datasets/"]'
+          G2_MEDIA_ROUTES: '["/","/en/","/evidence/tray-replays/","/en/evidence/tray-replays/","/projects/piper-x-manipulation/","/en/projects/piper-x-manipulation/","/evidence/piper-recordings/","/en/evidence/piper-recordings/","/evidence/recorded-replay/","/en/evidence/recorded-replay/","/datasets/","/en/datasets/"]'
         run: |
           hugo --minify --baseURL "$G2_MEDIA_PREVIEW/" --destination "${RUNNER_TEMP}/approved-media-site"
           node scripts/serve-preview.mjs "${RUNNER_TEMP}/approved-media-site" 1344 > qa-output/approved-media-server.log 2>&1 &

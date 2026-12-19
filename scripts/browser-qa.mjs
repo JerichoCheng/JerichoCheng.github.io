@@ -73,11 +73,18 @@ function observe(page) {
 
 async function inspect(page, route, viewport, colorScheme, runAxe) {
   await visit(page, route);
+  // A closed disclosure cannot be scrolled into view by its lazy image.
+  const studio = page.locator('details.home-screen');
+  if (await studio.count()) {
+    await studio.locator('summary').click();
+    await studio.locator('img').waitFor({ state: 'visible' });
+  }
   // Load every lazy figure before checking images and taking a full-page capture.
   for (const image of await page.locator('img[loading="lazy"]').all()) {
     await image.scrollIntoViewIfNeeded();
     await image.evaluate(img => img.decode());
   }
+  if (await studio.count()) await studio.locator('summary').click();
   await page.evaluate(() => scrollTo(0, 0));
   const result = await page.evaluate(() => ({
     width: document.documentElement.scrollWidth,

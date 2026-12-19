@@ -13,6 +13,8 @@ description: 'Recorded MuJoCo replay: complete video outcomes, joint error, rele
   locations and model-box paths.'
 ---
 
+See also [PiPER X tray and fixture simulations](/en/evidence/tray-replays/). The historical replays below use a different model and criteria.
+
 Analysis of existing recorded qpos simulation playback. Placed requires all conditions at the final recorded frame: neither finger contacts the box, its centre is within model inner bounds, and tilt <15 degrees. Picked requires double-finger contact and bottom lift >3 cm. Dropped means centre Z <0.30 m. These flags are not exclusive.
 ## Complete recorded episodes
 

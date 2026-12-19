@@ -1,0 +1,7 @@
+{{ $m := .media }}
+{{ $text := index $m .lang }}
+<video controls playsinline preload="none" poster="{{ $m.poster | relURL }}" width="{{ $m.width }}" height="{{ $m.height }}" aria-label="{{ $text.alt }}">
+<source src="{{ $m.path | relURL }}" type="video/mp4">
+{{ range slice "en" "zh" }}{{ $track := index $m.tracks . }}<track kind="captions" src="{{ $track | relURL }}" srclang="{{ . }}" label="{{ if eq . "zh" }}中文{{ else }}English{{ end }}"{{ if eq . $.lang }} default{{ end }}>{{ end }}
+<a href="{{ $m.path | relURL }}">{{ $text.download_label }}</a>
+</video>
